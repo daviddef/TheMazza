@@ -3894,6 +3894,30 @@
   "born": 1830
  },
  {
+  "name": "Giovanni Faro",
+  "head": "giovanni-faro",
+  "headId": "@Rgiovanni-faro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvincenzo-lo-faro@",
+    "name": "Vincenzo Lo Faro",
+    "slug": "vincenzo-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-faro@",
+    "name": "Giuseppa Faro",
+    "slug": "giuseppa-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
+  "born": 1830
+ },
+ {
   "name": "Rosaria Greco",
   "head": "rosaria-greco",
   "headId": "@Rrosaria-greco@",
@@ -4067,6 +4091,30 @@
    }
   ],
   "place": "Mascali",
+  "born": 1832
+ },
+ {
+  "name": "Maria Ragusa",
+  "head": "maria-ragusa",
+  "headId": "@Rmaria-ragusa@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvincenzo-lo-faro@",
+    "name": "Vincenzo Lo Faro",
+    "slug": "vincenzo-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-faro@",
+    "name": "Giuseppa Faro",
+    "slug": "giuseppa-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
   "born": 1832
  },
  {
@@ -13443,23 +13491,6 @@
   "born": null
  },
  {
-  "name": "Giovanni Faro",
-  "head": "giovanni-faro",
-  "headId": "@Rgiovanni-faro@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rvincenzo-lo-faro@",
-    "name": "Vincenzo Lo Faro",
-    "slug": "vincenzo-lo-faro",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Linguaglossa",
-  "born": null
- },
- {
   "name": "Giuseppa Vitale",
   "head": "giuseppa-vitale",
   "headId": "@Rgiuseppa-vitale@",
@@ -13870,23 +13901,6 @@
   "born": null
  },
  {
-  "name": "Maria Ragusa",
-  "head": "maria-ragusa",
-  "headId": "@Rmaria-ragusa@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rvincenzo-lo-faro@",
-    "name": "Vincenzo Lo Faro",
-    "slug": "vincenzo-lo-faro",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Linguaglossa",
-  "born": null
- },
- {
   "name": "Maria Russo",
   "head": "maria-russo-1",
   "headId": "@Rmaria-russo@",
@@ -14227,6 +14241,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Rosalia La Rosa",
+  "head": "rosalia-la-rosa",
+  "headId": "@Rrosalia-la-rosa@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanni-faro@",
+    "name": "Giovanni Faro",
+    "slug": "giovanni-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
   "born": null
  },
  {

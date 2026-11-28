@@ -401,7 +401,7 @@
   "dead": 5,
   "living": 0,
   "first": 1829,
-  "last": 1863,
+  "last": 1872,
   "places": [
    "Linguaglossa"
   ]
@@ -655,6 +655,17 @@
   "last": 1843,
   "places": [
    "Piedimonte Etneo"
+  ]
+ },
+ {
+  "surname": "Faro",
+  "n": 3,
+  "dead": 3,
+  "living": 0,
+  "first": 1830,
+  "last": 1887,
+  "places": [
+   "Linguaglossa"
   ]
  },
  {
@@ -940,17 +951,6 @@
   "last": 1808,
   "places": [
    "Scilla"
-  ]
- },
- {
-  "surname": "Faro",
-  "n": 2,
-  "dead": 2,
-  "living": 0,
-  "first": 1866,
-  "last": 1887,
-  "places": [
-   "Linguaglossa"
   ]
  },
  {
@@ -2226,8 +2226,8 @@
   "n": 1,
   "dead": 1,
   "living": 0,
-  "first": null,
-  "last": null,
+  "first": 1832,
+  "last": 1832,
   "places": [
    "Linguaglossa"
   ]
@@ -2331,6 +2331,17 @@
  },
  {
   "surname": "Curcuruto",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Linguaglossa"
+  ]
+ },
+ {
+  "surname": "La Rosa",
   "n": 1,
   "dead": 1,
   "living": 0,
