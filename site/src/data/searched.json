@@ -31040,5 +31040,79 @@
    "Patane"
   ],
   "nobody": true
+ },
+ {
+  "key": "src/antenati-scilla-nati-1852-atto-234-rocco-donato-born-22-november-7e1208",
+  "status": "done",
+  "when": "2026-11-28",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile della restaurazione, Scilla, Nati 1852, supplementary register (an_ua2002907)",
+  "scope": "Atto 234, image 22 of 40: the birth act of Rocco Donato, son of Domenico Donato and Annunziata Sofi, which the 18 November row found was not in the main 1852 volume. No surname search: the act was located by its number from the annual index.",
+  "result": "Found and read at the image. Rocco Donato was born at nine o clock on 22 November 1852 in his parents house and declared the same day by his father, Domenico Donato, 36, marinaro; mother Annunziata Sofi, 35. Domenico signs the act. This corrects the index reading of about 22 September.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua2002907/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002907/"
+  ],
+  "tags": [
+   "Donato",
+   "Sofi"
+  ],
+  "for": [
+   [
+    "/people/rocco-donato-1852/",
+    "Rocco Donato"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/rocco-donato-1852/",
+    "Rocco Donato"
+   ]
+  ]
+ },
+ {
+  "key": "src/cairns-cairns-council-cemeteries-mazza-search-michele-not-listed-andrea-1975-bfb6be",
+  "status": "part",
+  "when": "2026-11-28",
+  "source": "Cairns Regional Council cemetery records, mapping search (https://mapping.cairns.qld.gov.au/connect/analyst/mobile/#/main)",
+  "scope": "Row 95: where Michele Mazza, dead 14 November 1926, is buried. Terms typed: Mazza, Marza, Marra, Massa. Reach: the council search says it covers all Cairns Regional Council cemeteries, from transcribed burial books that may hold errors; it does not cover Innisfail, Ingham, Mareeba, the Tablelands, Port Douglas or any private ground, and the results list was read, not the burial registers.",
+  "result": "No Michele Mazza under any of the four terms. Mazza returns one burial: Andrea (Nino) Mazza, died 31 July 1975, buried 1 August 1975, Martyn Street Cemetery, section LP, row P20, plot 39. The death date is the one the Queensland index gives for the Andrea Mazza of row 106, whose parents are still unknown. Marza returns nothing; Marra and Massa return only longer surnames.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/trove-queensland-newspapers-1926-mazza-marza-no-death-notice-e3e68d",
+  "status": "part",
+  "when": "2026-11-28",
+  "source": "Trove, newspapers and gazettes (https://trove.nla.gov.au/search/category/newspapers)",
+  "scope": "Row 95: a death or funeral notice for Michele Mazza. Terms typed: Mazza and Marza, Queensland, year 1926; Mazza also for 1927. Reach: the search matches the machine text of the digitised Queensland titles only, so a misread name or an undigitised paper would not show; the hits were read as result snippets and no article was opened.",
+  "result": "No notice of Michele Mazza. Mazza 1926 gives one result, a social note naming a Mazzaglia; Marza 1926 gives none. Mazza 1927 gives three, none a death: among them a Brisbane Courier advertisement of 8 April 1927, page 3, in which a Mario Mazza of Italian nationality gives his birthplace as Acitrezza, seen in the snippet and not opened.",
+  "outcome": "part",
+  "url": "https://trove.nla.gov.au/",
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/web-german-genealogy-group-nyc-deaths-arena-1896-1903-first-antonio-a97afc",
+  "status": "part",
+  "when": "2026-11-28",
+  "source": "German Genealogy Group, New York City death index (https://www.germangenealogygroup.com/records-search/deaths.php); NYC Municipal Archives historical vital records browse (https://a860-historicalvitalrecords.nyc.gov/browse-all)",
+  "scope": "Row 113: the death of the Antonio Arena born in Manhattan in October 1896 and listed alive in the June 1900 census. Index searches, all five boroughs: Arena exact, any given name, 1896-1903; Arena sounds-like with first name beginning Anton, 1896-1902. Control: the known death of Serafina Arena on 30 January 1900 is returned (certificate 3304). Reach: this is an index of the city death registers, with Manhattan from 1867; no certificate was seen, so a misread name, sex or age would stand, and a death outside New York City or a Calvary Cemetery burial entry would not show. A child entered under another surname spelling with another given name would also be missed. The Municipal Archives browse returns no Manhattan death certificate images for any year tried from 1880 to 1919, so its Arena results say nothing about these years; FamilySearch and Findmypast were signed out.",
+  "result": "No Arena entered as Antonio died 1896-1902. Exact Arena 1896-1903 gives 14 entries, all Manhattan. One is a candidate: Antonina Arena, 3 years, 7 August 1900, certificate 25405, two months after the census; the age fits a birth in October 1896, but the index gives a female name and the household of Rocco Arena in June 1900 lists no Antonina, so it is either the boy misentered or a girl of another Arena family, and only the certificate can say which. A second Antonina, 3 years, 26 November 1902, certificate 33606, does not fit the boy born 1896. Also on 1 August 1903: Antoni Arena, 7 months, certificate 22782, and Clementina Arena, 2 years, certificate 22841. The given names and the date make these a candidate pair for the two youngest children of Rocco (born December 1900 and October 1902), though 7 months is short for the younger; parents are not in the index. The Clementina entry was noted on 22 November; the other two are newly noted.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Arena"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]

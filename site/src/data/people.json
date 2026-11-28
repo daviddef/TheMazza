@@ -62918,16 +62918,16 @@
   "fromRegister": true,
   "born": 1852,
   "died": null,
-  "bornText": "c. 22 September 1852",
+  "bornText": "22 November 1852",
   "diedText": "",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 22 September 1852",
+    "date": "22 November 1852",
     "year": 1852,
     "place": "Scilla",
-    "text": "c. 22 September 1852"
+    "text": "22 November 1852"
    }
   ],
   "birthPlace": "Scilla",
@@ -62936,17 +62936,26 @@
   "trade": "",
   "sources": [],
   "registerSources": [
-   "Scilla, Nati 1852, annual index (an_ua2002907, the 1852 supplement's Tavola)"
+   "Scilla, Nati 1852, atto 234 (supplementary register an_ua2002907, image 22)",
+   "annual index at the end of the same register"
   ],
-  "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI, from the index alone: Rocco, born at Scilla about 22 September 1852, act 234, the month read with a query by the reader and the act not opened. The index names both parents with their usual forms (Dom.co and Sofi Annunziata), which is why he is listed; he is held as an index reading until the act is opened. A brother of Candeloro (b. 1847), Michele (b. 1855) and Pasquale (b. 1860). TWO DIFFERENT PEOPLE from the tree's Rocco Donato, son of Michele Donato and Cosima Perina, and from the Rocco Donato born in 1861 to Santo and Santa Barbera (read from an index).",
+  "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI, READ IN HIS BIRTH ACT. Domenico Donato, thirty-six, marinaro, presented the boy and named him Rocco; the mother is written Annunziata Sofi, thirty-five, his lawful wife. The witnesses were D. Emmanuele Bellantoni, sixty, proprietario, and D. Giovan Battista Mantella or Mauletta, thirty (surname not settled). Domenico signed the act himself. The margin carries no later note. An earlier entry here gave about 22 September 1852 from the annual index, with the month read with a query: the act says November. A brother of Candeloro (b. 1847), Michele (b. 1855) and Pasquale (b. 1860). TWO DIFFERENT PEOPLE from the tree’s Rocco Donato, son of Michele Donato and Cosima Perina, and from the Rocco Donato born in 1861 to Santo and Santa Barbera (read from an index).",
   "registerGen": "5",
   "photos": [],
   "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "certain",
+    "what": "Scilla, Nati 1852, atto 234 (an_ua2002907, image 22), read at the image",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "Birth date — HIS BIRTH ACT SAYS 22 NOVEMBER 1852. Scilla, Nati 1852, atto 234: born at nine o’clock on the twenty-second of the current month, November, to Domenico Donato, marinaro, and Annunziata Sofi, and declared the same day. The act stands in the supplementary register, which begins on 5 October, so a September date could not have been entered there."
+  ],
   "onSpine": false,
   "ancGen": null
  },
