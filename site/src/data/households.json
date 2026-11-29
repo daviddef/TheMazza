@@ -13420,6 +13420,23 @@
   "born": null
  },
  {
+  "name": "Domenico Barbuto",
+  "head": "domenico-barbuto",
+  "headId": "@Rdomenico-barbuto@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Briatico",
+  "born": null
+ },
+ {
   "name": "Domenico Bassi",
   "head": "domenico-bassi",
   "headId": "@Rdomenico-bassi@",
@@ -13451,6 +13468,23 @@
    }
   ],
   "place": "Scilla",
+  "born": null
+ },
+ {
+  "name": "Elisabetta Grasso",
+  "head": "elisabetta-grasso",
+  "headId": "@Relisabetta-grasso@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Briatico",
   "born": null
  },
  {

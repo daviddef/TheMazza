@@ -25306,7 +25306,22 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rdomenico-barbuto@",
+    "name": "Domenico Barbuto",
+    "slug": "domenico-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Relisabetta-grasso@",
+    "name": "Elisabetta Grasso",
+    "slug": "elisabetta-grasso",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@I382@",
@@ -25325,8 +25340,16 @@
    }
   ],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented addition",
+    "what": "Potenzoni, Nati 1812-1837 (an_ua37927182), 1813 atto 9 and 1816 atto 7; Potenzoni, allegati ai matrimoni (an_ua37924121), images 524-525; read at the image",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "THE TREE HAS HIM WITH NO DATES AND NO PARENTS. A certified copy of his death act, filed with his daughter Rafaela’s marriage papers of 1841, names him son of the late Domenico Barbuto and Elisabetta Grasso, aged thirty-four, dead in his own house at Potenzoni on 19 March 1821. THE DATE CANNOT BE RIGHT AS IT STANDS: the copy of Rafaela’s birth act in the same bundle has him present the child on 23 April 1821. Both copies write the year the same way, so one carries a wrong date; which one is not settled. He was dead by October 1834. That this is the tree’s Giuseppe rests on the wife’s name, which the tree spells Lesto."
+  ],
   "onSpine": true,
   "ancGen": 8
  },
@@ -25375,8 +25398,22 @@
    }
   ],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented addition",
+    "what": "Potenzoni, Nati 1812-1837 (an_ua37927182), 1813 atto 9; Potenzoni, Matrimoni (an_ua37923835), 1834 atto 6 and 1841 atto 1; Potenzoni, allegati ai matrimoni (an_ua37924121), image 524; read at the image",
+    "href": "/corrections"
+   },
+   {
+    "kind": "documented",
+    "what": "Potenzoni, Nati 1813 atto 9 (an_ua37927182); Matrimoni 1834 atto 6 and 1841 atto 1 (an_ua37923835)",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "The family tree writes her Saveria LESTO. The acts of 1813, 1821, 1834 and 1841 read SESTO (or Sesta). Living at Potenzoni in October 1834. Her parents are not named in any act read here.",
+   "Surname — SESTO (also Sesta). The birth act of her son Francesco in 1813, the 1821 birth copy and the marriage acts of her daughters in 1834 and 1841 write her so."
+  ],
   "onSpine": true,
   "ancGen": 8
  },
@@ -45537,6 +45574,52 @@
   "ancGen": null
  },
  {
+  "id": "@Rcaterina-barbuto@",
+  "slug": "caterina-barbuto",
+  "name": "Caterina Barbuto",
+  "key": "Caterina Barbuto (b. 1816)",
+  "given": "Caterina",
+  "surname": "Barbuto",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1816,
+  "died": null,
+  "bornText": "28 February 1816",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "28 February 1816",
+    "year": 1816,
+    "place": "Briatico",
+    "text": "28 February 1816"
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Potenzoni, Nati 1812-1837 (an_ua37927182), 1816 atto 7, image 37",
+   "Potenzoni, Matrimoni (an_ua37923835), 1834 atto 6, images 130-131",
+   "both read at the image"
+  ],
+  "registerNote": "Daughter of Giuseppe Barbuto and Saveria Sesto. Married Gregorio Landro, twenty-nine, bracciale, of Potenzoni, son of the late Angelo Landro and Anna Alessandria: promise 11 October 1834, celebrated the same day. The 1834 act calls her eighteen, daughter of the late Giuseppe Barbuto and Saveria Sesto. The father’s surname in the 1816 birth act is written in a form that looks like «Borrutto» and the first letter of the mother’s surname is unclear; the identification rests on the given name, the age at marriage, the village and the mother.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rcaterina-cichello@",
   "slug": "caterina-cichello",
   "name": "Caterina Cichello",
@@ -48624,6 +48707,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rdomenico-barbuto@",
+  "slug": "domenico-barbuto",
+  "name": "Domenico Barbuto",
+  "key": "Domenico Barbuto (d. 1786)",
+  "given": "Domenico",
+  "surname": "Barbuto",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1786,
+  "bornText": "",
+  "diedText": "24 September 1786",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Briatico",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "24 September 1786",
+    "year": 1786,
+    "place": "",
+    "text": "24 September 1786"
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Potenzoni, allegati ai matrimoni (an_ua37924121), images 525-526, read at the image"
+  ],
+  "registerNote": "Husband of Elisabetta Grasso. An extract made by the archpriest of Potenzoni on 18 April 1841 from folio 40 of the parish death book enters «Dominicus Barbuto vir Elisabeth Grasso», of Potenzoni, about seventy, buried in the church, under 24 September 1786. Named as the father of Giuseppe Barbuto in the 1821 copy.",
+  "registerGen": "9",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 9
+ },
+ {
   "id": "@Rdomenico-bassi@",
   "slug": "domenico-bassi",
   "name": "Domenico Bassi",
@@ -49157,6 +49300,58 @@
   "corrections": [],
   "onSpine": false,
   "ancGen": null
+ },
+ {
+  "id": "@Relisabetta-grasso@",
+  "slug": "elisabetta-grasso",
+  "name": "Elisabetta Grasso",
+  "key": "Elisabetta Grasso (wife of Domenico Barbuto)",
+  "given": "Elisabetta",
+  "surname": "Grasso",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Briatico",
+    "text": ""
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Potenzoni, allegati ai matrimoni (an_ua37924121), images 525-526, read at the image"
+  ],
+  "registerNote": "Mother of Giuseppe Barbuto. Not the Antonia Grasso whom the tree gives as a wife of Fortunato Anile; no relation between the two has been seen.",
+  "registerGen": "9",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 9
  },
  {
   "id": "@Rferdinando-nicotra@",
@@ -50555,6 +50750,50 @@
   ],
   "registerNote": "Husband of Giuseppa Suderi, Maria Suderi's sister, married at S. Giovanni on 23 June 1830 with the church celebration on the 24th. The act gives his parents as a father of seventy, a contadino of Giarre whose given name reads Civino or Girino and is not settled, and a mother of sixty whose surname reads Arbanega or Albanese and is not settled either; neither is entered here as a person, because a name that cannot be read is not a name. He is recorded because he marries into this family, not for his own line.",
   "registerGen": "6",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rfrancesco-barbuto@",
+  "slug": "francesco-barbuto",
+  "name": "Francesco Barbuto",
+  "key": "Francesco Barbuto (b. 1813)",
+  "given": "Francesco",
+  "surname": "Barbuto",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1813,
+  "died": null,
+  "bornText": "24 July 1813",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "24 July 1813",
+    "year": 1813,
+    "place": "Briatico",
+    "text": "24 July 1813"
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Potenzoni, Nati 1812-1837 (an_ua37927182), 1813 atto 9, image 13, read at the image"
+  ],
+  "registerNote": "Son of Giuseppe Barbuto, forty, entered as «proprietario», and Saveria Sesto, thirty-two, his wife. The act gives the child the name Francesco. A brother of Antonio Barbuto only in so far as the family tree makes Antonio the son of this couple: no act read here names Antonio as their son.",
+  "registerGen": "7",
   "photos": [],
   "parents": [],
   "children": [],
@@ -63942,6 +64181,52 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rrafaela-barbuto@",
+  "slug": "rafaela-barbuto",
+  "name": "Rafaela Barbuto",
+  "key": "Rafaela Barbuto (b. 1821)",
+  "given": "Rafaela",
+  "surname": "Barbuto",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1821,
+  "died": null,
+  "bornText": "23 April 1821",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "23 April 1821",
+    "year": 1821,
+    "place": "Briatico",
+    "text": "23 April 1821"
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Potenzoni, allegati ai matrimoni (an_ua37924121), images 524-526",
+   "Potenzoni, Matrimoni (an_ua37923835), 1841 atto 1, images 177-181",
+   "read at the image"
+  ],
+  "registerNote": "Daughter of Giuseppe Barbuto and Saveria Sesto, in the 1821 birth copy and the 1841 act. Married Domenico Casuscelli, twenty-three, born at San Costantino, bracciale, son of the late Domenico Casuscelli and Caterina Varone: promise 19 April 1841. The act’s margin gives the church celebration as 19 April and the yearly table gives 29 April 1841.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],

@@ -1837,6 +1837,44 @@
       "id": "barbuto",
       "cards": [
         {
+          "name": "Domenico Barbuto",
+          "years": "d. 1786",
+          "origin": "Briatico",
+          "originGrade": "doc",
+          "spouse": "Elisabetta Grasso",
+          "spouseOrigin": "of Briatico",
+          "atPlace": "",
+          "atYear": "",
+          "living": false,
+          "person": "domenico-barbuto",
+          "title": "Domenico Barbuto: born Briatico; died 24 September 1786",
+          "spousePerson": "elisabetta-grasso",
+          "flags": [
+            {
+              "kind": "today",
+              "line": "from",
+              "place": "Briatico",
+              "svg": "italy-flags--era-1946.svg",
+              "flag": "italy-flags--era-1946",
+              "country": "IT",
+              "year": null,
+              "label": "from Briatico: Italy today",
+              "grade": "doc"
+            },
+            {
+              "kind": "today",
+              "line": "spouse",
+              "place": "Briatico",
+              "svg": "italy-flags--era-1946.svg",
+              "flag": "italy-flags--era-1946",
+              "country": "IT",
+              "year": null,
+              "label": "spouse of Briatico: Italy today",
+              "grade": "doc"
+            }
+          ]
+        },
+        {
           "name": "Giuseppe Barbuto",
           "years": "",
           "origin": "Potenzioni",

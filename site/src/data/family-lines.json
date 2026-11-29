@@ -874,9 +874,27 @@
    "id": "barbuto",
    "title": "Barbuto",
    "page": "/barbuto/",
-   "status": "family-lore",
-   "statusNote": "every generation drawn here rests on the family's tree",
+   "status": "documented",
+   "statusNote": "the oldest generation drawn is itself on a document",
+   "span": [
+    1786,
+    null
+   ],
    "cards": [
+    {
+     "name": "Domenico Barbuto",
+     "years": "d. 1786",
+     "origin": "Briatico",
+     "originGrade": "doc",
+     "spouse": "Elisabetta Grasso",
+     "spouseOrigin": "of Briatico",
+     "atPlace": "",
+     "atYear": "",
+     "living": false,
+     "person": "domenico-barbuto",
+     "title": "Domenico Barbuto: born Briatico; died 24 September 1786",
+     "spousePerson": "elisabetta-grasso"
+    },
     {
      "name": "Giuseppe Barbuto",
      "years": "",

@@ -1947,7 +1947,7 @@
   {
    "gen": 9,
    "possible": 512,
-   "found": 9,
+   "found": 11,
    "people": [
     {
      "id": "@Rarlotta-antonio@",
@@ -1984,6 +1984,23 @@
      "comp": 0
     },
     {
+     "id": "@Rdomenico-barbuto@",
+     "slug": "domenico-barbuto",
+     "name": "Domenico Barbuto",
+     "surname": "Barbuto",
+     "born": null,
+     "died": 1786,
+     "bornText": "",
+     "diedText": "24 September 1786",
+     "fromRegister": true,
+     "registerSources": [
+      "Potenzoni, allegati ai matrimoni (an_ua37924121), images 525-526, read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Briatico",
+     "comp": 0
+    },
+    {
      "id": "@Rdomenica-cosentino@",
      "slug": "domenica-cosentino",
      "name": "Domenica Cosentino",
@@ -2015,6 +2032,23 @@
      ],
      "living": false,
      "birthPlace": "Scilla",
+     "comp": 0
+    },
+    {
+     "id": "@Relisabetta-grasso@",
+     "slug": "elisabetta-grasso",
+     "name": "Elisabetta Grasso",
+     "surname": "Grasso",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": true,
+     "registerSources": [
+      "Potenzoni, allegati ai matrimoni (an_ua37924121), images 525-526, read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Briatico",
      "comp": 0
     },
     {
@@ -2105,6 +2139,10 @@
      "n": 7
     },
     {
+     "name": "Briatico",
+     "n": 2
+    },
+    {
      "name": "Briatico, Vibo Valentia, Calabria",
      "n": 2
     }
@@ -2154,6 +2192,6 @@
    ]
   }
  ],
- "total": 118,
+ "total": 120,
  "deepest": 10
 }
