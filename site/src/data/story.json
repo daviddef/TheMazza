@@ -488,16 +488,16 @@
         },
         {
           "id": "rosario-5",
-          "grade": "lore",
-          "text": "The family's tree gives Rosario three sons, Orazio, Ignazio and [Giovanni](person:giovanni-mazza-3), by a wife it calls only Leonarda. An Orazio Mazza was born at Piedimonte in October 1877, and one page of this archive counts him as theirs; another shows that his mother was a different Leonarda, living in a different street. Until that act is settled, [Orazio](person:orazio-mazza) is the tree's.",
+          "grade": "inf",
+          "text": "The family's tree gives Rosario three sons, Orazio, Ignazio and [Giovanni](person:giovanni-mazza-3), by a wife it calls only Leonarda. The registers show all three names. Giovanni married Maria Costanzo at Piedimonte on 13 July 1902, and Ignazio married Concetta Strano there on 27 January 1910; each act names Rosario and Leonarda Bonanno. Orazio, born at Piedimonte on 21 October 1877, married Rosa Curcuruto at Linguaglossa on 26 January 1905. The civil act calls his mother Bonaccorso and the church entry for the same wedding calls her Bonanno, as happens to a brother's burial entry of 1872. So the two spellings are one woman, and the birth act of 1877 belongs to this household. That the man born in 1877 is the tree's [Orazio](person:orazio-mazza), whom it dates 1883, is the archive's inference from his wives and the names of two sons.",
           "evidence": [
             {
               "href": "person:orazio-mazza",
-              "why": "«the obvious act is somebody else's»"
+              "why": "«the register has an Orazio of 1877»"
             },
             {
               "href": "/the-hundred-and-ten/",
-              "why": "Where the same act is counted for this household"
+              "why": "The join of the sons, with the acts"
             }
           ],
           "tbc": "The archive's pages disagree whether Nati 1877 atto 168 belongs to this household."
@@ -538,7 +538,7 @@
         {
           "id": "rosario-9",
           "grade": "doc",
-          "text": "He died on 15 November 1924 at Presa, in the comune of Piedimonte Etneo, at seventy-nine. The death act names his father Mariano, his mother Maria Catalano and his wife Leonarda Bonanno, and it is the paper that made the deepest Sicilian generation of this archive a document rather than an inference. Leonarda was alive in 1910. When she died, no paper yet says.",
+          "text": "He died on 15 November 1924 at Presa, in the comune of Piedimonte Etneo, at seventy-nine. The death act names his father Mariano, his mother Maria Catalano and his wife Leonarda Bonanno, and it is the paper that made the deepest Sicilian generation of this archive a document rather than an inference. Banns of March 1926 still write Leonarda as living at Piedimonte. When she died, no paper yet says.",
           "evidence": [
             {
               "href": "/mazza/#sicily-at-last",
@@ -553,7 +553,7 @@
       ],
       "tree": {
         "glyph": "field",
-        "note": "Orazio's outline is dotted: he is the family tree's son, and the archive's own pages disagree about his birth act. The others are in registers.",
+        "note": "Orazio's outline is dashed: a birth act of 1877 is in the register, and tying it to the tree's Orazio is the archive's inference. The others are in registers.",
         "thread": "salvatore1",
         "rows": [
           {
@@ -627,15 +627,15 @@
               {
                 "id": "ignazio",
                 "name": "Ignazio",
-                "years": "c. 1887",
+                "years": "b. 1886",
                 "grade": "doc",
                 "person": "ignazio-mazza"
               },
               {
                 "id": "orazio",
                 "name": "Orazio",
-                "years": "in the tree",
-                "grade": "lore",
+                "years": "b. 1877",
+                "grade": "inf",
                 "person": "orazio-mazza"
               }
             ]
@@ -680,7 +680,7 @@
           "href": "person:mariano-mazza-1872"
         },
         {
-          "title": "Orazio, and the act that is somebody else's",
+          "title": "Orazio, born 1877 or 1883",
           "href": "person:orazio-mazza"
         }
       ]
@@ -770,11 +770,11 @@
         {
           "id": "salvatore-5",
           "grade": "inf",
-          "text": "Their children are scattered across the papers of two countries. [Rosario](person:rosario-mazza-1899), the eldest the archive knows, was born on 20 February 1899, a date that comes from an Australian internment file. [Michele](person:michele-mazza) was born about 1909. Queensland death registrations name Salvatore and Maria as the parents of both. The archive takes [Sebastiano](person:sebastiano-mazza), born on 22 October 1920, for their son as well: the family's tree puts him in that household, beside the brothers the registrations prove, though the act of his own birth has not been opened.",
+          "text": "Their children are scattered across the papers of two countries. [Rosario](person:rosario-mazza-1899), the eldest the archive knows, was born at Riposto on 22 February 1899, by his birth act there. [Michele](person:michele-mazza) was born about 1909. Queensland death registrations name Salvatore and Maria as the parents of both. The archive takes [Sebastiano](person:sebastiano-mazza), born on 22 October 1920, for their son as well: the family's tree puts him in that household, and an index of the Piedimonte baptisms names a Sebastianus born on 20 October 1920 to the same parents, though neither that page nor his civil birth act has been opened.",
           "evidence": [
             {
               "href": "person:rosario-mazza-1899",
-              "why": "NAA MP1103/1, Q8110: «Date of birth - 20 February 1899»"
+              "why": "Riposto, Nati 1899 atto 73, read at the image: born on the 22nd"
             },
             {
               "href": "/queensland/",
@@ -786,7 +786,7 @@
             },
             {
               "href": "person:sebastiano-mazza",
-              "why": "His parents, by the tree and the index; the Piedimonte act not yet opened"
+              "why": "His parents, by the tree and two indexes; no birth or baptism page of his opened"
             }
           ]
         },
@@ -807,7 +807,7 @@
         {
           "id": "salvatore-6",
           "grade": "doc",
-          "text": "Michele went first, and alone. On 21 April 1925 the *Palermo*, out of Messina, landed him at Brisbane, at about sixteen. A Queensland death registration dated 14 November 1926 is his, in a country district, not in Brisbane. The index writes him *Michali*, his father *Salvatori* and his mother *Maria Lecota*, which is how a Queensland clerk heard Nicotra. He had been in the country nineteen months. The index gives a date and a number, not a grave, and the archive does not know where he lies, or why he went.",
+          "text": "Michele went first, and alone. On 21 April 1925 the *Palermo*, out of Messina, landed him at Brisbane. A Queensland death registration dated 14 November 1926 is his, in a country district, not in Brisbane. The index writes him *Michali*, his father *Salvatori* and his mother *Maria Lecota*, which is how a Queensland clerk heard Nicotra. A cemetery card gives *Michali Mazza*, buried at Innisfail on 15 November 1926, aged 20, which is older than the family tree makes him. He had been in the country nineteen months. The archive does not know why he went.",
           "evidence": [
             {
               "href": "/queensland/",
@@ -1783,15 +1783,15 @@
           "href": "/mazza/#scan-pe-matr1836-atto17"
         },
         {
-          "text": "**When Mariano, Maria Catalano and Leonarda Bonanno died.** The Piedimonte death registers after 1871, and after 1910.",
+          "text": "**When Mariano, Maria Catalano and Leonarda Bonanno died.** The Piedimonte death registers after 1871, and after March 1926.",
           "href": "/people/mariano-mazza-1809/"
         },
         {
-          "text": "**Which Orazio is Rosario's son.** The Piedimonte births of 1874 to 1876, and from 1884, unread at the M section.",
+          "text": "**Whether Orazio married a third time.** Banns of 1926 name one woman and a note on his birth act, dated 1927, another; no act of either marriage has been seen.",
           "href": "/people/orazio-mazza/"
         },
         {
-          "text": "**Where Michele lies, and why he went.** The image of his Queensland death registration, 1926/C/3983, which names the place.",
+          "text": "**Where in Innisfail cemetery Michele lies, and why he went.** A card puts his burial there on 15 November 1926; the plot rests on a volunteer's memorial. The death certificate or the council would settle it.",
           "href": "/queensland/"
         },
         {
@@ -1898,10 +1898,6 @@
     "mapNote": "The maps: coastlines and borders from Natural Earth (public domain, naturalearthdata.com), simplified and clipped for this page. Town dots stand at this archive's own gazetteer coordinates, and only where a document or the family's tree puts the family. A solid leg has a document at each end; a dashed leg is inferred; a dotted leg rests on the family's tree; a route nobody has recorded is listed and not drawn. The living are not placed on a map."
   },
   "conflicts": [
-    {
-      "chapter": "rosario",
-      "note": "Orazio: The Hundred and Ten counts Piedimonte Etneo, Nati 1877, atto 168 (21 October 1877) as Rosario and Leonarda's son and one of its five records; Orazio's own page and the corrections say that act belongs to the other Rosario Mazza of the town, whose wife was Leonarda Monacorso, of via Grotta Nicodemo. The name-line page gives Rosario that street too."
-    },
     {
       "chapter": "rosario",
       "note": "Leonarda's age at marriage: The Mazza page says the 1871 act enters her as twenty-six; What Has Been Read reads the same papers as «ventitré compiuti», twenty-three. Her birth act of 1843 makes her twenty-seven."

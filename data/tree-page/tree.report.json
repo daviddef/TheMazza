@@ -1,9 +1,9 @@
 {
  "individuals": 998,
- "kept": 748,
- "living": 220,
+ "kept": 751,
+ "living": 217,
  "living_policy": "omit",
- "undated_dropped": 53,
+ "undated_dropped": 50,
  "birth_year_estimated": 323,
  "death_year_estimated": 545,
  "placed_from_relative": 51,
@@ -53,19 +53,21 @@
  "canvas_extras": {
   "undrawn_detailed": 26,
   "undrawn_without_dates_conflict": 8,
-  "name_only_cards": 357,
+  "name_only_cards": 354,
   "living": 132,
-  "no_death_recent_or_undated": 225,
+  "no_death_recent_or_undated": 222,
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 320,
+  "people_coloured_by_a_catalogued_family": 322,
   "catalogue_families_present": [
    "barbuto",
+   "bonanno",
    "caratozzolo",
    "cassaniti",
    "casuscelli",
    "collia",
+   "curcuruto",
    "d-agostino",
    "faro",
    "mazza",

@@ -45,7 +45,9 @@ REGISTERISH = ("birth register", "marriage register", "death record",
                "birth record", "marriage record", "birth act", "marriage act",
                "death act", "births", "baptism", "processetti", "documented")
 NOT_ACTS = ("cemeter", "burial", "plot", "interment", "passenger", "shipping",
-            "naa", "index", "ellis", "manifest", "census")
+            "naa", "index", "ellis", "manifest", "census",
+            # a United States naturalisation petition names spouse and children, not parents
+            "petition")
 
 def has_act(p):
     for r in p.get("records", []) or []:

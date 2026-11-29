@@ -2902,3 +2902,7 @@ and the correction "Missing people — GIOVANNA ROMANO'S SISTERS" already record
 
 Those rows record the name index; they do not record that the three death acts were opened.
 
+
+## 29 November 2026: Bonaccorso is Bonanno
+
+There is no second Rosario Mazza married to a second Leonarda. Leonarda Bonanno is also written Bonaccorso or Buonaccorso (parish burial 1872, birth 1877, civil marriage 1905, banns 1926; the 1905 church entry writes Bonanno). Earlier passages here that separate the two households are withdrawn.
