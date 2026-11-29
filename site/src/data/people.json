@@ -33810,6 +33810,13 @@
     "slug": "rosario-mazza-3",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Regidio-mazza@",
+    "name": "Egidio Mazza",
+    "slug": "egidio-mazza-1923",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -33823,12 +33830,18 @@
   "siblings": [],
   "records": [
    {
+    "kind": "documented addition",
+    "what": "Linguaglossa, Matrimoni 1905 atto 6; Piedimonte Etneo, Pubblicazioni 1926, Presa, n. 4 (FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929), read at the image 29 November 2026; Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026",
+    "href": "/corrections"
+   },
+   {
     "kind": "documented",
     "what": "Linguaglossa, Matrimoni 1905 atto 6; Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026",
     "href": "/corrections"
    }
   ],
   "corrections": [
+   "SHE IS IN THE FAMILY TREE, which calls her only «Rosa 1 st wife»: this entry and the tree's were joined into one page on 30 November 2026, on the owner's word. MARRIED ORAZIO MAZZA (b. 1877) at LINGUAGLOSSA on 26 January 1905: Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The banns of March 1926 list a copy of her death act from Linguaglossa among his papers; the act itself has not been seen. She was dead by 1 August 1924, when the death act of her son Egidio calls her so.",
    "The first wife, named — Rosa Curcuruto, 21 at her marriage at Linguaglossa on 26 January 1905, born there to Leonardo Curcuruto and the late Natala Vecchio. She was dead by 1 August 1924: the death act of her son Egidio, born at Linguaglossa about 1923, calls her the late Rosa Curcuruto."
   ],
   "onSpine": false,
@@ -49953,6 +49966,13 @@
     "id": "@I159@",
     "name": "Orazio Mazza",
     "slug": "orazio-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I530@",
+    "name": "Rosa 1 st wife",
+    "slug": "rosa-1-st-wife",
     "living": false,
     "via": "read"
    }
@@ -66412,59 +66432,6 @@
     "via": "read"
    }
   ],
-  "children": [],
-  "spouses": [],
-  "siblings": [],
-  "records": [],
-  "corrections": [],
-  "onSpine": false,
-  "ancGen": null
- },
- {
-  "id": "@Rrosa-curcuruto@",
-  "slug": "rosa-curcuruto",
-  "name": "Rosa Curcuruto",
-  "key": "Rosa Curcuruto (first wife of Orazio Mazza, daughter of Leonardo)",
-  "given": "Rosa",
-  "surname": "Curcuruto",
-  "sex": "",
-  "living": false,
-  "fromRegister": true,
-  "born": 1884,
-  "died": null,
-  "bornText": "c. 1884",
-  "diedText": "before 14 March 1926",
-  "events": [
-   {
-    "what": "born",
-    "tag": "BIRT",
-    "date": "c. 1884",
-    "year": 1884,
-    "place": "Linguaglossa",
-    "text": "c. 1884"
-   },
-   {
-    "what": "died",
-    "tag": "DEAT",
-    "date": "",
-    "year": null,
-    "place": "",
-    "text": "before 14 March 1926"
-   }
-  ],
-  "birthPlace": "Linguaglossa",
-  "deathPlace": "",
-  "burialPlace": "",
-  "trade": "",
-  "sources": [],
-  "registerSources": [
-   "Linguaglossa, Matrimoni 1905 atto 6",
-   "Piedimonte Etneo, Pubblicazioni 1926, Presa, n. 4 (FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929), read at the image 29 November 2026"
-  ],
-  "registerNote": "MARRIED ORAZIO MAZZA (b. 1877) at LINGUAGLOSSA on 26 January 1905: Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The banns of March 1926 list a copy of her death act from Linguaglossa among his papers; the act itself has not been seen.",
-  "registerGen": "4",
-  "photos": [],
-  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],

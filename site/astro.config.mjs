@@ -50,5 +50,7 @@ export default defineConfig({
     '/roots': '/trees/',
     /* 30 November 2026: the page for the Orazio Mazza born 1877 was joined into the family tree's Orazio. */
     '/people/orazio-mazza-1877': '/people/orazio-mazza/',
+    /* The same day: Rosa Curcuruto, his first wife, was joined into the tree's «Rosa 1 st wife». */
+    '/people/rosa-curcuruto': '/people/rosa-1-st-wife/',
     ...whoRedirect },
 });
