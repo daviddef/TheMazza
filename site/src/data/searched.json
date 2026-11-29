@@ -32452,5 +32452,89 @@
    "Costa",
    "Barbagallo"
   ]
+ },
+ {
+  "key": "src/antenati-mascali-nati-1839-1846-patane-suderi-4ea68b",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Mascali, Nati 1839 to 1846 (an_ua70309, an_ua70310, an_ua70311, an_ua70312, an_ua70313, an_ua70314, an_ua70315)",
+  "scope": "an_ua70310, images 71-72 and 98-99, and an_ua70313, images 68-69 and 94-96: birth act 69 of 1840 and act 65 of 1843 with their annual tables. an_ua70309 images 86-88, an_ua70311 images 97-99, an_ua70312 images 109-110, an_ua70314 images 104-106 and an_ua70315 images 102-103: the annual tables of 1839, 1841, 1842, 1845 and 1846, for children of Alfio Patane and Maria Suderi and for Mazza births.",
+  "result": "Found two birth acts, both read at the image. 11 October 1840, act 69: Giuseppa, daughter of Alfio Patanè, 40, and Maria Scudieri his wife, 40, born at Mascali; until now she was known from her death a month later. 24 October 1843, act 65: Leonardo, a son new to this archive, of Alfio Patanè, 42, and Maria Scuderi his wife, born in a house of the Nunziata quarter. No other child of this couple among the P lines of the 1839, 1841, 1842, 1845 and 1846 tables. No Mazza or Marza child in the M lines of any of the seven tables. Seen, not linked: Alfio Nicotra and Carmela Scuderi, with a daughter Venera in 1840 and a son Giuseppe in 1842. Reach: the tables run by the child surname and only those lines were searched, so a Mazza or Suderi mother of a child of another surname is not covered; no 1844 volume is saved for this search; the 1840, 1842 and 1843 tables are faded or damaged. Terms: Patane, Patanè, Patania; Suderi, Sudero, Lo Sudero, Scudieri, Scuderi; Mazza, Marza.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua70309/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70309/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70310/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70311/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70312/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70313/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70314/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70315/"
+  ],
+  "tags": [
+   "Patane",
+   "Suderi",
+   "Mazza",
+   "Nicotra"
+  ],
+  "for": [
+   [
+    "/people/giuseppa-patane/",
+    "Giuseppa Patane"
+   ],
+   [
+    "/people/leonardo-patane-1843/",
+    "Leonardo Patane"
+   ],
+   [
+    "/people/alfio-patane/",
+    "Alfio Patane"
+   ],
+   [
+    "/people/maria-sudero/",
+    "Maria Sudero"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/giuseppa-patane/",
+    "Giuseppa Patane"
+   ],
+   [
+    "/people/leonardo-patane-1843/",
+    "Leonardo Patane"
+   ],
+   [
+    "/people/alfio-patane/",
+    "Alfio Patane"
+   ],
+   [
+    "/people/maria-sudero/",
+    "Maria Sudero"
+   ]
+  ]
+ },
+ {
+  "key": "src/antenati-mascali-morti-1831-all-acts-e78ef2",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Mascali, Morti 1831 (an_ua70205)",
+  "scope": "an_ua70205, images 3-55 and 59: all 105 death acts of 1831 and part of the closing table, for Mazza or Marza, Nicotra, Daidone and Murabito as the dead or as parents.",
+  "result": "All acts 1 to 105 read at the image, the faded pages with the contrast raised. No Nicotra, Daidone, Mazza, Marza or Murabito among the dead. Act 74, the table entry that had stopped the earlier search, is Francesco Marano, 2, son of Maestro Leonardo Marano, miller, and Maria D'Urso, 25 September 1831. One Nicotra is named as a parent: act 3, January 1831, Leonarda Gangemi, 50, wife of Filippo Barbagallo, daughter of the late Venero Gangemi and the late Giuseppa Nicotra; seen, not linked. No Mazza, Marza or Murabito seen as a parent. This replaces the earlier rows that left the year unfinished. Reach: the acts on about images 46 to 55 are faint; the names were read there and some parent surnames are doubtful. Terms: Mazza, Marza; Nicotra; Daidone; Murabito, Morabito, Marabito.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua70205/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua70205/"
+  ],
+  "tags": [
+   "Mazza",
+   "Nicotra",
+   "Daidone",
+   "Murabito",
+   "Barbagallo",
+   "Morabito"
+  ],
+  "logOnly": true,
+  "nobody": true
  }
 ]
