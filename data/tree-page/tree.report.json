@@ -1,11 +1,11 @@
 {
- "individuals": 998,
- "kept": 751,
+ "individuals": 1002,
+ "kept": 755,
  "living": 217,
  "living_policy": "omit",
  "undated_dropped": 50,
- "birth_year_estimated": 323,
- "death_year_estimated": 545,
+ "birth_year_estimated": 325,
+ "death_year_estimated": 547,
  "placed_from_relative": 51,
  "dropped_unplaced": 17,
  "unresolved_places": {
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1130,
+  "in_file": 1134,
   "living_not_read": 132,
-  "not_living_read": 998
+  "not_living_read": 1002
  },
  "canvas_extras": {
   "undrawn_detailed": 26,
@@ -59,10 +59,11 @@
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 322,
+  "people_coloured_by_a_catalogued_family": 326,
   "catalogue_families_present": [
    "barbuto",
    "bonanno",
+   "briganti",
    "caratozzolo",
    "cassaniti",
    "casuscelli",
@@ -70,6 +71,7 @@
    "curcuruto",
    "d-agostino",
    "faro",
+   "fasone",
    "mazza",
    "morabito",
    "nicotra",
@@ -93,7 +95,7 @@
    {
     "name": "Mazza",
     "from_catalogue": true,
-    "people": 82
+    "people": 83
    },
    {
     "name": "Arena",
