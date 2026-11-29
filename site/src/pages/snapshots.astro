@@ -1,0 +1,15 @@
+---
+/* The record pictures this archive publishes, drawn by the kit. The rows are made by tools/snapshot_rows.py (from
+   data/register-reads.tsv and the captions the other register plates already carry) and sources/snapshots.psv. */
+import Base from "../layouts/Base.astro";
+import Snapshots from "@daviddef/archive-kit/components/Snapshots.astro";
+import { u } from "../lib/url.js";
+import S from "../data/snapshots.json";
+---
+<Base title="The Pages Themselves" eyebrow={`${S.count} register pictures`}
+  dek="The register pages and entries this archive publishes pictures of, from Sicily and Calabria, gathered in one place and grouped by book.">
+  <Snapshots rows={S.rows} u={u}
+    credit="The originals belong to the Archivio di Stato di Catania, di Catanzaro and di Reggio Calabria, and the pictures come from Antenati, the Italian state archives' portal."
+    note="Each caption is the archive's own, as written where the picture is first used, so some speak of that page. A viewer link opens the register on Antenati; the image number is beside it. Family photographs are not here: they are on Documents."
+    links={[["/sources/", "Sources"], ["/searched/", "What has been read"], ["/corrections/", "Corrections"], ["/documents/", "Documents"]]} />
+</Base>
