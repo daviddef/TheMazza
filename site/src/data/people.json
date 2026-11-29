@@ -1928,6 +1928,34 @@
     "slug": "giovanni-mazza-3",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Rmariano-mazza@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1872",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgaetano-mazza@",
+    "name": "Gaetano Mazza",
+    "slug": "gaetano-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosario-mazza@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1883",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsanto-mazza-2@",
+    "name": "Santo Mazza",
+    "slug": "santo-mazza-1882",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -8581,6 +8609,20 @@
     "id": "@I257@",
     "name": "Santa Donato",
     "slug": "santa-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-donato@",
+    "name": "Maria Donato",
+    "slug": "maria-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsanta-donato@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1895",
     "living": false,
     "via": "read"
    }
@@ -16617,6 +16659,34 @@
     "slug": "antonio-arena",
     "living": false,
     "via": "index"
+   },
+   {
+    "id": "@Rserafina-arena@",
+    "name": "Serafina Arena",
+    "slug": "serafina-arena",
+    "living": false,
+    "via": "index"
+   },
+   {
+    "id": "@Rclementina-arena@",
+    "name": "Clementina Arena",
+    "slug": "clementina-arena",
+    "living": false,
+    "via": "index"
+   },
+   {
+    "id": "@Rantonio-arena-2@",
+    "name": "Antonio Arena",
+    "slug": "antonio-arena-1902",
+    "living": false,
+    "via": "index"
+   },
+   {
+    "id": "@Rserafina-arena-2@",
+    "name": "Serafina Arena",
+    "slug": "serafina-arena-1912",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -17355,6 +17425,13 @@
     "slug": "maria-arena-2",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Rfortunato-arena@",
+    "name": "Fortunato Arena",
+    "slug": "fortunato-arena",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -23328,6 +23405,48 @@
     "slug": "michele-donato",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsanta-donato-2@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1845",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-donato@",
+    "name": "Pasquale Donato",
+    "slug": "pasquale-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-donato-2@",
+    "name": "Pasquale Donato",
+    "slug": "pasquale-donato-1849",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-maria-donato@",
+    "name": "Giovanni Maria Donato",
+    "slug": "giovanni-maria-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrocco-donato@",
+    "name": "Rocco Donato",
+    "slug": "rocco-donato-1852",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -23391,6 +23510,48 @@
     "id": "@I122@",
     "name": "Michele Donato",
     "slug": "michele-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsanta-donato-2@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1845",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-donato@",
+    "name": "Pasquale Donato",
+    "slug": "pasquale-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-donato-2@",
+    "name": "Pasquale Donato",
+    "slug": "pasquale-donato-1849",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-maria-donato@",
+    "name": "Giovanni Maria Donato",
+    "slug": "giovanni-maria-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrocco-donato@",
+    "name": "Rocco Donato",
+    "slug": "rocco-donato-1852",
     "living": false,
     "via": "read"
    }
@@ -25506,6 +25667,27 @@
     "slug": "antonio-barbuto",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Rfrancesco-barbuto@",
+    "name": "Francesco Barbuto",
+    "slug": "francesco-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcaterina-barbuto@",
+    "name": "Caterina Barbuto",
+    "slug": "caterina-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrafaela-barbuto@",
+    "name": "Rafaela Barbuto",
+    "slug": "rafaela-barbuto",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -25564,6 +25746,27 @@
     "slug": "antonio-barbuto",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Rfrancesco-barbuto@",
+    "name": "Francesco Barbuto",
+    "slug": "francesco-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcaterina-barbuto@",
+    "name": "Caterina Barbuto",
+    "slug": "caterina-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrafaela-barbuto@",
+    "name": "Rafaela Barbuto",
+    "slug": "rafaela-barbuto",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -44363,7 +44566,15 @@
   "registerNote": "THE SECOND ANTONIO, AND THAT IS THE FINDING. Rocco Arena and Generosa Costa baptised a son ANTONIO on 15 November 1896 and another son ANTONIO on 2 November 1902. IN THIS FAMILY'S PRACTICE THAT MEANS THE FIRST CHILD DIED and the name was given again -- the same reading this archive already made of ORAZIO ARENA'S TWO SONS NAMED DOMENICO at Scilla in 1856 and 1859. The export holds one «Antonio Arena» among Rocco's children with no dates. The tree's boy, born 1895 by its own date and five in the 1900 census, fits the 1896 birth and not this one. A New York death index entry of 1 August 1903 (certificate 22782), an Antoni Arena under a year old with father Rocco, is probably this child; the certificate has not been seen. The records are kept apart and nobody is merged. HIS MOTHER IS TRANSCRIBED «GENEROSA COLTA» -- one more of this data's garblings, beside Lecota for Nicotra, Postamo for Prostamo and Cupo for Crupi.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I249@",
+    "name": "Generosa Costa",
+    "slug": "generosa-costa",
+    "living": false,
+    "via": "index"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -45191,7 +45402,22 @@
   "registerNote": "MICHELE DONATO'S ELDER BROTHER, and named for the grandfather who has his own row above, and new to this archive. Married DOMENICA ROMANO, 21, a spinner, at Scilla on 11 December 1874. He was a sailor like his father, and unmarried before it. His existence is what the naming custom predicted: Domenico Donato was «figlio di Candeloro», so his first son should be a Candeloro, and here he is.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -46197,7 +46423,22 @@
   "registerNote": "Daughter of Giuseppe Barbuto and Saveria Sesto. Married Gregorio Landro, twenty-nine, bracciale, of Potenzoni, son of the late Angelo Landro and Anna Alessandria: promise 11 October 1834, celebrated the same day. The 1834 act calls her eighteen, daughter of the late Giuseppe Barbuto and Saveria Sesto. The father’s surname in the 1816 birth act is written in a form that looks like «Borrutto» and the first letter of the mother’s surname is unclear; the identification rests on the given name, the age at marriage, the village and the mother.",
   "registerGen": "7",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I390@",
+    "name": "Saveria Lesto",
+    "slug": "saveria-lesto",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -46973,7 +47214,15 @@
   "registerNote": "THE THIRD NEW YORK CHILD, and not in the family tree. HER RECORD MOVES THE HOUSEHOLD: her two elder siblings were baptised from 141 Mulberry and she from 198 MULBERRY, so the family shifted along the same street between 1898 and 1900. A DEATH, PROBABLY HERS: a Clementina Arena aged two, died 1 August 1903, parents typed as Roces and Jeni... Arena. The same index gives an Antoni Arena, son of Rocco, dying the same day. The index also dates her birth 18 December 1900, against 21 December here from the baptism transcript.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I249@",
+    "name": "Generosa Costa",
+    "slug": "generosa-costa",
+    "living": false,
+    "via": "index"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -51042,7 +51291,15 @@
   "registerNote": "A son of ROCCO ARENA'S BROTHER Giovanni, dead at ten days. NOT IN THE FAMILY TREE. His death act fixes the household at VIA GROTTE -- the same street where his brother Giuseppe would be born thirteen months later, at number 75 -- and calls his father a PESCATORE, as Giuseppe's birth act does.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I255@",
+    "name": "Concetta Russo",
+    "slug": "concetta-russo",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -51597,7 +51854,22 @@
   "registerNote": "Son of Giuseppe Barbuto, forty, entered as «proprietario», and Saveria Sesto, thirty-two, his wife. The act gives the child the name Francesco. A brother of Antonio Barbuto only in so far as the family tree makes Antonio the son of this couple: no act read here names Antonio as their son.",
   "registerGen": "7",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I390@",
+    "name": "Saveria Lesto",
+    "slug": "saveria-lesto",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -52807,7 +53079,15 @@
   "registerNote": "ANOTHER SON OF ROSARIO AND LEONARDA, AND THE NAMING CUSTOM CALLED HIM TOO. «Mazza Rosario, di anni trentadue, bracciante» declared him, born to «BONANNO LEONARDA, industriosa, sua moglie» in VIA S. BASILIO -- the same lane as his brother Mariano eight years earlier, and the mother's surname is given in full, which is what tells this household apart from the other Rosario-and-Leonarda in the town. GAETANO is the name the Sicilian custom gives after the MOTHER'S FATHER, and Leonarda's father is GAETANO BONANNO, named as such in the 1872 and 1873 acts. Witnesses Dimauro Salvatore, twenty-two, and Zappala Sebastiano, twenty-four. Not in the family tree, and his death has not been sought. DIED 10 SEPTEMBER 1880, aged four months (an_ua83453, image 59; read by a delegated reader).",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I23@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -54364,7 +54644,22 @@
   "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI, found in the 1858 birth index and read at the image: Giovanni Maria, born at Scilla on 6 April 1858, declared by the midwife Teresa Arena, daughter of the late Domenico, sixty; the parents' ages are written as 42 and 41, within the error these acts allow. Named for neither grandfather, so the naming custom does not explain him; Giovanni Maria is not found again (no death or marriage read), so he may have died young. A brother of Michele Donato (b. 3 October 1855) and of Pasquale (b. 1860).",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -60455,7 +60750,15 @@
   "registerNote": "A daughter of MICHELE DONATO and MARIA SOFI, and a sister of Nunziata Donato, dead at two years and four months. NOT IN THE FAMILY TREE. Her death act gives her father's trade -- PESCATORE -- and the family's address. UPDATE 18 NOVEMBER 2026: HER BIRTH ACT, Scilla Nati 1888 atto 229 (an_ua16601253, image 103): made on the 21st (read with a query) of October 1888 at 10.17 in the morning before the assessore delegato Luigi Minasi; born the same day at about 8.50 in the morning (day and hour doubtful), to Michele Donato, 33, marinaro, who declared her and signed, and Maria Sofi, his wife, a spinner living with him; the witnesses Giuseppe Arlotta? or Bellotta? and Guglielmo Nicola? (surnames and ages doubtful), who could not sign. This dates her birth to October 1888 and agrees with the 28 months of her death act.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I123@",
+    "name": "Maria Sofi",
+    "slug": "maria-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -62985,7 +63288,15 @@
   "registerNote": "SALVATORE MAZZA'S ELDER BROTHER, AND THE NAMING CUSTOM CALLED HIM. Rosario Mazza's first son is named for ROSARIO'S OWN FATHER -- exactly what the custom predicts -- which is a third independent pointer at Mariano Mazza (b. c. 1809) after the 1845 birth act and the «di Mariano» patronymic. Born in CONTRADA SAN BASILIO, the same lane the family is in when Salvatore is born eleven months later. ELEVEN MONTHS IS TIGHT: Salvatore was born 5 January 1873, so either this boy died in infancy or the two births are ten and a half months apart. Not in the family tree, and his death has not been sought. NOTE THE NAME: there are now THREE Mariano Mazza in this archive -- this baby, his grandfather (b. c. 1809), and the twentieth-century man in the family tree who is a son of the Orazio the tree dates 1883. All three are TWO DIFFERENT PEOPLE twice over -- this baby of 1872, his grandfather born about 1809, and the tree's twentieth-century namesake -- and they are filed apart on purpose so that no father= in this file can resolve to the wrong one. DIED 8 MARCH 1872, three and a half weeks old (an_ua83445, image 12; read by a delegated reader): that settles the 'eleven months is tight' puzzle: the next child, Salvatore, was born 5 January 1873. 29 NOV 2026: the parish burial entry headed 7 March 1872, n. 3 (read at the image on FamilySearch), calls him Marianus Mazza, aged 24 days, son of Rosarius and Leonarda BUONACCORSO. The civil act dates the death 2 am on 8 March. So Bonaccorso is a way this mother was written.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I23@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -64858,7 +65169,22 @@
   "registerNote": "THE CHILD THE NAMING CUSTOM PREDICTED, FOUND. Row 4 of the work list reasoned that Domenico Donato and Nunziata Sofi should have a PASQUALE for the maternal grandfather Pasquale Sofi. Here he is, with both parents named on his death act, and a wife: GENEROSA COSTA. UPDATE 17 NOVEMBER 2026: HIS BIRTH ACT, and the naming prediction was right to the day it was made: Pasquale, born at Scilla on 27 May 1860 to Domenico Donato, a marinaio, and Annunziata Sofi (the act's ages are 32 for each, which cannot be right for a man born in 1816: the ages in these acts are not relied on); declared by the midwife Giuseppa de Girolamo, the witnesses Epifanio d'Amico and Giuseppe Idone. He died at seventy-six on 20 April 1937. A PASQUALE born in 1849 to a Domenico Donato (the index reads the mother Sofi Lucia?, an Annunziata misread, and the act was not opened) is probably an earlier Pasquale who died young, since the name was given again in 1860; not claimed. UPDATE 18 NOVEMBER 2026: the 1849 Pasquale is found and read (see Pasquale Donato b. 1849): born 5 October 1849, act 186, mother written Nun?iata Sofi. He is therefore an earlier child of the same two parents, and the name was given again in 1860, which suggests he died young; no death act has been looked for.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -64903,7 +65229,22 @@
   "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI AND AN EARLIER PASQUALE THAN THE ONE OF 1860, TWO DIFFERENT PEOPLE WITH ONE NAME in one family: the name Pasquale (for the maternal grandfather Pasquale Sofi) was given in 1849 and again in 1860, which is the usual sign that the first child had died. The act: father Domenico Donato, 35, marinaro, who declared the birth; mother Nun?iata Sofi, 28 (the fourth letter is a looped z or d, so Nunziata), his lawful wife; witnesses a barber and a shoemaker named Martello or Maltella (the first surname doubtful). The index line read the mother as Sofi Lucia or Lunziata and the day as 3; both were misreadings of this hand. No death for him has been looked for, and his burial is not claimed.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -65639,7 +65980,22 @@
   "registerNote": "Daughter of Giuseppe Barbuto and Saveria Sesto, in the 1821 birth copy and the 1841 act. Married Domenico Casuscelli, twenty-three, born at San Costantino, bracciale, son of the late Domenico Casuscelli and Caterina Varone: promise 19 April 1841. The act’s margin gives the church celebration as 19 April and the yearly table gives 29 April 1841.",
   "registerGen": "7",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I389@",
+    "name": "Giuseppe Barbuto",
+    "slug": "giuseppe-barbuto",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I390@",
+    "name": "Saveria Lesto",
+    "slug": "saveria-lesto",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -66178,7 +66534,22 @@
   "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI, READ IN HIS BIRTH ACT. Domenico Donato, thirty-six, marinaro, presented the boy and named him Rocco; the mother is written Annunziata Sofi, thirty-five, his lawful wife. The witnesses were D. Emmanuele Bellantoni, sixty, proprietario, and D. Giovan Battista Mantella or Mauletta, thirty (surname not settled). Domenico signed the act himself. The margin carries no later note. An earlier entry here gave about 22 September 1852 from the annual index, with the month read with a query: the act says November. A brother of Candeloro (b. 1847), Michele (b. 1855) and Pasquale (b. 1860). TWO DIFFERENT PEOPLE from the tree’s Rocco Donato, son of Michele Donato and Cosima Perina, and from the Rocco Donato born in 1861 to Santo and Santa Barbera (read from an index).",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -68032,7 +68403,15 @@
   "registerNote": "ROSARIO MAZZA'S SON, BORN AT LINGUAGLOSSA: the family of Rosario (b. 1845, Mariano's son) and Leonarda Bonanno, whose first son Mariano was born at Piedimonte in 1872, was living at Linguaglossa in 1883 (the act writes MARZA). Named for his father. THE ANNUAL INDEX SAYS 'DOMENICO DI ROSARIO' (read by a delegated reader): the act says Rosario, and the index reading is withdrawn. A marginal note says he married Grazia Barbarino? daughter of the late Giuseppe on 11 September 1911 (entered at Piedimonte, n. 33). MARRIED, by the margin of his or her own birth act (read 22 Nov 2026 by a delegated reader and the margin re-read at the image by the session): «Unito in matrimonio con Barberino(?) Grazia fu Giuseppe con atto del 11.9.911, inscritto in Piedimonte N° 33», i.e. on 11 SEPTEMBER 1911 at Piedimonte, to a Grazia, daughter of the late Giuseppe, whose surname reads Barberino or Barbarino (the registration number reads 33 or 53).",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I23@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -71025,7 +71404,22 @@
   "registerNote": "A DAUGHTER OF DOMENICO DONATO AND NUNZIATA SOFI, THE FIRST CHILD OF THEIRS YET FOUND, about a year after the parents’ marriage of 1844 (the next known are Candeloro, c. 1847, and Pasquale, 1849). The act: the midwife Teresa (surname not settled), fifty-four, declared that the child was born to Annunziata Sofi, filatrice, the lawful wife of Domenico Donato, thirty, marinaro, and gave the name Santa Donato; the witnesses were Francesco Principato (an esattore, the word is faint) and Giuseppe Fava, a barbiere, who signs. THE NAME IS SIGNIFICANT: Santa is the name of Domenico’s own mother, Santa Paladino (see Marta Paladino, whose given name is read Santa at the image), so the first daughter was named for the paternal grandmother, in the usual way. Domenico’s age is given as thirty, which is a year or so older than the December 1816 birth would make him (28 or 29), and the mother’s age is not safely read. A different Santa Donato was born in 1895 and another in 1900 to Michele Donato and Maria Sofi, a generation down; no death for the 1845 Santa has been looked for, and she is not to be confused with them.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I355@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I356@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -71070,7 +71464,15 @@
   "registerNote": "A DAUGHTER OF MICHELE DONATO AND MARIA SOFI, THE FIRST SANTA, AND TWO DIFFERENT PEOPLE with her sister of 1900 who has the same name: the name was given again in March 1900, which is the usual sign that this child had died, and she must have died before then (her death is not in the registers read, and nobody has looked for it). Michele declared her, a pescatore; the witnesses were Raffaele Perina? (65, pescatore) and a man written Sofi Nunzio or Remigio (50, pescatore), who bears the mother's surname and may be a relative. NOT IN THE FAMILY TREE.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I123@",
+    "name": "Maria Sofi",
+    "slug": "maria-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -71501,7 +71903,15 @@
   "registerNote": "DIED AT SEVEN MONTHS. The birth act is Nati 1882 atto 85 (the annual index printed 75); the death act (Morti 1882 atto 100, an_ua83454 image 51, via Terremorte n. 30) names the parents as Rosario, bracciante, and Leonarda Bonanno, both alive and domiciled at Piedimonte Etneo.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I23@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -72692,7 +73102,15 @@
   "registerNote": "ROCCO ARENA AND GENEROSA COSTA'S SECOND NEW YORK CHILD, and not in the family tree. Named SERAFINA — which is her paternal grandmother's name, SERAFINA ARLOTTA, exactly as Calabrian custom prescribes for a first daughter born after the family's own Anna. The naming custom followed them across the Atlantic.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I249@",
+    "name": "Generosa Costa",
+    "slug": "generosa-costa",
+    "living": false,
+    "via": "index"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -72744,7 +73162,15 @@
   "registerNote": "A CHILD THIS ARCHIVE DID NOT KNOW EXISTED, found while trying to prove something else. Rocco Arena and Generosa Costa had a daughter SERAFINA born at Scilla about May 1912 who lived three months. SHE IS THE SECOND SERAFINA: the first was baptised at Our Lady of Loretto, Manhattan, on 15 August 1898, and the couple gave the name again in Calabria fourteen years later -- the same reading this archive makes of their TWO SONS NAMED ANTONIO. NOTE WHAT SHE PROVES INCIDENTALLY: the household was at Scilla and still having children in 1912, which is the return from America seen from the inside, and GENEROSA COSTA was bearing a child at about forty-four. Her father is «ROCCO, MARINARO» here and «PESCATORE» on his own death act of 1932.",
   "registerGen": "4",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@I249@",
+    "name": "Generosa Costa",
+    "slug": "generosa-costa",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],

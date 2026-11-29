@@ -4,7 +4,7 @@
   "total": 175,
   "groups": [
    {
-    "n": 161,
+    "n": 165,
     "earliest": 1748,
     "latest": 1952,
     "towns": [
@@ -22,6 +22,16 @@
      "Rosario Mazza",
      "Salvatore Mazza",
      "Sebastiano Mazza"
+    ],
+    "ancestorSlugs": [
+     "frank-mazza",
+     "ignazio-mazza-1887",
+     "innocenzio-mazza-1828",
+     "mariano-mazza-1809",
+     "michael-rocco-mazza",
+     "rosario-mazza",
+     "salvatore-mazza",
+     "sebastiano-mazza"
     ],
     "people": [
      {
@@ -652,6 +662,23 @@
       "comp": 0
      },
      {
+      "id": "@Rmariano-mazza@",
+      "slug": "mariano-mazza-1872",
+      "name": "Mariano Mazza",
+      "surname": "Mazza",
+      "born": 1872,
+      "died": 1872,
+      "bornText": "12 February 1872",
+      "diedText": "8 March 1872 (Piedimonte Morti 1872 atto 22, strada Borgo, aged three weeks)",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Nati 1872 atto 32"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
       "id": "@Rmaria-mazza-3@",
       "slug": "maria-mazza-1873",
       "name": "Maria Mazza",
@@ -755,6 +782,23 @@
       "comp": 0
      },
      {
+      "id": "@Rgaetano-mazza@",
+      "slug": "gaetano-mazza",
+      "name": "Gaetano Mazza",
+      "surname": "Mazza",
+      "born": 1880,
+      "died": 1880,
+      "bornText": "5 May 1880",
+      "diedText": "10 September 1880 (Piedimonte Morti 1880 atto 122, via S. Basilio)",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Nati 1880 atto 66"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
       "id": "@Ragata-mazza-2@",
       "slug": "agata-mazza-1882",
       "name": "Agata Mazza",
@@ -766,6 +810,23 @@
       "fromRegister": true,
       "registerSources": [
        "Piedimonte Etneo, Nati 1882 atto 24"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
+      "id": "@Rsanto-mazza-2@",
+      "slug": "santo-mazza-1882",
+      "name": "Santo Mazza",
+      "surname": "Mazza",
+      "born": 1882,
+      "died": 1882,
+      "bornText": "6 April 1882",
+      "diedText": "10 November 1882 (Piedimonte Morti 1882 atto 100, via Terremorte n. 30)",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Nati 1882 atto 85"
       ],
       "living": false,
       "birthPlace": "Piedimonte Etneo",
@@ -802,6 +863,24 @@
       ],
       "living": false,
       "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
+      "id": "@Rrosario-mazza@",
+      "slug": "rosario-mazza-1883",
+      "name": "Rosario Mazza",
+      "surname": "Mazza",
+      "born": 1883,
+      "died": null,
+      "bornText": "3 November 1883",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Linguaglossa, Nati 1883 atto 279",
+       "the marginal note of the same act (Linguaglossa Nati 1883 atto 279, an_ua81378, image 100, read at the image)"
+      ],
+      "living": false,
+      "birthPlace": "Linguaglossa",
       "comp": 0
      },
      {
@@ -2580,6 +2659,7 @@
     "towns": [],
     "component": 1,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@I561@",
@@ -2660,35 +2740,6 @@
    },
    {
     "n": 1,
-    "earliest": 1880,
-    "latest": 1880,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "people": [
-     {
-      "id": "@Rgaetano-mazza@",
-      "slug": "gaetano-mazza",
-      "name": "Gaetano Mazza",
-      "surname": "Mazza",
-      "born": 1880,
-      "died": 1880,
-      "bornText": "5 May 1880",
-      "diedText": "10 September 1880 (Piedimonte Morti 1880 atto 122, via S. Basilio)",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1880 atto 66"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
     "earliest": 1875,
     "latest": 1875,
     "towns": [
@@ -2696,6 +2747,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rgiovanni-mazza@",
@@ -2726,6 +2778,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rignazio-mazza-2@",
@@ -2749,40 +2802,12 @@
    },
    {
     "n": 1,
-    "earliest": 1872,
-    "latest": 1872,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "people": [
-     {
-      "id": "@Rmariano-mazza@",
-      "slug": "mariano-mazza-1872",
-      "name": "Mariano Mazza",
-      "surname": "Mazza",
-      "born": 1872,
-      "died": 1872,
-      "bornText": "12 February 1872",
-      "diedText": "8 March 1872 (Piedimonte Morti 1872 atto 22, strada Borgo, aged three weeks)",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1872 atto 32"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
     "earliest": null,
     "latest": null,
     "towns": [],
     "component": 5,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@I17@",
@@ -2808,6 +2833,7 @@
     "towns": [],
     "component": 6,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@I18@",
@@ -2828,36 +2854,6 @@
    },
    {
     "n": 1,
-    "earliest": 1883,
-    "latest": 1883,
-    "towns": [
-     "Linguaglossa"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "people": [
-     {
-      "id": "@Rrosario-mazza@",
-      "slug": "rosario-mazza-1883",
-      "name": "Rosario Mazza",
-      "surname": "Mazza",
-      "born": 1883,
-      "died": null,
-      "bornText": "3 November 1883",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Linguaglossa, Nati 1883 atto 279",
-       "the marginal note of the same act (Linguaglossa Nati 1883 atto 279, an_ua81378, image 100, read at the image)"
-      ],
-      "living": false,
-      "birthPlace": "Linguaglossa",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
     "earliest": 1873,
     "latest": 1873,
     "towns": [
@@ -2865,6 +2861,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rsalvatore-mazza-6@",
@@ -2878,35 +2875,6 @@
       "fromRegister": true,
       "registerSources": [
        "Piedimonte Etneo, Nati 1873 atto 3"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
-    "earliest": 1882,
-    "latest": 1882,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "people": [
-     {
-      "id": "@Rsanto-mazza-2@",
-      "slug": "santo-mazza-1882",
-      "name": "Santo Mazza",
-      "surname": "Mazza",
-      "born": 1882,
-      "died": 1882,
-      "bornText": "6 April 1882",
-      "diedText": "10 November 1882 (Piedimonte Morti 1882 atto 100, via Terremorte n. 30)",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1882 atto 85"
       ],
       "living": false,
       "birthPlace": "Piedimonte Etneo",
@@ -2939,6 +2907,18 @@
      "Nancy Arena",
      "Orazio Arena",
      "Rocco Arena"
+    ],
+    "ancestorSlugs": [
+     "anna-arena",
+     "filippo-arena",
+     "filippo-arena-1830",
+     "francesco-antonio-arena",
+     "giovanni-arena",
+     "giuseppe-arena",
+     "nancy-arena",
+     "orazio-arena-1751",
+     "rocco-arena",
+     "rocco-arena-1924"
     ],
     "people": [
      {
@@ -3904,6 +3884,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rgiuseppe-arena-3@",
@@ -3986,6 +3967,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rdomenico-arena@",
@@ -4032,6 +4014,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rantonia-arena@",
@@ -4060,6 +4043,7 @@
     "towns": [],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rantonio-arena@",
@@ -4087,6 +4071,7 @@
     "towns": [],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rantonio-arena-2@",
@@ -4117,6 +4102,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rcarlo-arena@",
@@ -4144,6 +4130,7 @@
     "towns": [],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rclementina-arena@",
@@ -4174,6 +4161,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rdiego-arena-2@",
@@ -4203,6 +4191,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rfortunato-arena@",
@@ -4232,6 +4221,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rfrancesco-arena@",
@@ -4261,6 +4251,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rfrancesco-giovanni-rocco-arena@",
@@ -4290,6 +4281,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rprospero-arena@",
@@ -4319,6 +4311,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rsanto-arena@",
@@ -4347,6 +4340,7 @@
     "towns": [],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rserafina-arena@",
@@ -4376,6 +4370,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rserafina-arena-2@",
@@ -4405,6 +4400,7 @@
     ],
     "component": 0,
     "onSpine": [],
+    "ancestorSlugs": [],
     "people": [
      {
       "id": "@Rteresa-arena@",
