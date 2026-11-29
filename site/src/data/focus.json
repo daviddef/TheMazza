@@ -1,10 +1,10 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 176,
+  "total": 175,
   "groups": [
    {
-    "n": 160,
+    "n": 161,
     "earliest": 1748,
     "latest": 1952,
     "towns": [
@@ -1051,6 +1051,23 @@
       "living": false,
       "birthPlace": "Catania, Sicily",
       "comp": 1
+     },
+     {
+      "id": "@Regidio-mazza@",
+      "slug": "egidio-mazza-1923",
+      "name": "Egidio Mazza",
+      "surname": "Mazza",
+      "born": 1923,
+      "died": 1924,
+      "bornText": "c. 1923",
+      "diedText": "1 August 1924",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
      },
      {
       "id": "@I80@",
@@ -2638,53 +2655,6 @@
       "living": false,
       "birthPlace": "",
       "comp": 1
-     }
-    ]
-   },
-   {
-    "n": 2,
-    "earliest": 1877,
-    "latest": 1923,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "people": [
-     {
-      "id": "@Rorazio-mazza@",
-      "slug": "orazio-mazza-1877",
-      "name": "Orazio Mazza",
-      "surname": "Mazza",
-      "born": 1877,
-      "died": null,
-      "bornText": "21 October 1877",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1877 atto 168",
-       "the marginal notes of the same act (an_ua83490, image 76, read at the image by the session)"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     },
-     {
-      "id": "@Regidio-mazza@",
-      "slug": "egidio-mazza-1923",
-      "name": "Egidio Mazza",
-      "surname": "Mazza",
-      "born": 1923,
-      "died": 1924,
-      "bornText": "c. 1923",
-      "diedText": "1 August 1924",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
      }
     ]
    },

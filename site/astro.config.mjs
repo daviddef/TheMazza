@@ -48,5 +48,7 @@ export default defineConfig({
        /roots/view.html is NOT retired: it is the viewer the person pages frame (the Kit's PersonRootsViews), a different file in the
        same folder. */
     '/roots': '/trees/',
+    /* 30 November 2026: the page for the Orazio Mazza born 1877 was joined into the family tree's Orazio. */
+    '/people/orazio-mazza-1877': '/people/orazio-mazza/',
     ...whoRedirect },
 });

@@ -5835,23 +5835,6 @@
   "born": 1876
  },
  {
-  "name": "Orazio Mazza",
-  "head": "orazio-mazza-1877",
-  "headId": "@Rorazio-mazza@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Regidio-mazza@",
-    "name": "Egidio Mazza",
-    "slug": "egidio-mazza-1923",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Piedimonte Etneo",
-  "born": 1877
- },
- {
   "name": "Giovanni Donato & Giovanna Benedetto",
   "head": "giovanni-donato",
   "headId": "@I258@",
@@ -6145,6 +6128,13 @@
     "slug": "rosario-mazza-3",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@Regidio-mazza@",
+    "name": "Egidio Mazza",
+    "slug": "egidio-mazza-1923",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Piedimonte Etneo, Catania, Sicily",
