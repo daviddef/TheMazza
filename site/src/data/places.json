@@ -53,7 +53,7 @@
  },
  {
   "name": "Giarre",
-  "born": 143,
+  "born": 153,
   "died": 0,
   "buried": 0,
   "lived": 0,
@@ -64,6 +64,7 @@
    "alfia-cavallaro",
    "alfio-coco",
    "alfio-grasso",
+   "alfio-murabito-1825",
    "alfio-murabito",
    "alfio-nicotra",
    "alfio-nicotra-1796",
@@ -73,11 +74,13 @@
    "angela-caruso",
    "angela-costa",
    "angela-grasso",
+   "angela-mauro",
    "angela-nicotra-1857",
    "angela-nicotra-1858",
    "angela-patane",
    "angela-spoto",
    "angela-torrisi",
+   "angelo-lo-faro",
    "angelo-nicotra",
    "anna-costa",
    "antonina-nicotra-1860",
@@ -92,20 +95,17 @@
    "concetta-nicotra",
    "concetta-pappalardo",
    "david-nicotra",
+   "diego-murabito",
    "domenica-vasta",
    "ferdinando-nicotra",
    "filippa-cavallaro",
-   "filippa-nicotra-1833",
-   "filippo-nicotra",
-   "francesca-giomingo",
-   "francesca-grimaldi",
-   "francesco-barbagallo"
+   "filippa-nicotra-1833"
   ],
-  "n": 143
+  "n": 153
  },
  {
   "name": "Piedimonte Etneo",
-  "born": 130,
+  "born": 136,
   "died": 0,
   "buried": 0,
   "lived": 0,
@@ -136,8 +136,10 @@
    "antonino-mazza-1885",
    "antonino-mazza-1843",
    "antonino-sciacca",
+   "bartolomeo-toscano",
    "carmela-marza",
    "carmelo-patane",
+   "cirino-toscano",
    "concetta-greco",
    "concetta-russo-1809",
    "concetta-sciacca",
@@ -149,11 +151,9 @@
    "domenica-mazza",
    "domenica-patane",
    "domenico-mazza",
-   "filippa-mazza",
-   "filippo-spina",
-   "francesca-bonaccorso"
+   "filippa-mazza"
   ],
-  "n": 130
+  "n": 136
  },
  {
   "name": "Briatico, Vibo Valentia, Calabria",
@@ -420,6 +420,39 @@
   "n": 23
  },
  {
+  "name": "Linguaglossa",
+  "born": 21,
+  "died": 0,
+  "buried": 0,
+  "lived": 0,
+  "first": 1824,
+  "last": 1891,
+  "who": [
+   "agata-toscano",
+   "alfio-marza",
+   "angelo-raiti",
+   "anna-di-agostino",
+   "antonio-fichera",
+   "concetta-cassaniti",
+   "concetta-faro",
+   "domenica-fichera",
+   "gaetano-raiti",
+   "giovanni-faro",
+   "giuseppa-faro",
+   "giuseppa-mazza-1871",
+   "gregorio-fichera",
+   "leonardo-fichera",
+   "maria-ragusa",
+   "rosa-curcuruto",
+   "rosario-mazza-1883",
+   "salvatore-fichera",
+   "salvatore-fichera-1859",
+   "venera-mazza",
+   "vincenzo-lo-faro"
+  ],
+  "n": 21
+ },
+ {
   "name": "Zambrone",
   "born": 19,
   "died": 0,
@@ -452,7 +485,7 @@
  },
  {
   "name": "Mascali",
-  "born": 17,
+  "born": 18,
   "died": 0,
   "buried": 0,
   "lived": 0,
@@ -473,40 +506,12 @@
    "leonarda-patane-1834",
    "margherita-bassi",
    "maria-nicotra-1",
+   "rosa-nucifora",
    "rosa-patane-1838",
    "santa-dajdone",
    "venera-murabito"
   ],
-  "n": 17
- },
- {
-  "name": "Linguaglossa",
-  "born": 17,
-  "died": 0,
-  "buried": 0,
-  "lived": 0,
-  "first": 1825,
-  "last": 1891,
-  "who": [
-   "agata-toscano",
-   "alfio-marza",
-   "antonio-fichera",
-   "concetta-faro",
-   "domenica-fichera",
-   "giovanni-faro",
-   "giuseppa-faro",
-   "giuseppa-mazza-1871",
-   "leonardo-fichera",
-   "maria-ragusa",
-   "rosa-curcuruto",
-   "rosalia-la-rosa",
-   "rosario-mazza-1883",
-   "salvatore-fichera",
-   "salvatore-fichera-1859",
-   "venera-mazza",
-   "vincenzo-lo-faro"
-  ],
-  "n": 17
+  "n": 18
  },
  {
   "name": "Pizzo, Vibo Valentia, Calabria",

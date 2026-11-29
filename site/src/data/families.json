@@ -96,8 +96,8 @@
  },
  {
   "surname": "Cavallaro",
-  "n": 19,
-  "dead": 17,
+  "n": 20,
+  "dead": 18,
   "living": 2,
   "first": 1803,
   "last": 2013,
@@ -245,6 +245,19 @@
   ]
  },
  {
+  "surname": "Murabito",
+  "n": 7,
+  "dead": 7,
+  "living": 0,
+  "first": 1773,
+  "last": 1845,
+  "places": [
+   "Giarre",
+   "Piedimonte Etneo",
+   "Mascali"
+  ]
+ },
+ {
   "surname": "Sorbello",
   "n": 7,
   "dead": 7,
@@ -280,6 +293,32 @@
   ]
  },
  {
+  "surname": "Raiti",
+  "n": 6,
+  "dead": 6,
+  "living": 0,
+  "first": 1826,
+  "last": 1854,
+  "places": [
+   "Linguaglossa",
+   "Piedimonte Etneo",
+   "Piedimonte Etneo, Catania, Sicily"
+  ]
+ },
+ {
+  "surname": "Barbagallo",
+  "n": 6,
+  "dead": 6,
+  "living": 0,
+  "first": 1810,
+  "last": 1810,
+  "places": [
+   "Giarre",
+   "Riposto",
+   "Piedimonte Etneo"
+  ]
+ },
+ {
   "surname": "Polistina",
   "n": 6,
   "dead": 6,
@@ -310,6 +349,17 @@
   "last": 1867,
   "places": [
    "Piedimonte Etneo"
+  ]
+ },
+ {
+  "surname": "Fichera",
+  "n": 6,
+  "dead": 6,
+  "living": 0,
+  "first": 1825,
+  "last": 1872,
+  "places": [
+   "Linguaglossa"
   ]
  },
  {
@@ -370,39 +420,15 @@
   ]
  },
  {
-  "surname": "Barbagallo",
+  "surname": "Lo Faro",
   "n": 5,
   "dead": 5,
   "living": 0,
-  "first": 1810,
-  "last": 1810,
-  "places": [
-   "Riposto",
-   "Piedimonte Etneo",
-   "Giarre"
-  ]
- },
- {
-  "surname": "Murabito",
-  "n": 5,
-  "dead": 5,
-  "living": 0,
-  "first": 1845,
-  "last": 1845,
+  "first": 1824,
+  "last": 1857,
   "places": [
    "Giarre",
    "Piedimonte Etneo",
-   "Mascali"
-  ]
- },
- {
-  "surname": "Fichera",
-  "n": 5,
-  "dead": 5,
-  "living": 0,
-  "first": 1829,
-  "last": 1872,
-  "places": [
    "Linguaglossa"
   ]
  },
@@ -428,6 +454,18 @@
   "last": 2019,
   "places": [
    "Piedimonte Etneo, Catania, Sicily"
+  ]
+ },
+ {
+  "surname": "Pennisi",
+  "n": 4,
+  "dead": 3,
+  "living": 1,
+  "first": 1828,
+  "last": 1828,
+  "places": [
+   "Piedimonte Etneo",
+   "Giarre"
   ]
  },
  {
@@ -480,18 +518,6 @@
   ]
  },
  {
-  "surname": "Raiti",
-  "n": 4,
-  "dead": 4,
-  "living": 0,
-  "first": 1827,
-  "last": 1854,
-  "places": [
-   "Piedimonte Etneo",
-   "Piedimonte Etneo, Catania, Sicily"
-  ]
- },
- {
   "surname": "Trovato",
   "n": 4,
   "dead": 4,
@@ -513,6 +539,18 @@
   "places": []
  },
  {
+  "surname": "Faro",
+  "n": 4,
+  "dead": 4,
+  "living": 0,
+  "first": 1830,
+  "last": 1887,
+  "places": [
+   "Linguaglossa",
+   "Giarre"
+  ]
+ },
+ {
   "surname": "Turner",
   "n": 3,
   "dead": 0,
@@ -520,18 +558,6 @@
   "first": null,
   "last": null,
   "places": []
- },
- {
-  "surname": "Pennisi",
-  "n": 3,
-  "dead": 2,
-  "living": 1,
-  "first": 1830,
-  "last": 1830,
-  "places": [
-   "Piedimonte Etneo",
-   "Giarre"
-  ]
  },
  {
   "surname": "Pellagrini",
@@ -647,6 +673,18 @@
   ]
  },
  {
+  "surname": "Toscano",
+  "n": 3,
+  "dead": 3,
+  "living": 0,
+  "first": 1807,
+  "last": 1826,
+  "places": [
+   "Piedimonte Etneo",
+   "Linguaglossa"
+  ]
+ },
+ {
   "surname": "Pulvirenti",
   "n": 3,
   "dead": 3,
@@ -655,17 +693,6 @@
   "last": 1843,
   "places": [
    "Piedimonte Etneo"
-  ]
- },
- {
-  "surname": "Faro",
-  "n": 3,
-  "dead": 3,
-  "living": 0,
-  "first": 1830,
-  "last": 1887,
-  "places": [
-   "Linguaglossa"
   ]
  },
  {
@@ -954,6 +981,18 @@
   ]
  },
  {
+  "surname": "Cassaniti",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1847,
+  "last": 1847,
+  "places": [
+   "Linguaglossa",
+   "Piedimonte Etneo"
+  ]
+ },
+ {
   "surname": "Strano",
   "n": 2,
   "dead": 2,
@@ -974,6 +1013,30 @@
   "last": 1828,
   "places": [
    "Mascali"
+  ]
+ },
+ {
+  "surname": "Spina",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1808,
+  "last": 1808,
+  "places": [
+   "Piedimonte Etneo",
+   "Giarre"
+  ]
+ },
+ {
+  "surname": "Ragusa",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1830,
+  "last": 1832,
+  "places": [
+   "Linguaglossa",
+   "Piedimonte Etneo"
   ]
  },
  {
@@ -1685,17 +1748,6 @@
   ]
  },
  {
-  "surname": "Toscano",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1825,
-  "last": 1825,
-  "places": [
-   "Linguaglossa"
-  ]
- },
- {
   "surname": "Cannavò",
   "n": 1,
   "dead": 1,
@@ -1751,6 +1803,17 @@
   ]
  },
  {
+  "surname": "Mauro",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Giarre"
+  ]
+ },
+ {
   "surname": "Spoto",
   "n": 1,
   "dead": 1,
@@ -1792,6 +1855,17 @@
   "last": null,
   "places": [
    "Riposto"
+  ]
+ },
+ {
+  "surname": "Di Agostino",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Linguaglossa"
   ]
  },
  {
@@ -1971,17 +2045,6 @@
   ]
  },
  {
-  "surname": "Spina",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1808,
-  "last": 1808,
-  "places": [
-   "Piedimonte Etneo"
-  ]
- },
- {
   "surname": "Bonaccorso",
   "n": 1,
   "dead": 1,
@@ -2021,17 +2084,6 @@
   "living": 0,
   "first": 1807,
   "last": 1807,
-  "places": [
-   "Piedimonte Etneo"
-  ]
- },
- {
-  "surname": "Cassaniti",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": null,
-  "last": null,
   "places": [
    "Piedimonte Etneo"
   ]
@@ -2222,17 +2274,6 @@
   ]
  },
  {
-  "surname": "Ragusa",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1832,
-  "last": 1832,
-  "places": [
-   "Linguaglossa"
-  ]
- },
- {
   "surname": "Sudero",
   "n": 1,
   "dead": 1,
@@ -2341,14 +2382,25 @@
   ]
  },
  {
+  "surname": "Nucifora",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1842,
+  "last": 1842,
+  "places": [
+   "Mascali"
+  ]
+ },
+ {
   "surname": "La Rosa",
   "n": 1,
   "dead": 1,
   "living": 0,
-  "first": null,
-  "last": null,
+  "first": 1850,
+  "last": 1850,
   "places": [
-   "Linguaglossa"
+   "Giarre"
   ]
  },
  {
@@ -2437,17 +2489,6 @@
   "last": 1766,
   "places": [
    "Giarre"
-  ]
- },
- {
-  "surname": "Lo Faro",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1857,
-  "last": 1857,
-  "places": [
-   "Linguaglossa"
   ]
  },
  {

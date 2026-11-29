@@ -1031,7 +1031,7 @@
   {
    "gen": 7,
    "possible": 128,
-   "found": 22,
+   "found": 24,
    "people": [
     {
      "id": "@I375@",
@@ -1251,6 +1251,24 @@
      "comp": 0
     },
     {
+     "id": "@Rsalvadore-murabito@",
+     "slug": "salvadore-murabito",
+     "name": "Salvadore Murabito",
+     "surname": "Murabito",
+     "born": 1775,
+     "died": 1825,
+     "bornText": "c. 1775",
+     "diedText": "12 September 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atti 10 and 37 and the closing table (Antenati an_ua19994241, images 8, 21 and 28)",
+      "San Giovanni, Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
+     "comp": 0
+    },
+    {
      "id": "@Rmarianna-musumeci@",
      "slug": "marianna-musumeci",
      "name": "Marianna Musumeci",
@@ -1390,6 +1408,23 @@
      "comp": 0
     },
     {
+     "id": "@Rsebastiana-spina@",
+     "slug": "sebastiana-spina",
+     "name": "Sebastiana Spina",
+     "surname": "Spina",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 12 September 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atto 37 (Antenati an_ua19994241, image 21) and Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
+     "comp": 0
+    },
+    {
      "id": "@Rmaria-de-amico@",
      "slug": "maria-de-amico",
      "name": "Maria de Amico",
@@ -1414,12 +1449,12 @@
      "n": 10
     },
     {
-     "name": "Briatico, Vibo Valentia, Calabria",
-     "n": 5
+     "name": "Giarre",
+     "n": 6
     },
     {
-     "name": "Giarre",
-     "n": 4
+     "name": "Briatico, Vibo Valentia, Calabria",
+     "n": 5
     },
     {
      "name": "Piedimonte Etneo",
@@ -1434,7 +1469,7 @@
   {
    "gen": 8,
    "possible": 256,
-   "found": 22,
+   "found": 24,
    "people": [
     {
      "id": "@Rmarta-alfonzetti@",
@@ -1520,6 +1555,23 @@
      ],
      "living": false,
      "birthPlace": "Piedimonte Etneo",
+     "comp": 0
+    },
+    {
+     "id": "@Rmaria-barbagallo-2@",
+     "slug": "maria-barbagallo-1825",
+     "name": "Maria Barbagallo",
+     "surname": "Barbagallo",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "after 12 September 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atti 10 and 37 (Antenati an_ua19994241, images 8 and 21), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
      "comp": 0
     },
     {
@@ -1705,6 +1757,23 @@
      "comp": 0
     },
     {
+     "id": "@Ralfio-murabito-2@",
+     "slug": "alfio-murabito-1825",
+     "name": "Alfio Murabito",
+     "surname": "Murabito",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 21 March 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atti 10 and 37 and the closing table (Antenati an_ua19994241, images 8, 21 and 28), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
+     "comp": 0
+    },
+    {
      "id": "@I221@",
      "slug": "pasquale-prostamo",
      "name": "Pasquale Prostamo",
@@ -1812,6 +1881,10 @@
     },
     {
      "name": "Piedimonte Etneo",
+     "n": 2
+    },
+    {
+     "name": "Giarre",
      "n": 2
     },
     {
@@ -2046,6 +2119,6 @@
    ]
   }
  ],
- "total": 112,
+ "total": 116,
  "deepest": 10
 }

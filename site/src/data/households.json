@@ -808,6 +808,30 @@
   "born": 1775
  },
  {
+  "name": "Salvadore Murabito",
+  "head": "salvadore-murabito",
+  "headId": "@Rsalvadore-murabito@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-murabito@",
+    "name": "Venera Murabito",
+    "slug": "venera-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-murabito@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": 1775
+ },
+ {
   "name": "Maria Cardillo",
   "head": "maria-cardillo",
   "headId": "@Rmaria-cardillo@",
@@ -3277,6 +3301,44 @@
   "born": 1822
  },
  {
+  "name": "Agata Toscano",
+  "head": "agata-toscano",
+  "headId": "@Ragata-toscano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rleonardo-fichera@",
+    "name": "Leonardo Fichera",
+    "slug": "leonardo-fichera",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-fichera@",
+    "name": "Domenica Fichera",
+    "slug": "domenica-fichera",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-fichera@",
+    "name": "Salvatore Fichera",
+    "slug": "salvatore-fichera",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-fichera-2@",
+    "name": "Salvatore Fichera",
+    "slug": "salvatore-fichera-1859",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
+  "born": 1824
+ },
+ {
   "name": "Giovanna Ventrice & Domenico Prostamo",
   "head": "giovanna-ventrice",
   "headId": "@I218@",
@@ -3378,9 +3440,9 @@
   "born": 1825
  },
  {
-  "name": "Agata Toscano",
-  "head": "agata-toscano",
-  "headId": "@Ragata-toscano@",
+  "name": "Antonio Fichera",
+  "head": "antonio-fichera",
+  "headId": "@Rantonio-fichera@",
   "spouse": null,
   "children": [
    {
@@ -3461,6 +3523,23 @@
     "id": "@Rconcetta-sciacca@",
     "name": "Concetta Sciacca",
     "slug": "concetta-sciacca",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": 1826
+ },
+ {
+  "name": "Giuseppe Raiti",
+  "head": "giuseppe-raiti",
+  "headId": "@Rgiuseppe-raiti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrosa-raiti@",
+    "name": "Rosa Raiti",
+    "slug": "rosa-raiti",
     "living": false,
     "via": "read"
    }
@@ -3594,23 +3673,6 @@
   "born": 1827
  },
  {
-  "name": "Giuseppe Raiti",
-  "head": "giuseppe-raiti",
-  "headId": "@Rgiuseppe-raiti@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rrosa-raiti@",
-    "name": "Rosa Raiti",
-    "slug": "rosa-raiti",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Piedimonte Etneo",
-  "born": 1827
- },
- {
   "name": "Salvadore Nicotra",
   "head": "salvadore-nicotra-1827-2",
   "headId": "@Rsalvadore-nicotra-13@",
@@ -3649,6 +3711,23 @@
   "born": 1827
  },
  {
+  "name": "Agata Pennisi",
+  "head": "agata-pennisi",
+  "headId": "@Ragata-pennisi@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrosa-raiti@",
+    "name": "Rosa Raiti",
+    "slug": "rosa-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": 1828
+ },
+ {
   "name": "Rosario Patane",
   "head": "rosario-patane-1828",
   "headId": "@Rrosario-patane-2@",
@@ -3685,44 +3764,6 @@
   ],
   "place": "Giarre",
   "born": 1828
- },
- {
-  "name": "Antonio Fichera",
-  "head": "antonio-fichera",
-  "headId": "@Rantonio-fichera@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rleonardo-fichera@",
-    "name": "Leonardo Fichera",
-    "slug": "leonardo-fichera",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rdomenica-fichera@",
-    "name": "Domenica Fichera",
-    "slug": "domenica-fichera",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rsalvatore-fichera@",
-    "name": "Salvatore Fichera",
-    "slug": "salvatore-fichera",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rsalvatore-fichera-2@",
-    "name": "Salvatore Fichera",
-    "slug": "salvatore-fichera-1859",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Linguaglossa",
-  "born": 1829
  },
  {
   "name": "Pasquale Mazza",
@@ -3874,23 +3915,6 @@
    }
   ],
   "place": "Briatico, Vibo Valentia, Calabria",
-  "born": 1830
- },
- {
-  "name": "Agata Pennisi",
-  "head": "agata-pennisi",
-  "headId": "@Ragata-pennisi@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rrosa-raiti@",
-    "name": "Rosa Raiti",
-    "slug": "rosa-raiti",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Piedimonte Etneo",
   "born": 1830
  },
  {
@@ -12608,6 +12632,30 @@
   "born": null
  },
  {
+  "name": "Alfio Murabito",
+  "head": "alfio-murabito-1825",
+  "headId": "@Ralfio-murabito-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdiego-murabito@",
+    "name": "Diego Murabito",
+    "slug": "diego-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
   "name": "Alfio Nicotra",
   "head": "alfio-nicotra",
   "headId": "@Ralfio-nicotra@",
@@ -12787,6 +12835,57 @@
   "born": null
  },
  {
+  "name": "Angela Mauro",
+  "head": "angela-mauro",
+  "headId": "@Rangela-mauro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Angelo Lo Faro",
+  "head": "angelo-lo-faro",
+  "headId": "@Rangelo-lo-faro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Angelo Raiti",
+  "head": "angelo-raiti",
+  "headId": "@Rangelo-raiti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiuseppe-raiti@",
+    "name": "Giuseppe Raiti",
+    "slug": "giuseppe-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
+  "born": null
+ },
+ {
   "name": "Anna Arlotta",
   "head": "anna-arlotta",
   "headId": "@Ranna-arlotta@",
@@ -12884,6 +12983,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Anna Di Agostino",
+  "head": "anna-di-agostino",
+  "headId": "@Ranna-di-agostino@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rantonio-fichera@",
+    "name": "Antonio Fichera",
+    "slug": "antonio-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
   "born": null
  },
  {
@@ -13040,6 +13156,23 @@
   "born": null
  },
  {
+  "name": "Bartolomeo Toscano",
+  "head": "bartolomeo-toscano",
+  "headId": "@Rbartolomeo-toscano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcirino-toscano@",
+    "name": "Cirino Toscano",
+    "slug": "cirino-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
   "name": "Carlo Catalano",
   "head": "carlo-catalano",
   "headId": "@Rcarlo-catalano@",
@@ -13119,6 +13252,40 @@
    }
   ],
   "place": "Briatico",
+  "born": null
+ },
+ {
+  "name": "Cirino Toscano",
+  "head": "cirino-toscano",
+  "headId": "@Rcirino-toscano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-toscano@",
+    "name": "Agata Toscano",
+    "slug": "agata-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
+  "name": "Concetta Cassaniti",
+  "head": "concetta-cassaniti",
+  "headId": "@Rconcetta-cassaniti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiuseppe-raiti@",
+    "name": "Giuseppe Raiti",
+    "slug": "giuseppe-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
   "born": null
  },
  {
@@ -13433,6 +13600,23 @@
   "born": null
  },
  {
+  "name": "Gaetano Raiti",
+  "head": "gaetano-raiti",
+  "headId": "@Rgaetano-raiti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rangelo-raiti@",
+    "name": "Angelo Raiti",
+    "slug": "angelo-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
+  "born": null
+ },
+ {
   "name": "Gennaro Melluso",
   "head": "gennaro-melluso",
   "headId": "@Rgennaro-melluso@",
@@ -13627,6 +13811,23 @@
   "born": null
  },
  {
+  "name": "Gregorio Fichera",
+  "head": "gregorio-fichera",
+  "headId": "@Rgregorio-fichera@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rantonio-fichera@",
+    "name": "Antonio Fichera",
+    "slug": "antonio-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Linguaglossa",
+  "born": null
+ },
+ {
   "name": "Innocenzio Mazza",
   "head": "innocenzio-mazza-1828",
   "headId": "@Rinnocenzio-mazza-2@",
@@ -13770,6 +13971,30 @@
     "id": "@Rconcetta-nicotra@",
     "name": "Concetta Nicotra",
     "slug": "concetta-nicotra",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Maria Barbagallo",
+  "head": "maria-barbagallo-1825",
+  "headId": "@Rmaria-barbagallo-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdiego-murabito@",
+    "name": "Diego Murabito",
+    "slug": "diego-murabito",
     "living": false,
     "via": "read"
    }
@@ -14065,6 +14290,23 @@
   "born": null
  },
  {
+  "name": "Pasquala Cavallaro",
+  "head": "pasquala-cavallaro",
+  "headId": "@Rpasquala-cavallaro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-toscano@",
+    "name": "Agata Toscano",
+    "slug": "agata-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
   "name": "Pasqualina Idone",
   "head": "pasqualina-idone",
   "headId": "@Rpasqualina-idone@",
@@ -14192,6 +14434,23 @@
   "born": null
  },
  {
+  "name": "Rosa Nucifora",
+  "head": "rosa-nucifora",
+  "headId": "@Rrosa-nucifora@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-pennisi@",
+    "name": "Agata Pennisi",
+    "slug": "agata-pennisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Mascali",
+  "born": null
+ },
+ {
   "name": "Rosa Russo",
   "head": "rosa-russo",
   "headId": "@Rrosa-russo@",
@@ -14255,9 +14514,30 @@
     "slug": "giovanni-faro",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsalvadore-lo-faro@",
+    "name": "Salvadore Lo Faro",
+    "slug": "salvadore-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rraffaele-lo-faro@",
+    "name": "Raffaele Lo Faro",
+    "slug": "raffaele-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-lo-faro@",
+    "name": "Giuseppa Lo Faro",
+    "slug": "giuseppa-lo-faro",
+    "living": false,
+    "via": "read"
    }
   ],
-  "place": "Linguaglossa",
+  "place": "Giarre",
   "born": null
  },
  {
@@ -14292,23 +14572,6 @@
    }
   ],
   "place": "Piedimonte Etneo",
-  "born": null
- },
- {
-  "name": "Salvadore Murabito",
-  "head": "salvadore-murabito",
-  "headId": "@Rsalvadore-murabito@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Ralfio-murabito@",
-    "name": "Alfio Murabito",
-    "slug": "alfio-murabito",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Giarre",
   "born": null
  },
  {
@@ -14463,6 +14726,30 @@
   "born": null
  },
  {
+  "name": "Sebastiana Spina",
+  "head": "sebastiana-spina",
+  "headId": "@Rsebastiana-spina@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-murabito@",
+    "name": "Venera Murabito",
+    "slug": "venera-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-murabito@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
   "name": "Sebastiana Testa",
   "head": "sebastiana-testa",
   "headId": "@Rsebastiana-testa@",
@@ -14477,6 +14764,61 @@
    }
   ],
   "place": "Riposto",
+  "born": null
+ },
+ {
+  "name": "Sebastiano Faro",
+  "head": "sebastiano-faro",
+  "headId": "@Rsebastiano-faro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanni-faro@",
+    "name": "Giovanni Faro",
+    "slug": "giovanni-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvadore-lo-faro@",
+    "name": "Salvadore Lo Faro",
+    "slug": "salvadore-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rraffaele-lo-faro@",
+    "name": "Raffaele Lo Faro",
+    "slug": "raffaele-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-lo-faro@",
+    "name": "Giuseppa Lo Faro",
+    "slug": "giuseppa-lo-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Sebastiano Pennisi",
+  "head": "sebastiano-pennisi",
+  "headId": "@Rsebastiano-pennisi@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-pennisi@",
+    "name": "Agata Pennisi",
+    "slug": "agata-pennisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
   "born": null
  },
  {

@@ -38663,18 +38663,18 @@
   "sex": "F",
   "living": false,
   "fromRegister": true,
-  "born": 1830,
+  "born": 1828,
   "died": null,
-  "bornText": "c. 1830",
+  "bornText": "13 May 1828",
   "diedText": "",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 1830",
-    "year": 1830,
+    "date": "13 May 1828",
+    "year": 1828,
     "place": "Piedimonte Etneo",
-    "text": "c. 1830"
+    "text": "13 May 1828"
    }
   ],
   "birthPlace": "Piedimonte Etneo",
@@ -38683,12 +38683,29 @@
   "trade": "industriosa",
   "sources": [],
   "registerSources": [
-   "Piedimonte Etneo, Matrimoni 1874 atto 26 files"
+   "Piedimonte Etneo, Matrimoni 1874 atto 26 files",
+   "Piedimonte Matrimoni 1850 atto 28 (an_ua72270, images 57-58)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 164)"
   ],
-  "registerNote": "Mother of Rosa Raiti; living in 1874. The surname reads Pennisi? (letters doubtful).",
+  "registerNote": "Mother of Rosa Raiti; living in 1874. Married Giuseppe Raiti at Piedimonte in August 1850. The surname reads clearly Pennisi in the 1850 papers.",
   "registerGen": "—",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rsebastiano-pennisi@",
+    "name": "Sebastiano Pennisi",
+    "slug": "sebastiano-pennisi",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosa-nucifora@",
+    "name": "Rosa Nucifora",
+    "slug": "rosa-nucifora",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rrosa-raiti@",
@@ -38783,18 +38800,18 @@
   "sex": "F",
   "living": false,
   "fromRegister": true,
-  "born": 1825,
+  "born": 1824,
   "died": null,
-  "bornText": "c. 1825",
+  "bornText": "17 September 1824",
   "diedText": "",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 1825",
-    "year": 1825,
+    "date": "17 September 1824",
+    "year": 1824,
     "place": "Linguaglossa",
-    "text": "c. 1825"
+    "text": "17 September 1824"
    }
   ],
   "birthPlace": "Linguaglossa",
@@ -38804,12 +38821,29 @@
   "sources": [],
   "registerSources": [
    "Linguaglossa Matrimoni 1887 atto 38",
-   "Linguaglossa Nati 1863 atto 3"
+   "Linguaglossa Nati 1863 atto 3",
+   "Piedimonte Matrimoni 1850 atto 15 (an_ua72270, images 31-32)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 77-79)"
   ],
-  "registerNote": "Mother of Domenica Fichera, living at Linguaglossa in September 1887.",
+  "registerNote": "Mother of Domenica Fichera, living at Linguaglossa in September 1887. Added 29 Nov 2026: married Antonino Fichera at Piedimonte on 14 April 1850, her father dead since 1826.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rcirino-toscano@",
+    "name": "Cirino Toscano",
+    "slug": "cirino-toscano",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquala-cavallaro@",
+    "name": "Pasquala Cavallaro",
+    "slug": "pasquala-cavallaro",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rleonardo-fichera@",
@@ -39462,6 +39496,73 @@
   "ancGen": null
  },
  {
+  "id": "@Ralfio-murabito-2@",
+  "slug": "alfio-murabito-1825",
+  "name": "Alfio Murabito",
+  "key": "Alfio Murabito (father of Salvadore Murabito)",
+  "given": "Alfio",
+  "surname": "Murabito",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 21 March 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 21 March 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "contadino",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atti 10 and 37 and the closing table (Antenati an_ua19994241, images 8, 21 and 28), read at the image"
+  ],
+  "registerNote": "Named as the late Alfio, contadino, in his son Diego’s death act of 21 March 1825; husband of Maria Barbagallo. The closing table gives him as the father in Salvadore’s entry too, although the word in Salvadore’s act reads like Angelo.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdiego-murabito@",
+    "name": "Diego Murabito",
+    "slug": "diego-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 8
+ },
+ {
   "id": "@Ralfio-murabito@",
   "slug": "alfio-murabito",
   "name": "Alfio Murabito",
@@ -39502,7 +39603,7 @@
    "San Giovanni, Morti 1845 atto 45 (Antenati an_ua19994262, image 25, right page",
    "Tavola entry on image 41), read in the original"
   ],
-  "registerNote": "A MURABITO OF SAN GIOVANNI WHOSE PARENTS ARE THE PARENTS NAMED IN VENERA MURABITO'S MARRIAGE ACT. Act 45, 10 July 1845, quartieri S. Giovanni and S. Alfio of the Comune di Giarre: «Alfio Murabito», born and domiciled at San Giovanni, bracciale, son of the late Salvadore and of the late Sebastiana Spina, died in his own house (the declarants are a bottegaio of San Giovanni, Filippo [surname not settled], aged forty, and a carpenter, aged fifty; neither is a Nicotra or a Murabito). Venera Murabito married Rosario Nicotra at San Giovanni in September 1839 as the daughter of the late Salvadore and a Spina (San Giovanni Matrimoni 1839 atto 11), so Alfio is very probably her brother: the same father's name, the same mother's surname, the same quarter, the same trade. The act does not say so and no sibling is named in it, so this is PROBABLE, NOT PROVED. Nothing else is known of him.",
+  "registerNote": "A MURABITO OF SAN GIOVANNI WHOSE PARENTS ARE THE PARENTS NAMED IN VENERA MURABITO'S MARRIAGE ACT. Act 45, 10 July 1845, quartieri S. Giovanni and S. Alfio of the Comune di Giarre: «Alfio Murabito», born and domiciled at San Giovanni, bracciale, son of the late Salvadore and of the late Sebastiana Spina, died in his own house (the declarants are a bottegaio of San Giovanni, Filippo [surname not settled], aged forty, and a carpenter, aged fifty; neither is a Nicotra or a Murabito). Venera Murabito married Rosario Nicotra at San Giovanni in September 1839 as the daughter of the late Salvadore and a Spina (San Giovanni Matrimoni 1839 atto 11), so Alfio is very probably her brother: the same father's name, the same mother's surname, the same quarter, the same trade. The act does not say so and no sibling is named in it, so this is PROBABLE, NOT PROVED. Nothing else is known of him. UPDATE 29 NOVEMBER 2026: his father’s death act is found (San Giovanni 1825 atto 37), and Salvadore’s own parents are Alfio Murabito and Maria Barbagallo, so this Alfio carries the name of his paternal grandfather.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -39510,6 +39611,13 @@
     "id": "@Rsalvadore-murabito@",
     "name": "Salvadore Murabito",
     "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
     "living": false,
     "via": "read"
    }
@@ -40677,6 +40785,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rangela-mauro@",
+  "slug": "angela-mauro",
+  "name": "Angela Mauro",
+  "key": "Angela Mauro",
+  "given": "Angela",
+  "surname": "Mauro",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 9 February 1839",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 9 February 1839"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte death act 9 of 1839, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 29)"
+  ],
+  "registerNote": "Mother of Sebastiano Lo Faro, called the late in his death act of 1839. Nothing else is read. Filed under Giarre because Milo is not on the map.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rangela-nicotra-2@",
   "slug": "angela-nicotra-1857",
   "name": "Angela Nicotra",
@@ -41218,6 +41386,66 @@
   "ancGen": 8
  },
  {
+  "id": "@Rangelo-lo-faro@",
+  "slug": "angelo-lo-faro",
+  "name": "Angelo Lo Faro",
+  "key": "Angelo Lo Faro",
+  "given": "Angelo",
+  "surname": "Lo Faro",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 9 February 1839",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 9 February 1839"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte death act 9 of 1839, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 29)"
+  ],
+  "registerNote": "Father of Sebastiano Lo Faro, called the late in his death act of 1839. Nothing else is read. Filed under Giarre because Milo is not on the map.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rangelo-nicotra@",
   "slug": "angelo-nicotra",
   "name": "Angelo Nicotra",
@@ -41258,6 +41486,74 @@
     "id": "@Rrosario-nicotra-6@",
     "name": "Rosario Nicotra",
     "slug": "rosario-nicotra-1828",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rangelo-raiti@",
+  "slug": "angelo-raiti",
+  "name": "Angelo Raiti",
+  "key": "Angelo Raiti",
+  "given": "Angelo",
+  "surname": "Raiti",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1850,
+  "bornText": "about 1800",
+  "diedText": "8 May 1850",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Linguaglossa",
+    "text": "about 1800"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "8 May 1850",
+    "year": 1850,
+    "place": "",
+    "text": "8 May 1850"
+   }
+  ],
+  "birthPlace": "Linguaglossa",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Linguaglossa death act 37 of 1850, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 165)"
+  ],
+  "registerNote": "Father of Giuseppe Raiti; born and died at Linguaglossa. Written Raciti in the copies.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgaetano-raiti@",
+    "name": "Gaetano Raiti",
+    "slug": "gaetano-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rgiuseppe-raiti@",
+    "name": "Giuseppe Raiti",
+    "slug": "giuseppe-raiti",
     "living": false,
     "via": "read"
    }
@@ -41723,6 +42019,59 @@
     "id": "@Rconcetta-nicotra-2@",
     "name": "Concetta Nicotra",
     "slug": "concetta-nicotra-1839",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Ranna-di-agostino@",
+  "slug": "anna-di-agostino",
+  "name": "Anna Di Agostino",
+  "key": "Anna Di Agostino",
+  "given": "Anna",
+  "surname": "Di Agostino",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "about 1790",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Linguaglossa",
+    "text": "about 1790"
+   }
+  ],
+  "birthPlace": "Linguaglossa",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Matrimoni 1850 atto 15 (an_ua72270, images 31-32)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 76)"
+  ],
+  "registerNote": "Mother of Antonino Fichera and wife of Gregorio Fichera; written D Agostino in the Linguaglossa birth lists.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rantonio-fichera@",
+    "name": "Antonio Fichera",
+    "slug": "antonio-fichera",
     "living": false,
     "via": "read"
    }
@@ -43829,33 +44178,50 @@
   "sex": "M",
   "living": false,
   "fromRegister": true,
-  "born": 1829,
+  "born": 1825,
   "died": null,
-  "bornText": "c. 1829",
+  "bornText": "baptised 5 June 1825",
   "diedText": "",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 1829",
-    "year": 1829,
+    "date": "baptised 5 June 1825",
+    "year": 1825,
     "place": "Linguaglossa",
-    "text": "c. 1829"
+    "text": "baptised 5 June 1825"
    }
   ],
   "birthPlace": "Linguaglossa",
   "deathPlace": "",
   "burialPlace": "",
-  "trade": "",
+  "trade": "bracciale",
   "sources": [],
   "registerSources": [
    "Linguaglossa Matrimoni 1887 atto 38",
-   "Linguaglossa Nati 1863 atto 3"
+   "Linguaglossa Nati 1863 atto 3",
+   "Piedimonte Matrimoni 1850 atto 15 (an_ua72270, images 31-32)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 76)"
   ],
-  "registerNote": "Father of Domenica Fichera, living at Linguaglossa in September 1887 and not marked fu. Declared his daughter Domenica's birth at Linguaglossa on 4 January 1863 (Nati 1863 atto 3): a bracciale.",
+  "registerNote": "Father of Domenica Fichera, living at Linguaglossa in September 1887 and not marked fu. Declared his daughter Domenica's birth at Linguaglossa on 4 January 1863 (Nati 1863 atto 3): a bracciale. Added 29 Nov 2026: married Agata Toscano at Piedimonte (promise 13 April, church 14 April 1850), written Antonino, born at Linguaglossa and living at Piedimonte.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rgregorio-fichera@",
+    "name": "Gregorio Fichera",
+    "slug": "gregorio-fichera",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-di-agostino@",
+    "name": "Anna Di Agostino",
+    "slug": "anna-di-agostino",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rleonardo-fichera@",
@@ -44203,6 +44569,66 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 9
+ },
+ {
+  "id": "@Rbartolomeo-toscano@",
+  "slug": "bartolomeo-toscano",
+  "name": "Bartolomeo Toscano",
+  "key": "Bartolomeo Toscano",
+  "given": "Bartolomeo",
+  "surname": "Toscano",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1807,
+  "bornText": "about 1757",
+  "diedText": "4 September 1807",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "about 1757"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "4 September 1807",
+    "year": 1807,
+    "place": "",
+    "text": "4 September 1807"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 80)"
+  ],
+  "registerNote": "Paternal grandfather of Agata Toscano. The archpriest’s certificate of April 1850 has him die at Piedimonte, husband of Rosaria (no surname), buried in the Mother Church. Whether Rosaria was Cirino’s mother is not stated.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rcirino-toscano@",
+    "name": "Cirino Toscano",
+    "slug": "cirino-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rcandeloro-donato@",
@@ -45759,6 +46185,74 @@
   "ancGen": null
  },
  {
+  "id": "@Rcirino-toscano@",
+  "slug": "cirino-toscano",
+  "name": "Cirino Toscano",
+  "key": "Cirino Toscano",
+  "given": "Cirino",
+  "surname": "Toscano",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1826,
+  "bornText": "about 1788 to 1791",
+  "diedText": "2 August 1826",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "about 1788 to 1791"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "2 August 1826",
+    "year": 1826,
+    "place": "",
+    "text": "2 August 1826"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "castaldo",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 77-79)"
+  ],
+  "registerNote": "Father of Agata Toscano. His death certificate, issued at Linguaglossa, calls him of the territory of Mascali, husband of the living Pasquala Cavallaro, buried in the church of SS Antonio e Vito. The 1850 list of papers calls Bartolomeo Toscano the bride’s paternal grandfather.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rbartolomeo-toscano@",
+    "name": "Bartolomeo Toscano",
+    "slug": "bartolomeo-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Ragata-toscano@",
+    "name": "Agata Toscano",
+    "slug": "agata-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rclementina-arena@",
   "slug": "clementina-arena",
   "name": "Clementina Arena",
@@ -45795,6 +46289,66 @@
   "photos": [],
   "parents": [],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rconcetta-cassaniti@",
+  "slug": "concetta-cassaniti",
+  "name": "Concetta Cassaniti",
+  "key": "Concetta Cassaniti",
+  "given": "Concetta",
+  "surname": "Cassaniti",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1847,
+  "bornText": "about 1784",
+  "diedText": "21 June 1847",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Linguaglossa",
+    "text": "about 1784"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "21 June 1847",
+    "year": 1847,
+    "place": "",
+    "text": "21 June 1847"
+   }
+  ],
+  "birthPlace": "Linguaglossa",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "villica",
+  "sources": [],
+  "registerSources": [
+   "Linguaglossa death act 48 of 1847, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 166)"
+  ],
+  "registerNote": "Mother of Giuseppe Raiti; born and died at Linguaglossa. No link to the Cassaniti of Piedimonte in this archive is shown.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rgiuseppe-raiti@",
+    "name": "Giuseppe Raiti",
+    "slug": "giuseppe-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -46686,6 +47240,73 @@
   "registerGen": "6",
   "photos": [],
   "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rdiego-murabito@",
+  "slug": "diego-murabito",
+  "name": "Diego Murabito",
+  "key": "Diego Murabito (brother of Salvadore Murabito)",
+  "given": "Diego",
+  "surname": "Murabito",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1773,
+  "died": 1825,
+  "bornText": "c. 1773",
+  "diedText": "21 March 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1773",
+    "year": 1773,
+    "place": "Giarre",
+    "text": "c. 1773"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "21 March 1825",
+    "year": 1825,
+    "place": "",
+    "text": "21 March 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "contadino",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atto 10 (Antenati an_ua19994241, image 8), read at the image"
+  ],
+  "registerNote": "Died at San Giovanni on 21 March 1825, born there, contadino, husband of Vincenza Torrisi. The act is declared by Salvadore Murabito, fifty, his brother.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Ralfio-murabito-2@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito-1825",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-barbagallo-2@",
+    "name": "Maria Barbagallo",
+    "slug": "maria-barbagallo-1825",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -51342,6 +51963,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rgaetano-raiti@",
+  "slug": "gaetano-raiti",
+  "name": "Gaetano Raiti",
+  "key": "Gaetano Raiti",
+  "given": "Gaetano",
+  "surname": "Raiti",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1836,
+  "bornText": "",
+  "diedText": "24 April 1836",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Linguaglossa",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "24 April 1836",
+    "year": 1836,
+    "place": "",
+    "text": "24 April 1836"
+   }
+  ],
+  "birthPlace": "Linguaglossa",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Linguaglossa death act 35 of 1836, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 167)"
+  ],
+  "registerNote": "Paternal grandfather of Giuseppe Raiti. Born at Mascali, died at Linguaglossa; his parents are the late Biagio and the late Rosa La Sica (the mother’s surname a reading). No age is read on the copy.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rangelo-raiti@",
+    "name": "Angelo Raiti",
+    "slug": "angelo-raiti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgenerosa-polistena@",
   "slug": "generosa-polistena",
   "name": "Generosa Polistena",
@@ -52269,10 +52950,17 @@
    "Linguaglossa Nati 1866 atto 176",
    "Linguaglossa Morti 1878 atto 140 (an_ua81336, image 43)"
   ],
-  "registerNote": "Father of Concetta Faro, 'fu Giovanni' in 1886 and 1887. HIS DEATH ACT IS READ (28 Nov 2026): Linguaglossa Morti 1878 atto 140, drawn up on 11 September 1878 before the segretario Carmelo Vecchio on the word of Angelo Ragusa, 40, bracciale, and an Antonino, 50, becchino, whose surname is not firmly read. Lo Faro Giovanni, 47, bracciale, born and living at Linguaglossa, died on 10 September at seven in the evening in via San Rocco, son of the late Sebastiano and of the late Rosalia La Rosa (the opening letters of her first name are the least certain), husband of Maria Ragusa. The wife, the father’s name and the San Rocco address agree with the 1866 act: the same man, written Lo Faro.",
+  "registerNote": "Father of Concetta Faro, 'fu Giovanni' in 1886 and 1887. HIS DEATH ACT IS READ (28 Nov 2026): Linguaglossa Morti 1878 atto 140, drawn up on 11 September 1878 before the segretario Carmelo Vecchio on the word of Angelo Ragusa, 40, bracciale, and an Antonino, 50, becchino, whose surname is not firmly read. Lo Faro Giovanni, 47, bracciale, born and living at Linguaglossa, died on 10 September at seven in the evening in via San Rocco, son of the late Sebastiano and of the late Rosalia La Rosa (the opening letters of her first name are the least certain), husband of Maria Ragusa. The wife, the father’s name and the San Rocco address agree with the 1866 act: the same man, written Lo Faro. Added 29 Nov 2026: a couple named Sebastiano Lo Faro and Rosalia La Rosa is found at Milo with sons born in 1824 (Salvadore) and 1826 (Raffaele), and a daughter Giuseppa; these are taken to be his brothers and sister because both parents agree. His own birth is still not found. Whether he and Raffaele are one man is open: see Raffaele.",
   "registerGen": "5",
   "photos": [],
   "parents": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   },
    {
     "id": "@Rrosalia-la-rosa@",
     "name": "Rosalia La Rosa",
@@ -52659,6 +53347,65 @@
     "id": "@Rmaria-ragusa@",
     "name": "Maria Ragusa",
     "slug": "maria-ragusa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgiuseppa-lo-faro@",
+  "slug": "giuseppa-lo-faro",
+  "name": "Giuseppa Lo Faro",
+  "key": "Giuseppa Lo Faro (daughter of Sebastiano, married 1849)",
+  "given": "Giuseppa",
+  "surname": "Lo Faro",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Matrimoni 1849, closing table row 1 (an_ua72269, image 69)"
+  ],
+  "registerNote": "Of Giarre, daughter of the late Sebastiano Lo Faro and of Rosolia La Rosa; married Giuseppe Pulvirenti of Giarre on 8 January 1849. Table line only; the act is not opened.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosalia-la-rosa@",
+    "name": "Rosalia La Rosa",
+    "slug": "rosalia-la-rosa",
     "living": false,
     "via": "read"
    }
@@ -55403,18 +56150,18 @@
   "sex": "M",
   "living": false,
   "fromRegister": true,
-  "born": 1827,
+  "born": 1826,
   "died": null,
-  "bornText": "c. 1827",
+  "bornText": "baptised 13 December 1826",
   "diedText": "",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 1827",
-    "year": 1827,
+    "date": "baptised 13 December 1826",
+    "year": 1826,
     "place": "Piedimonte Etneo",
-    "text": "c. 1827"
+    "text": "baptised 13 December 1826"
    }
   ],
   "birthPlace": "Piedimonte Etneo",
@@ -55423,12 +56170,29 @@
   "trade": "bracciale",
   "sources": [],
   "registerSources": [
-   "Piedimonte Etneo, Matrimoni 1874 atto 26 files"
+   "Piedimonte Etneo, Matrimoni 1874 atto 26 files",
+   "Piedimonte Matrimoni 1850 atto 28 (an_ua72270, images 57-58)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 161-169)"
   ],
-  "registerNote": "Father of Rosa Raiti; living at the 1874 marriage.",
+  "registerNote": "Father of Rosa Raiti; living at the 1874 marriage. Added 29 Nov 2026: married Agata Pennisi at Piedimonte (promise 14 August, church 22 August 1850). The marriage act writes Raiti; the certified copies and the cover of the 1850 file write Raciti, one copy Ragiti. This archive keeps Raiti.",
   "registerGen": "—",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rangelo-raiti@",
+    "name": "Angelo Raiti",
+    "slug": "angelo-raiti",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rconcetta-cassaniti@",
+    "name": "Concetta Cassaniti",
+    "slug": "concetta-cassaniti",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rrosa-raiti@",
@@ -55758,6 +56522,59 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgregorio-fichera@",
+  "slug": "gregorio-fichera",
+  "name": "Gregorio Fichera",
+  "key": "Gregorio Fichera",
+  "given": "Gregorio",
+  "surname": "Fichera",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "about 1798",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Linguaglossa",
+    "text": "about 1798"
+   }
+  ],
+  "birthPlace": "Linguaglossa",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Matrimoni 1850 atto 15 (an_ua72270, images 31-32)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 76)"
+  ],
+  "registerNote": "Father of Antonino Fichera by Anna Di Agostino. Linguaglossa birth lists show children of a Gregorio Fichera and Anna D Agostino in 1824, 1827, 1830 and 1833, and marriages of a Giuseppa (1856) and a Vincenzo (1857) of the same parents; this archive had set that household aside as another family. A Gregorio Fichera, 56, who declared the death of Antonino’s infant son in February 1855, is taken to be this grandfather.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rantonio-fichera@",
+    "name": "Antonio Fichera",
+    "slug": "antonio-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -57335,6 +58152,73 @@
   "corrections": [],
   "onSpine": false,
   "ancGen": null
+ },
+ {
+  "id": "@Rmaria-barbagallo-2@",
+  "slug": "maria-barbagallo-1825",
+  "name": "Maria Barbagallo",
+  "key": "Maria Barbagallo (wife of Alfio Murabito)",
+  "given": "Maria",
+  "surname": "Barbagallo",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "after 12 September 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "after 12 September 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atti 10 and 37 (Antenati an_ua19994241, images 8 and 21), read at the image"
+  ],
+  "registerNote": "Mother of Diego and Salvadore Murabito; both death acts of 1825 name her without the word for late and give her as living at San Giovanni.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdiego-murabito@",
+    "name": "Diego Murabito",
+    "slug": "diego-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 8
  },
  {
   "id": "@Rmaria-barbagallo@",
@@ -59425,7 +60309,7 @@
    "Linguaglossa Nati 1866 atto 176",
    "Linguaglossa Morti 1878 atto 140"
   ],
-  "registerNote": "Mother of Concetta Faro, living at Linguaglossa in 1886 and 1887; she consented to the marriage. Written MARIA RAUSA, 37, at the birth of her daughter Giuseppa on 19 June 1869 (Linguaglossa Nati 1869 atto 106), so born about 1832. Named as Giovanni Faro’s wife in his death act of 10 September 1878 (Morti 1878 atto 140). No birth for her is found: the Linguaglossa birth indexes under R for 1830-1834 hold no Maria Ragusa or Rausa.",
+  "registerNote": "Mother of Concetta Faro, living at Linguaglossa in 1886 and 1887; she consented to the marriage. Written MARIA RAUSA, 37, at the birth of her daughter Giuseppa on 19 June 1869 (Linguaglossa Nati 1869 atto 106), so born about 1832. Named as Giovanni Faro’s wife in his death act of 10 September 1878 (Morti 1878 atto 140). No birth for her is found: the Linguaglossa birth indexes under R for 1830-1834 hold no Maria Ragusa or Rausa. Added 29 Nov 2026: a Maria Ragusa born on 21 September 1830, recognised in 1849 by Giuseppe Ragusa and Giuseppa Di Patti, married Raffaele Lo Faro at Piedimonte in January 1850. Whether she is this woman is open: see Raffaele Lo Faro.",
   "registerGen": "5",
   "photos": [],
   "parents": [],
@@ -59445,6 +60329,51 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-ragusa-2@",
+  "slug": "maria-ragusa-1830",
+  "name": "Maria Ragusa",
+  "key": "Maria Ragusa (b. 1830, wife of Raffaele Lo Faro)",
+  "given": "Maria",
+  "surname": "Ragusa",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1830,
+  "died": null,
+  "bornText": "21 September 1830",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "21 September 1830",
+    "year": 1830,
+    "place": "Piedimonte Etneo",
+    "text": "21 September 1830"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 27-28)",
+   "Piedimonte Matrimoni 1850 atto 6 (an_ua72270, images 13-14)"
+  ],
+  "registerNote": "Married Raffaele Lo Faro at Piedimonte in January 1850, aged 20. Not shown to be the Maria Ragusa who was Giovanni Faro’s wife, and not shown to be another woman.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -61855,6 +62784,59 @@
   "ancGen": null
  },
  {
+  "id": "@Rpasquala-cavallaro@",
+  "slug": "pasquala-cavallaro",
+  "name": "Pasquala Cavallaro",
+  "key": "Pasquala Cavallaro",
+  "given": "Pasquala",
+  "surname": "Cavallaro",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "about 1796 to 1799",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "about 1796 to 1799"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Matrimoni 1850 atto 15 (an_ua72270, images 31-32)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 77-79)"
+  ],
+  "registerNote": "Mother of Agata Toscano, widow of Cirino Toscano, living in April 1850. No link to the other Cavallaro people of this archive is shown.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Ragata-toscano@",
+    "name": "Agata Toscano",
+    "slug": "agata-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rpasquale-donato@",
   "slug": "pasquale-donato",
   "name": "Pasquale Donato",
@@ -62762,6 +63744,67 @@
   "ancGen": null
  },
  {
+  "id": "@Rraffaele-lo-faro@",
+  "slug": "raffaele-lo-faro",
+  "name": "Raffaele Lo Faro",
+  "key": "Raffaele Lo Faro (b. 1826, husband of Maria Ragusa)",
+  "given": "Raffaele",
+  "surname": "Lo Faro",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1826,
+  "died": null,
+  "bornText": "24 October 1826",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "24 October 1826",
+    "year": 1826,
+    "place": "Piedimonte Etneo",
+    "text": "24 October 1826"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Macchia Nati 1826 atto 108 (an_ua19993238, image 110)",
+   "Piedimonte Matrimoni 1850 atto 6 (an_ua72270, images 13-14)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, images 24-30)"
+  ],
+  "registerNote": "Married at Piedimonte in January 1850 (promise 21, church 24 January) Maria Ragusa, born at Piedimonte and recognised by Giuseppe Ragusa and Giuseppa Di Patti; he is written born at Giarre. OPEN QUESTION, whether Raffaele and Giovanni Faro are one man. For it: the same two parents; each with a wife Maria Ragusa, daughter of a Giuseppe Ragusa; no birth act found for a Giovanni; and Raffaele’s wife, born 1830, is near the ages given for Giovanni’s wife (born about 1831 to 1834). Against: no act gives one man both names, and Giovanni’s ages (born about 1829 to 1832) are three to six years later than October 1826. Two brothers with wives of one name, or one woman married to both in turn, are not ruled out. The Piedimonte birth tables of 1851 to 1857 show no child with either as father.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosalia-la-rosa@",
+    "name": "Rosalia La Rosa",
+    "slug": "rosalia-la-rosa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rraffaele-nicotra@",
   "slug": "raffaele-nicotra",
   "name": "Raffaele Nicotra",
@@ -63593,6 +64636,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rrosa-nucifora@",
+  "slug": "rosa-nucifora",
+  "name": "Rosa Nucifora",
+  "key": "Rosa Nucifora",
+  "given": "Rosa",
+  "surname": "Nucifora",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1842,
+  "bornText": "about 1794 to 1798",
+  "diedText": "7 January 1842",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Mascali",
+    "text": "about 1794 to 1798"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "7 January 1842",
+    "year": 1842,
+    "place": "",
+    "text": "7 January 1842"
+   }
+  ],
+  "birthPlace": "Mascali",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciante",
+  "sources": [],
+  "registerSources": [
+   "Mascali death act 3 of 1842, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 168)"
+  ],
+  "registerNote": "Mother of Agata Pennisi and wife of Sebastiano Pennisi; born and died at Mascali, in the quarter of Nunziata.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Ragata-pennisi@",
+    "name": "Agata Pennisi",
+    "slug": "agata-pennisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rrosa-patane-2@",
   "slug": "rosa-patane-1838",
   "name": "Rosa Patane",
@@ -63744,7 +64847,7 @@
   "registerSources": [
    "Piedimonte Etneo, Matrimoni 1874 atto 26 and its files (an_ua83315, 83338, 83365)"
   ],
-  "registerNote": "NOT CONNECTED TO THE SPINE: the wife of Antonino Mazza of the Innocenzio household (married 18-19 July 1874). Her mother's surname reads Pennisi? with the letter before the end doubtful.",
+  "registerNote": "NOT CONNECTED TO THE SPINE: the wife of Antonino Mazza of the Innocenzio household (married 18-19 July 1874). Her mother's surname reads Pennisi? with the letter before the end doubtful. Added 29 Nov 2026: her parents’ 1850 marriage file is read (Piedimonte processetti, an_ua72226, images 161-169); her mother’s surname is Pennisi, and the file writes her father’s surname Raciti as well as Raiti.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -63891,36 +64994,38 @@
   "living": false,
   "fromRegister": true,
   "born": null,
-  "died": null,
-  "bornText": "",
-  "diedText": "before 10 September 1878",
+  "died": 1850,
+  "bornText": "about 1794",
+  "diedText": "between January 1850 and February 1856",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
     "date": "",
     "year": null,
-    "place": "Linguaglossa",
-    "text": ""
+    "place": "Giarre",
+    "text": "about 1794"
    },
    {
     "what": "died",
     "tag": "DEAT",
-    "date": "",
-    "year": null,
+    "date": "between January 1850 and February 1856",
+    "year": 1850,
     "place": "",
-    "text": "before 10 September 1878"
+    "text": "between January 1850 and February 1856"
    }
   ],
-  "birthPlace": "Linguaglossa",
+  "birthPlace": "Giarre",
   "deathPlace": "",
   "burialPlace": "",
   "trade": "",
   "sources": [],
   "registerSources": [
-   "Linguaglossa Morti 1878 atto 140 (an_ua81336, image 43)"
+   "Linguaglossa Morti 1878 atto 140 (an_ua81336, image 43)",
+   "Macchia Nati 1824 atto 89 (an_ua19993236, image 91) and 1826 atto 108 (an_ua19993238, image 110)",
+   "Piedimonte Matrimoni 1850 atto 6 (an_ua72270)"
   ],
-  "registerNote": "Mother of Giovanni Faro: his death act of 10 September 1878 calls him son of the late Sebastiano and of the late Rosalia La Rosa. The opening letters of her first name are the least certain reading. Nothing else about her is read.",
+  "registerNote": "Mother of Giovanni Faro, whose death act of 10 September 1878 calls him son of the late Sebastiano and of the late Rosalia La Rosa. Also the mother, by Sebastiano Lo Faro, of Salvadore (born at Milo in September 1824), Raffaele (born there in October 1826) and Giuseppa (married 1849). The 1850 marriage act writes her Rosaria and calls her living; the marriage table of February 1856 calls her the late. Filed under Giarre because Milo is not on the map.",
   "registerGen": "6",
   "photos": [],
   "parents": [],
@@ -63929,6 +65034,27 @@
     "id": "@Rgiovanni-faro@",
     "name": "Giovanni Faro",
     "slug": "giovanni-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvadore-lo-faro@",
+    "name": "Salvadore Lo Faro",
+    "slug": "salvadore-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rraffaele-lo-faro@",
+    "name": "Raffaele Lo Faro",
+    "slug": "raffaele-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-lo-faro@",
+    "name": "Giuseppa Lo Faro",
+    "slug": "giuseppa-lo-faro",
     "living": false,
     "via": "read"
    }
@@ -65566,6 +66692,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rsalvadore-lo-faro@",
+  "slug": "salvadore-lo-faro",
+  "name": "Salvadore Lo Faro",
+  "key": "Salvadore Lo Faro (b. 1824, son of Sebastiano and Rosalia La Rosa)",
+  "given": "Salvadore",
+  "surname": "Lo Faro",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1824,
+  "died": null,
+  "bornText": "16 September 1824",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "16 September 1824",
+    "year": 1824,
+    "place": "Giarre",
+    "text": "16 September 1824"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia Nati 1824 atto 89 (an_ua19993236, image 91)",
+   "Piedimonte Matrimoni 1856, closing table row 14 (an_ua72276, image 84)"
+  ],
+  "registerNote": "Married Venera Turrisi, daughter of Salvadore Turrisi and Caterina Coco, at Piedimonte on 2 February 1856, as a man of Giarre, son of the late Sebastiano and the late Rosalia La Rosa (table line; the act not opened). Taken to be a brother of Giovanni Faro because both parents agree; no act names them as brothers. Filed under Giarre because Milo is not on the map.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsebastiano-faro@",
+    "name": "Sebastiano Faro",
+    "slug": "sebastiano-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosalia-la-rosa@",
+    "name": "Rosalia La Rosa",
+    "slug": "rosalia-la-rosa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsalvadore-murabito@",
   "slug": "salvadore-murabito",
   "name": "Salvadore Murabito",
@@ -65575,41 +66761,64 @@
   "sex": "M",
   "living": false,
   "fromRegister": true,
-  "born": null,
-  "died": null,
-  "bornText": "",
-  "diedText": "before 18 September 1839",
+  "born": 1775,
+  "died": 1825,
+  "bornText": "c. 1775",
+  "diedText": "12 September 1825",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "",
-    "year": null,
+    "date": "c. 1775",
+    "year": 1775,
     "place": "Giarre",
-    "text": ""
+    "text": "c. 1775"
    },
    {
     "what": "died",
     "tag": "DEAT",
-    "date": "",
-    "year": null,
+    "date": "12 September 1825",
+    "year": 1825,
     "place": "",
-    "text": "before 18 September 1839"
+    "text": "12 September 1825"
    }
   ],
   "birthPlace": "Giarre",
   "deathPlace": "",
   "burialPlace": "",
-  "trade": "",
+  "trade": "contadino",
   "sources": [],
   "registerSources": [
-   "San Giovanni, Matrimoni 1839 atto 11 (Antenati an_ua19994213, image 23, its Tavola on images 31-32), read in the original"
+   "San Giovanni, Morti 1825 atti 10 and 37 and the closing table (Antenati an_ua19994241, images 8, 21 and 28)",
+   "San Giovanni, Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
   ],
-  "registerNote": "Named in his daughter's marriage act as «il fu SALVADORE», father of Venera Murabito (22), whose mother is «[Sebastiana] SPINA» (first name read, not certain). Dead by September 1839. Nothing else is known of him; the Murabito and Morabito of this archive are the same name written two ways (the catalogue holds Murabito as a lead, not a proven spelling). UPDATE 23 NOVEMBER 2026: A SON, ALFIO MURABITO, found in the San Giovanni deaths of 1845, died 10 July 1845, son of the late Salvadore and the late Sebastiana Spina; probably Venera's brother (see Alfio Murabito).",
-  "registerGen": "—",
+  "registerNote": "Named in his daughter's marriage act as «il fu SALVADORE», father of Venera Murabito (22), whose mother is «[Sebastiana] SPINA» (first name read, not certain). Dead by September 1839. Nothing else is known of him; the Murabito and Morabito of this archive are the same name written two ways (the catalogue holds Murabito as a lead, not a proven spelling). UPDATE 23 NOVEMBER 2026: A SON, ALFIO MURABITO, found in the San Giovanni deaths of 1845, died 10 July 1845, son of the late Salvadore and the late Sebastiana Spina; probably Venera's brother (see Alfio Murabito). FOUND 29 NOVEMBER 2026: HIS DEATH. San Giovanni Morti 1825 atto 37: died at San Giovanni on 12 September 1825, aged fifty, born there, contadino, husband of the late Sebastiana. The act’s own word for his father reads like «Angelo»; the closing table (atto 37) gives Alfio Murabito and Maria Barbagallo, and so does his brother Diego’s act of 21 March 1825, so Alfio is taken. That he is Venera’s father rests on the name, a wife called Sebastiana who was already dead, the quarter of San Giovanni, death before the 1839 marriage, and a son Alfio; the 1825 act does not give the wife’s surname. A different Salvadore Murabito, of S. Alfio, husband of the late Barbara Torrisi, is living in the 1829 death table. The page name still says dead by 1839 so that its address does not change.",
+  "registerGen": "7",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Ralfio-murabito-2@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito-1825",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-barbagallo-2@",
+    "name": "Maria Barbagallo",
+    "slug": "maria-barbagallo-1825",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
+   {
+    "id": "@Rvenera-murabito@",
+    "name": "Venera Murabito",
+    "slug": "venera-murabito",
+    "living": false,
+    "via": "read"
+   },
    {
     "id": "@Ralfio-murabito@",
     "name": "Alfio Murabito",
@@ -65622,8 +66831,8 @@
   "siblings": [],
   "records": [],
   "corrections": [],
-  "onSpine": false,
-  "ancGen": null
+  "onSpine": true,
+  "ancGen": 7
  },
  {
   "id": "@Rsalvadore-nicotra-8@",
@@ -68600,6 +69809,73 @@
   "ancGen": null
  },
  {
+  "id": "@Rsebastiana-spina@",
+  "slug": "sebastiana-spina",
+  "name": "Sebastiana Spina",
+  "key": "Sebastiana Spina (wife of Salvadore Murabito)",
+  "given": "Sebastiana",
+  "surname": "Spina",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 12 September 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 12 September 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atto 37 (Antenati an_ua19994241, image 21) and Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
+  ],
+  "registerNote": "Venera Murabito’s marriage act of 1839 names her mother as the late Sebastiana Spina, and the death act of her son Alfio (1845) names her the same way. Salvadore Murabito, dying on 12 September 1825, was already the husband of the late Sebastiana, so she died before that day. Her own death was not found: the San Giovanni death indexes of 1822 to 1825 and the Giarre deaths of 1820 and 1821 hold no Sebastiana Spina, so she may have died before civil registration began in 1820.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rvenera-murabito@",
+    "name": "Venera Murabito",
+    "slug": "venera-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-murabito@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 7
+ },
+ {
   "id": "@Rsebastiana-testa@",
   "slug": "sebastiana-testa",
   "name": "Sebastiana Testa",
@@ -68640,6 +69916,103 @@
     "id": "@Rrosaria-daidone@",
     "name": "Rosaria Daidone",
     "slug": "rosaria-daidone",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsebastiano-faro@",
+  "slug": "sebastiano-faro",
+  "name": "Sebastiano Faro",
+  "key": "Sebastiano Faro",
+  "given": "Sebastiano",
+  "surname": "Faro",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1839,
+  "bornText": "about 1779 to 1788",
+  "diedText": "9 February 1839",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": "about 1779 to 1788"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "9 February 1839",
+    "year": 1839,
+    "place": "",
+    "text": "9 February 1839"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Macchia Nati 1824 atto 89 (an_ua19993236, image 91) and 1826 atto 108 (an_ua19993238, image 110)",
+   "Piedimonte death act 9 of 1839, certified copy in Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 29)"
+  ],
+  "registerNote": "Written Lo Faro. Husband of Rosalia La Rosa, living in the quarter of Milo in 1824 and 1826; died at Piedimonte. Taken to be the late Sebastiano named as Giovanni Faro’s father, because the names of both parents agree; no act joins the two. Not the Sebastiano Faro of Piedimonte whose wife was Rosa Grasso (a daughter born 1830). Filed under Giarre because Milo is not on the map.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rangelo-lo-faro@",
+    "name": "Angelo Lo Faro",
+    "slug": "angelo-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rangela-mauro@",
+    "name": "Angela Mauro",
+    "slug": "angela-mauro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rgiovanni-faro@",
+    "name": "Giovanni Faro",
+    "slug": "giovanni-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvadore-lo-faro@",
+    "name": "Salvadore Lo Faro",
+    "slug": "salvadore-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rraffaele-lo-faro@",
+    "name": "Raffaele Lo Faro",
+    "slug": "raffaele-lo-faro",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-lo-faro@",
+    "name": "Giuseppa Lo Faro",
+    "slug": "giuseppa-lo-faro",
     "living": false,
     "via": "read"
    }
@@ -68807,6 +70180,59 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsebastiano-pennisi@",
+  "slug": "sebastiano-pennisi",
+  "name": "Sebastiano Pennisi",
+  "key": "Sebastiano Pennisi",
+  "given": "Sebastiano",
+  "surname": "Pennisi",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "about 1783 to 1785",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "about 1783 to 1785"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Matrimoni 1850 atto 28 (an_ua72270, images 57-58)",
+   "Piedimonte Etneo, Matrimoni processetti 1850 (an_ua72226, image 164)"
+  ],
+  "registerNote": "Father of Agata Pennisi, living at Mascali in 1828 and at Piedimonte in 1850.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Ragata-pennisi@",
+    "name": "Agata Pennisi",
+    "slug": "agata-pennisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -70624,10 +72050,25 @@
    "Piedimonte Etneo, Matrimoni 1872 atto 20",
    "Mascali, Morti 1890 atto 35, read in the original"
   ],
-  "registerNote": "GIOVANNI NICOTRA'S MOTHER, of MASCALI, named without «fu» and so alive on 7 October 1872. A contadina. The tree's own household holds a daughter VENERA NICOTRA, and a first daughter is named for the paternal grandmother -- though her mother was a Venera too, so the custom points both ways here and is not evidence on its own. ENTIRELY ABSENT FROM THE FAMILY TREE, like every person above generation four on this side. ALIVE ON 4 APRIL 1890. Her husband's death act calls him «MARITO di Murabito Venera» — marito, not vedovo, and that register writes «vedovo» for a widower on the same pages. So she outlived him, and her death act is the next document to find: it would give her age, her parents, and the Murabito household she came from. UPDATE 23 NOVEMBER 2026: named at Giovanni's birth, San Giovanni Nati 1841 atto 3, «Murabito Venera», «di anni trenta» (so about 1811). UPDATE 23 NOVEMBER 2026: her age is «trentadue» in the act of 1845 and «trentotto» in 1847 (as read), against «trenta» in 1841: three ages that do not agree, so about 1805-1813 and no closer. UPDATE 23 NOVEMBER 2026: HER MARRIAGE AND PARENTS. San Giovanni Matrimoni 1839 atto 11: «Venera Murabito, di anni VENTIDUE, nata in S. Giovanni, figlia del fu SALVADORE e di [Sebastiana] SPINA [as read]», marrying Rosario Nicotra, son of Simone. Her age is 22 in 1839 (about 1817), 30 in 1841 (1811), 32 and 38 in 1845-47: the ages do not agree and put her birth between about 1809 and 1817. Born at San Giovanni, which is why her four children of 1841-47 are in that register.",
+  "registerNote": "GIOVANNI NICOTRA'S MOTHER, of MASCALI, named without «fu» and so alive on 7 October 1872. A contadina. The tree's own household holds a daughter VENERA NICOTRA, and a first daughter is named for the paternal grandmother -- though her mother was a Venera too, so the custom points both ways here and is not evidence on its own. ENTIRELY ABSENT FROM THE FAMILY TREE, like every person above generation four on this side. ALIVE ON 4 APRIL 1890. Her husband's death act calls him «MARITO di Murabito Venera» — marito, not vedovo, and that register writes «vedovo» for a widower on the same pages. So she outlived him, and her death act is the next document to find: it would give her age, her parents, and the Murabito household she came from. UPDATE 23 NOVEMBER 2026: named at Giovanni's birth, San Giovanni Nati 1841 atto 3, «Murabito Venera», «di anni trenta» (so about 1811). UPDATE 23 NOVEMBER 2026: her age is «trentadue» in the act of 1845 and «trentotto» in 1847 (as read), against «trenta» in 1841: three ages that do not agree, so about 1805-1813 and no closer. UPDATE 23 NOVEMBER 2026: HER MARRIAGE AND PARENTS. San Giovanni Matrimoni 1839 atto 11: «Venera Murabito, di anni VENTIDUE, nata in S. Giovanni, figlia del fu SALVADORE e di [Sebastiana] SPINA [as read]», marrying Rosario Nicotra, son of Simone. Her age is 22 in 1839 (about 1817), 30 in 1841 (1811), 32 and 38 in 1845-47: the ages do not agree and put her birth between about 1809 and 1817. Born at San Giovanni, which is why her four children of 1841-47 are in that register. UPDATE 29 NOVEMBER 2026: her parents both died before September 1825 (her father on 12 September 1825, San Giovanni Morti 1825 atto 37, which calls her mother already dead), and her paternal grandparents were Alfio Murabito and Maria Barbagallo. If so she was born before September 1825, which all her stated ages (about 1809 to 1817) allow.",
   "registerGen": "6",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@I358@",

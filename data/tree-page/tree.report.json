@@ -1,11 +1,11 @@
 {
- "individuals": 948,
- "kept": 695,
+ "individuals": 969,
+ "kept": 718,
  "living": 220,
  "living_policy": "omit",
- "undated_dropped": 55,
- "birth_year_estimated": 310,
- "death_year_estimated": 507,
+ "undated_dropped": 53,
+ "birth_year_estimated": 317,
+ "death_year_estimated": 519,
  "placed_from_relative": 50,
  "dropped_unplaced": 18,
  "unresolved_places": {
@@ -46,29 +46,31 @@
   }
  },
  "people_json": {
-  "in_file": 1080,
+  "in_file": 1101,
   "living_not_read": 132,
-  "not_living_read": 948
+  "not_living_read": 969
  },
  "canvas_extras": {
-  "undrawn_detailed": 29,
-  "undrawn_without_dates_conflict": 9,
+  "undrawn_detailed": 27,
+  "undrawn_without_dates_conflict": 8,
   "name_only_cards": 357,
   "living": 132,
   "no_death_recent_or_undated": 225,
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 283,
+  "people_coloured_by_a_catalogued_family": 300,
   "catalogue_families_present": [
    "cassaniti",
    "casuscelli",
    "collia",
+   "d-agostino",
    "faro",
    "mazza",
    "morabito",
    "nicotra",
    "patane",
+   "pennisi",
    "polistena",
    "pontello",
    "ragusa",
