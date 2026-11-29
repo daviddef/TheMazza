@@ -58,6 +58,7 @@ HAND_EDITED = {
     "site/src/data/flag-countries.json",  # the ribbon flags' --countries: a card's place -> today's country, each with its evidence
     "site/src/data/flag-places.json",     # the ribbon flags' --alias: a card's place -> the era table's text, each with its evidence
     "site/src/data/place-spellings.json",   # misspellings of place names, each with a note
+    "site/src/data/snapshots.json",  # /snapshots/: made by the kit's snapshots.py, some rows typed by a person in sources/snapshots.psv, so read
     "site/src/data/story.json",      # the family story (/story/): a short book, written by hand to the kit's contract
     "site/src/data/the-110.json",    # the join of the hundred and ten: a page's text, written by hand
     "site/src/data/trees.json",      # the /trees page: one row per line, each in the words its author chose

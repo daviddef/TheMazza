@@ -28,6 +28,7 @@ export const RESEARCH = [
     items: [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
+      { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
       { href: "/documents/", label: "Documents", asks: "Which papers and images does this stand on, and can I see them?" },
       { sub: "Deep dives", id: "deep-dives", href: "/research/deep-dives/",
         note: "Long studies, each of one set of registers or one proposition. They are linked from the Sources page too.",
