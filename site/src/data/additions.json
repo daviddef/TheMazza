@@ -6367,7 +6367,7 @@
   "inTree": "—",
   "place": "Scilla",
   "source": "Scilla, Nati 1824 atto 156, read in the original (image 82); the supplement's index (image 13)",
-  "note": "A SECOND CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, and a boy, though the annual index lists him as a girl. Giuseppe is 28 and a marinaro; he could not write. Teresa is 22 here (22 also in 1821: the clerks' ages are approximations). No death act of this boy has been sought. A second Raffaele is born to the same parents on 29 March 1827, which may mean the first had died."
+  "note": "A SECOND CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, and a boy, though the annual index lists him as a girl. Giuseppe is 28 and a marinaro; he could not write. Teresa is 22 here (22 also in 1821: the clerks' ages are approximations). No death act of this boy has been sought. A second Raffaele is born to the same parents on 29 March 1827, which may mean the first had died. UPDATE 29 NOVEMBER 2026: Scilla Morti 1901 atto 63 (an_ua16601213, image 33, read at the image) records the death on 26 April 1901 at Via Marina 5 of a Raffaele Arena, 77, pescatore, living at Favazzina, born in the comune, son of the late Giuseppe, pescatore, and the late Teresa Polistena, filatrice, widower of an Antonia whose surname reads like Cacciola. The age points to a birth about 1823 or 1824, which fits this child; but a second son of the couple was named Raffaele Camillo in 1827, which suggests this one had died by then. So the death act is certainly of a son of this couple and not yet certainly of this one, and no death date is entered."
  },
  {
   "name": "Raffaele Camillo Arena (b. 1827)",
@@ -6381,7 +6381,7 @@
   "inTree": "—",
   "place": "Scilla",
   "source": "Scilla, Nati 1827 atto 63, read in the original (image 34)",
-  "note": "A THIRD CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, named for the first Raffaele (b. 1824), who is therefore probably dead by March 1827; and Raffaele Polistina was Teresa's own father. Giuseppe is 32 and could not write; Teresa is 28. A further index line of 1827, «Raffaela, Giuseppe e Pontillo Teresa, 18 Giugno», names a PONTILLO mother and could not be found: acts 108 and 109 are missing from the images (see the searched row). SEPARATELY OPEN: a Teresa Polistina is the wife of Domenico Arena in 1838 (row for Teresa Polistina). If Giuseppe died between 1827 and 1838 she may be the same woman, remarried; this is not shown."
+  "note": "A THIRD CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, named for the first Raffaele (b. 1824), who is therefore probably dead by March 1827; and Raffaele Polistina was Teresa's own father. Giuseppe is 32 and could not write; Teresa is 28. A further index line of 1827, «Raffaela, Giuseppe e Pontillo Teresa, 18 Giugno», names a PONTILLO mother and could not be found: acts 108 and 109 are missing from the images (see the searched row). SEPARATELY OPEN: a Teresa Polistina is the wife of Domenico Arena in 1838 (row for Teresa Polistina). If Giuseppe died between 1827 and 1838 she may be the same woman, remarried; this is not shown. UPDATE 29 NOVEMBER 2026: Scilla Morti 1901 atto 63 records the death on 26 April 1901 of a Raffaele Arena, 77, son of the late Giuseppe Arena and Teresa Polistena. If the first Raffaele (b. 1824) died young, as the naming of this child suggests, the act is of this man with his age three years high; the 1824 to 1827 death registers, which would settle it, have not been read."
  },
  {
   "name": "Giovanni Arena (b. 1821, of Filippo and Domenica Costa)",
@@ -7880,5 +7880,47 @@
   "place": "Briatico",
   "source": "Potenzoni, allegati ai matrimoni (an_ua37924121), images 525-526, read at the image",
   "note": "Mother of Giuseppe Barbuto. Not the Antonia Grasso whom the tree gives as a wife of Fortunato Anile; no relation between the two has been seen."
+ },
+ {
+  "name": "Salvatore Francesco Gregorio Arena (b. 1891)",
+  "gen": "4",
+  "born": "19 February 1891",
+  "bornNote": "Born 19 February 1891 and declared on the 20th, via Acquagrande, Scilla (Nati 1891 atto 46, an_ua16601256, image 17, read at the image).",
+  "died": "—",
+  "trade": "—",
+  "father": "Giuseppe Arena (b. c. 1848, m. 1876)",
+  "mother": "Fortunata Maria Pontillo",
+  "inTree": "—",
+  "place": "Scilla",
+  "source": "Scilla, Nati 1891 atto 46, read at the image (an_ua16601256)",
+  "note": "A child of Giuseppe Arena, 43, marinaio, who signs, and Fortunata Pontillo. Nothing later about him has been read. Not in the family tree."
+ },
+ {
+  "name": "Giuseppe Angelo Raffaele Arena (b. 1891)",
+  "gen": "5",
+  "born": "4 June 1891",
+  "bornNote": "Born 4 June 1891 and declared on the 5th, via Acquagrande 15, Scilla (Nati 1891 atto 136, an_ua16601256, image 49, read at the image).",
+  "died": "12 June 1894",
+  "trade": "—",
+  "father": "Giuseppe Arena (d. 1925)",
+  "mother": "Serafina Vita",
+  "inTree": "—",
+  "place": "Scilla",
+  "source": "Scilla, Nati 1891 atto 136 (an_ua16601256) and Morti 1894 atto 149 (an_ua16601206), both read at the image",
+  "note": "A child of Giuseppe Arena, 50, proprietario, who signs, and Serafina Vita. He died at Via Acquagrande 15 on 12 June 1894, aged three; the death act of the 13th names both parents. Not in the family tree."
+ },
+ {
+  "name": "Carmela Donato (b. c. 1846, of Carmine Donato and Annunziata Sofi)",
+  "gen": "—",
+  "born": "c. 1846",
+  "bornNote": "Twenty-nine at her marriage on 24 April 1875 (Scilla, Matrimoni 1875, atto 26).",
+  "died": "—",
+  "trade": "filatrice (spinner)",
+  "father": "Carmine Donato (b. c. 1805, of Candeloro Donato and Giovanna Vita)",
+  "mother": "Annunziata Sofi (b. c. 1801, of Domenico Sofi and Angela Longordo)",
+  "inTree": "—",
+  "place": "Scilla",
+  "source": "Scilla, Matrimoni 1875 atto 26, read at the image (an_ua16594985, image 14)",
+  "note": "Married Mariano Tedesco, 36, marinaro, son of the late Pietro Tedesco and the late Mariangela Paladino, on 24 April 1875; she was born at Scilla and could not sign, and the act writes both her parents as living there. Her mother, if she is the Annunziata Sofi who married Carmine Donato in 1827, was then about forty-five at the birth, so that identification rests on the two names. An earlier reading of the 1869 marriages gives the same parents to a Giovanna Donato (atto 5), not re-read here. Not the line of Michele Donato."
  }
 ]

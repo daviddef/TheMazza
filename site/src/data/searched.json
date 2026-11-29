@@ -32678,5 +32678,162 @@
    "Anile",
    "Grasso"
   ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1901-1906-1908-arena-acts-cd9c0a",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Morti 1901 (an_ua16601213), 1906 (an_ua16601218) and 1908 (an_ua16601220)",
+  "scope": "Three Arena death acts picked from the annual indexes and read at the image: 1901 atto 63 (an_ua16601213, image 33), 1906 atto 141 (an_ua16601218, image 73) and 1908 atto 108 (an_ua16601220, image 55).",
+  "result": "1901 atto 63: Raffaele Arena, 77, pescatore, living at Favazzina, born in the comune, son of the late Giuseppe, pescatore, and the late Teresa Polistena, filatrice, widower of an Antonia whose surname reads like Cacciola, died at Via Marina 5 on 26 April 1901. The parents are those of Raffaele born 31 July 1824 and of Raffaele Camillo born 29 March 1827; the age fits the first, the naming of the second suggests the first had died, so no death date is entered for either. 1906 atto 141: Rocco Arena, 9 months, son of Alessandro and Antonia Lico, died 6 November 1906. 1908 atto 108: Santo Arena, 83, sarto, son of the late Rocco and the late Domenica Costa, widower of Giovanna Gioffre, died 4 November 1908. Neither of the last two is joined to the tree.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601213/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601213/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601218/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601220/"
+  ],
+  "tags": [
+   "Arena",
+   "Polistena",
+   "Domenica",
+   "Costa"
+  ],
+  "for": [
+   [
+    "/people/giuseppe-arena-1794/",
+    "Giuseppe Arena"
+   ],
+   [
+    "/people/maria-teresa-polistina/",
+    "Maria Teresa Polistina"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/raffaele-arena/",
+    "Raffaele Arena"
+   ],
+   [
+    "/people/raffaele-camillo-arena/",
+    "Raffaele Camillo Arena"
+   ]
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-nati-1891-arena-births-d4c827",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Nati 1891 (an_ua16601256), with Morti 1891 (an_ua16601203) and 1894 (an_ua16601206)",
+  "scope": "an_ua16601256, the annual index at image 123 (letter A) and the Arena acts 46, 61 and 136 at images 17, 22 and 49; an_ua16601203, image 10; an_ua16601206, image 40.",
+  "result": "Three births read at the image. Atto 46: Salvatore Francesco Gregorio Arena, born 19 February 1891 to Giuseppe Arena, 43, marinaio, who signs, and Fortunata Pontillo. Atto 136: Giuseppe Angelo Raffaele Arena, born 4 June 1891 at Via Acquagrande 15 to Giuseppe Arena, 50, proprietario, who signs, and Serafina Vita; he died there on 12 June 1894 aged three (Morti 1894 atto 149, which names both parents). Atto 61: Natalina, born 5 March 1891 to Filippo Arena, 30, bracciale, and Clementina Furfari, died 18 March 1891 (Morti 1891 atto 33); this Filippo, born about 1861, is not the Filippo born 1852 and is not joined to the tree. The index also lists children of Santo di Annunziato (65) and Fortunato di Giovanni (209), acts not opened.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601256/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601256/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601203/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601206/"
+  ],
+  "tags": [
+   "Arena",
+   "Pontillo"
+  ],
+  "for": [
+   [
+    "/people/salvatore-francesco-gregorio-arena/",
+    "Salvatore Francesco Gregorio Arena"
+   ],
+   [
+    "/people/giuseppe-angelo-raffaele-arena/",
+    "Giuseppe Angelo Raffaele Arena"
+   ],
+   [
+    "/people/giuseppe-arena-1848/",
+    "Giuseppe Arena"
+   ],
+   [
+    "/people/fortunata-maria-pontillo/",
+    "Fortunata Maria Pontillo"
+   ],
+   [
+    "/people/giuseppe-arena-1925/",
+    "Giuseppe Arena"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/salvatore-francesco-gregorio-arena/",
+    "Salvatore Francesco Gregorio Arena"
+   ],
+   [
+    "/people/giuseppe-angelo-raffaele-arena/",
+    "Giuseppe Angelo Raffaele Arena"
+   ]
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1890-1894-arena-index-sons-73a34e",
+  "status": "part",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Morti 1890-1894 (an_ua16601202 to an_ua16601206)",
+  "scope": "The letter A of the annual death indexes: an_ua16601202 image 62, an_ua16601203 image 52, an_ua16601204 image 84, an_ua16601205 image 52 and an_ua16601206 image 81, read for the deaths of Filippo and Giuseppe Arena, sons of Francesco Antonio.",
+  "result": "Neither son is entered as deceased in the five indexes. Arena entries read: 1890 Giovanna di Alessandro (174); 1891 Natalina di Filippo (33), Santo di Annunziato (36), M. Giuseppa fu Santo (58), Fortunato di Giovanni (134); 1893 Raffaela fu Antonio (5); 1894 Giuseppe di Giuseppe (149), Domenica di Alessandro (163), Rocco di Natale (164), Grazia di Giuseppe (179), Orazio fu Giuseppe (265); no Arena seen in 1892. Reach: Arena only, in these five indexes; the 1888 and 1909 volumes are not online, 1895 and 1896 had no saved image list in this pass, 1910 onwards was not read for this, and a death elsewhere would not show.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601202/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601202/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601206/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601203/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601204/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601205/"
+  ],
+  "tags": [
+   "Arena",
+   "Domenica"
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-matrimoni-1873-1875-indexes-found-a28764",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Matrimoni 1873 (an_ua16594981) and 1875 (an_ua16594985)",
+  "scope": "The annual indexes, which earlier entries here said these two years did not have: an_ua16594981, images 41-43, with acts 93 and 99 at images 53 and 56; an_ua16594985, images 28-29, with acts 14, 26, 30 and 54 at images 8, 14, 16 and 38. Terms typed: Arena, Donato, Polistena, Polistina, Sofi, Prostamo, Arlotta, Musolino, in both the groom and bride columns.",
+  "result": "Both years have a filled index, so the earlier statements are withdrawn. 1875 atto 26, 24 April: Mariano Tedesco, 36, married Carmela Donato, 29, daughter of Carmine Donato and Annunziata Sofi. 1875 atto 14: Santo Polistina, 25, son of Francesco and Giuseppa Longordo, married Cristina De Franco, daughter of Serafino and the late Teresa Arena. 1875 atto 30: Domenico Cotroneo married Giuseppa Polistina, natural daughter of Rachele Polistina. 1875 atto 54: Natale Fuca married Vincenza Sofi, daughter of the late Giorgio Sofi and Giovanna Marino. 1873 atto 93: Natale Briganti married Santa Donato, daughter of Antonino and Angela di Franco. 1873 atto 99: Andrea Martello married Domenica Polistina, daughter of Francesco and Giuseppa Longordo (written Logordo or close to it). No Arena groom or bride in either index, so neither year holds an Arena and Musolino marriage. Of these only Carmela Donato joins a family already held.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16594981/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16594981/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16594985/"
+  ],
+  "tags": [
+   "Arena",
+   "Donato",
+   "Polistena",
+   "Polistina",
+   "Sofi",
+   "Prostamo",
+   "Arlotta",
+   "Domenica"
+  ],
+  "for": [
+   [
+    "/people/carmela-donato/",
+    "Carmela Donato"
+   ],
+   [
+    "/people/carmine-donato/",
+    "Carmine Donato"
+   ],
+   [
+    "/people/annunziata-sofi-1801/",
+    "Annunziata Sofi"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/carmela-donato/",
+    "Carmela Donato"
+   ]
+  ]
  }
 ]

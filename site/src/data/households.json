@@ -2138,6 +2138,23 @@
   "born": 1801
  },
  {
+  "name": "Annunziata Sofi",
+  "head": "annunziata-sofi-1801",
+  "headId": "@Rannunziata-sofi@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcarmela-donato@",
+    "name": "Carmela Donato",
+    "slug": "carmela-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1801
+ },
+ {
   "name": "Innocenzio Mazza",
   "head": "innocenzio-mazza",
   "headId": "@Rinnocenzio-mazza@",
@@ -2580,6 +2597,23 @@
    }
   ],
   "place": "Giarre",
+  "born": 1805
+ },
+ {
+  "name": "Carmine Donato",
+  "head": "carmine-donato",
+  "headId": "@Rcarmine-donato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcarmela-donato@",
+    "name": "Carmela Donato",
+    "slug": "carmela-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": 1805
  },
  {
@@ -4549,6 +4583,13 @@
     "slug": "teresa-arena-1943",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-angelo-raffaele-arena@",
+    "name": "Giuseppe Angelo Raffaele Arena",
+    "slug": "giuseppe-angelo-raffaele-arena",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -4908,6 +4949,13 @@
     "slug": "orazio-arena-1878",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-francesco-gregorio-arena@",
+    "name": "Salvatore Francesco Gregorio Arena",
+    "slug": "salvatore-francesco-gregorio-arena",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -5128,6 +5176,13 @@
     "id": "@Rorazio-arena-2@",
     "name": "Orazio Arena",
     "slug": "orazio-arena-1878",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-francesco-gregorio-arena@",
+    "name": "Salvatore Francesco Gregorio Arena",
+    "slug": "salvatore-francesco-gregorio-arena",
     "living": false,
     "via": "read"
    }

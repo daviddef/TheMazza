@@ -42779,7 +42779,7 @@
   "key": "Annunziata Sofi (b. c. 1801, of Domenico Sofi and Angela Longordo)",
   "given": "Annunziata",
   "surname": "Sofi",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": 1801,
@@ -42808,7 +42808,15 @@
   "registerGen": "—",
   "photos": [],
   "parents": [],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rcarmela-donato@",
+    "name": "Carmela Donato",
+    "slug": "carmela-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -45032,6 +45040,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rcarmela-donato@",
+  "slug": "carmela-donato",
+  "name": "Carmela Donato",
+  "key": "Carmela Donato (b. c. 1846, of Carmine Donato and Annunziata Sofi)",
+  "given": "Carmela",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1846,
+  "died": null,
+  "bornText": "c. 1846",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1846",
+    "year": 1846,
+    "place": "Scilla",
+    "text": "c. 1846"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "filatrice (spinner)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Matrimoni 1875 atto 26, read at the image (an_ua16594985, image 14)"
+  ],
+  "registerNote": "Married Mariano Tedesco, 36, marinaro, son of the late Pietro Tedesco and the late Mariangela Paladino, on 24 April 1875; she was born at Scilla and could not sign, and the act writes both her parents as living there. Her mother, if she is the Annunziata Sofi who married Carmine Donato in 1827, was then about forty-five at the birth, so that identification rests on the two names. An earlier reading of the 1869 marriages gives the same parents to a Giovanna Donato (atto 5), not re-read here. Not the line of Michele Donato.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcarmine-donato@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rannunziata-sofi@",
+    "name": "Annunziata Sofi",
+    "slug": "annunziata-sofi-1801",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rcarmela-maria-borello@",
   "slug": "carmela-maria-borello",
   "name": "Carmela Maria Borello",
@@ -45424,7 +45491,7 @@
   "key": "Carmine Donato (b. c. 1805, of Candeloro Donato and Giovanna Vita)",
   "given": "Carmine",
   "surname": "Donato",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": 1805,
@@ -45453,7 +45520,15 @@
   "registerGen": "—",
   "photos": [],
   "parents": [],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rcarmela-donato@",
+    "name": "Carmela Donato",
+    "slug": "carmela-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -50127,6 +50202,13 @@
     "id": "@Rorazio-arena-2@",
     "name": "Orazio Arena",
     "slug": "orazio-arena-1878",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-francesco-gregorio-arena@",
+    "name": "Salvatore Francesco Gregorio Arena",
+    "slug": "salvatore-francesco-gregorio-arena",
     "living": false,
     "via": "read"
    }
@@ -54821,6 +54903,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiuseppe-angelo-raffaele-arena@",
+  "slug": "giuseppe-angelo-raffaele-arena",
+  "name": "Giuseppe Angelo Raffaele Arena",
+  "key": "Giuseppe Angelo Raffaele Arena (b. 1891)",
+  "given": "Giuseppe",
+  "surname": "Arena",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1891,
+  "died": 1894,
+  "bornText": "4 June 1891",
+  "diedText": "12 June 1894",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "4 June 1891",
+    "year": 1891,
+    "place": "Scilla",
+    "text": "4 June 1891"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "12 June 1894",
+    "year": 1894,
+    "place": "",
+    "text": "12 June 1894"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1891 atto 136 (an_ua16601256) and Morti 1894 atto 149 (an_ua16601206), both read at the image"
+  ],
+  "registerNote": "A child of Giuseppe Arena, 50, proprietario, who signs, and Serafina Vita. He died at Via Acquagrande 15 on 12 June 1894, aged three; the death act of the 13th names both parents. Not in the family tree.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-arena-2@",
+    "name": "Giuseppe Arena",
+    "slug": "giuseppe-arena-1925",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiuseppe-antonio-arlotta@",
   "slug": "giuseppe-antonio-arlotta",
   "name": "Giuseppe Antonio Arlotta",
@@ -55021,6 +55163,13 @@
     "slug": "orazio-arena-1878",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-francesco-gregorio-arena@",
+    "name": "Salvatore Francesco Gregorio Arena",
+    "slug": "salvatore-francesco-gregorio-arena",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -55096,6 +55245,13 @@
     "id": "@Rteresa-arena-2@",
     "name": "Teresa Arena",
     "slug": "teresa-arena-1943",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-angelo-raffaele-arena@",
+    "name": "Giuseppe Angelo Raffaele Arena",
+    "slug": "giuseppe-angelo-raffaele-arena",
     "living": false,
     "via": "read"
    }
@@ -64268,7 +64424,7 @@
    "Scilla, Nati 1824 atto 156, read in the original (image 82)",
    "the supplement's index (image 13)"
   ],
-  "registerNote": "A SECOND CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, and a boy, though the annual index lists him as a girl. Giuseppe is 28 and a marinaro; he could not write. Teresa is 22 here (22 also in 1821: the clerks' ages are approximations). No death act of this boy has been sought. A second Raffaele is born to the same parents on 29 March 1827, which may mean the first had died.",
+  "registerNote": "A SECOND CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, and a boy, though the annual index lists him as a girl. Giuseppe is 28 and a marinaro; he could not write. Teresa is 22 here (22 also in 1821: the clerks' ages are approximations). No death act of this boy has been sought. A second Raffaele is born to the same parents on 29 March 1827, which may mean the first had died. UPDATE 29 NOVEMBER 2026: Scilla Morti 1901 atto 63 (an_ua16601213, image 33, read at the image) records the death on 26 April 1901 at Via Marina 5 of a Raffaele Arena, 77, pescatore, living at Favazzina, born in the comune, son of the late Giuseppe, pescatore, and the late Teresa Polistena, filatrice, widower of an Antonia whose surname reads like Cacciola. The age points to a birth about 1823 or 1824, which fits this child; but a second son of the couple was named Raffaele Camillo in 1827, which suggests this one had died by then. So the death act is certainly of a son of this couple and not yet certainly of this one, and no death date is entered.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -64327,7 +64483,7 @@
   "registerSources": [
    "Scilla, Nati 1827 atto 63, read in the original (image 34)"
   ],
-  "registerNote": "A THIRD CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, named for the first Raffaele (b. 1824), who is therefore probably dead by March 1827; and Raffaele Polistina was Teresa's own father. Giuseppe is 32 and could not write; Teresa is 28. A further index line of 1827, «Raffaela, Giuseppe e Pontillo Teresa, 18 Giugno», names a PONTILLO mother and could not be found: acts 108 and 109 are missing from the images (see the searched row). SEPARATELY OPEN: a Teresa Polistina is the wife of Domenico Arena in 1838 (row for Teresa Polistina). If Giuseppe died between 1827 and 1838 she may be the same woman, remarried; this is not shown.",
+  "registerNote": "A THIRD CHILD OF GIUSEPPE ARENA AND TERESA POLISTINA, named for the first Raffaele (b. 1824), who is therefore probably dead by March 1827; and Raffaele Polistina was Teresa's own father. Giuseppe is 32 and could not write; Teresa is 28. A further index line of 1827, «Raffaela, Giuseppe e Pontillo Teresa, 18 Giugno», names a PONTILLO mother and could not be found: acts 108 and 109 are missing from the images (see the searched row). SEPARATELY OPEN: a Teresa Polistina is the wife of Domenico Arena in 1838 (row for Teresa Polistina). If Giuseppe died between 1827 and 1838 she may be the same woman, remarried; this is not shown. UPDATE 29 NOVEMBER 2026: Scilla Morti 1901 atto 63 records the death on 26 April 1901 of a Raffaele Arena, 77, son of the late Giuseppe Arena and Teresa Polistena. If the first Raffaele (b. 1824) died young, as the naming of this child suggests, the act is of this man with his age three years high; the 1824 to 1827 death registers, which would settle it, have not been read.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -68605,6 +68761,65 @@
     "id": "@Ragata-toscano@",
     "name": "Agata Toscano",
     "slug": "agata-toscano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-francesco-gregorio-arena@",
+  "slug": "salvatore-francesco-gregorio-arena",
+  "name": "Salvatore Francesco Gregorio Arena",
+  "key": "Salvatore Francesco Gregorio Arena (b. 1891)",
+  "given": "Salvatore",
+  "surname": "Arena",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1891,
+  "died": null,
+  "bornText": "19 February 1891",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "19 February 1891",
+    "year": 1891,
+    "place": "Scilla",
+    "text": "19 February 1891"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1891 atto 46, read at the image (an_ua16601256)"
+  ],
+  "registerNote": "A child of Giuseppe Arena, 43, marinaio, who signs, and Fortunata Pontillo. Nothing later about him has been read. Not in the family tree.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-arena-3@",
+    "name": "Giuseppe Arena",
+    "slug": "giuseppe-arena-1848",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfortunata-maria-pontillo@",
+    "name": "Fortunata Maria Pontillo",
+    "slug": "fortunata-maria-pontillo",
     "living": false,
     "via": "read"
    }

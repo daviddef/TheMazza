@@ -2931,10 +2931,10 @@
  },
  "Arena": {
   "surname": "Arena",
-  "total": 76,
+  "total": 78,
   "groups": [
    {
-    "n": 57,
+    "n": 58,
     "earliest": 1751,
     "latest": 1937,
     "towns": [
@@ -3277,6 +3277,23 @@
       "living": false,
       "birthPlace": "Scilla, Reggio Calabria",
       "comp": 1
+     },
+     {
+      "id": "@Rgiuseppe-angelo-raffaele-arena@",
+      "slug": "giuseppe-angelo-raffaele-arena",
+      "name": "Giuseppe Angelo Raffaele Arena",
+      "surname": "Arena",
+      "born": 1891,
+      "died": 1894,
+      "bornText": "4 June 1891",
+      "diedText": "12 June 1894",
+      "fromRegister": true,
+      "registerSources": [
+       "Scilla, Nati 1891 atto 136 (an_ua16601256) and Morti 1894 atto 149 (an_ua16601206), both read at the image"
+      ],
+      "living": false,
+      "birthPlace": "Scilla",
+      "comp": 0
      },
      {
       "id": "@I245@",
@@ -3858,7 +3875,7 @@
     ]
    },
    {
-    "n": 3,
+    "n": 4,
     "earliest": 1848,
     "latest": 1923,
     "towns": [
@@ -3897,6 +3914,23 @@
       "fromRegister": true,
       "registerSources": [
        "Scilla, Matrimoni 1906 atto 42, read in the original (image 22)"
+      ],
+      "living": false,
+      "birthPlace": "Scilla",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-francesco-gregorio-arena@",
+      "slug": "salvatore-francesco-gregorio-arena",
+      "name": "Salvatore Francesco Gregorio Arena",
+      "surname": "Arena",
+      "born": 1891,
+      "died": null,
+      "bornText": "19 February 1891",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Scilla, Nati 1891 atto 46, read at the image (an_ua16601256)"
       ],
       "living": false,
       "birthPlace": "Scilla",
