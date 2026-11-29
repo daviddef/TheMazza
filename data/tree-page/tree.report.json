@@ -1,11 +1,11 @@
 {
- "individuals": 969,
- "kept": 718,
+ "individuals": 975,
+ "kept": 724,
  "living": 220,
  "living_policy": "omit",
  "undated_dropped": 53,
- "birth_year_estimated": 317,
- "death_year_estimated": 519,
+ "birth_year_estimated": 318,
+ "death_year_estimated": 524,
  "placed_from_relative": 50,
  "dropped_unplaced": 18,
  "unresolved_places": {
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1101,
+  "in_file": 1107,
   "living_not_read": 132,
-  "not_living_read": 969
+  "not_living_read": 975
  },
  "canvas_extras": {
   "undrawn_detailed": 27,
@@ -59,7 +59,7 @@
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 300,
+  "people_coloured_by_a_catalogued_family": 308,
   "catalogue_families_present": [
    "cassaniti",
    "casuscelli",
@@ -75,6 +75,7 @@
    "pontello",
    "ragusa",
    "raiti",
+   "spina",
    "suderi",
    "varbaro",
    "vasta"

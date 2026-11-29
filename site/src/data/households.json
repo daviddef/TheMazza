@@ -826,6 +826,27 @@
     "slug": "alfio-murabito",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rmaria-murabito@",
+    "name": "Maria Murabito",
+    "slug": "maria-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenerando-murabito@",
+    "name": "Venerando Murabito",
+    "slug": "venerando-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgaetano-murabito@",
+    "name": "Gaetano Murabito",
+    "slug": "gaetano-murabito",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Giarre",
@@ -930,6 +951,51 @@
     "id": "@Rsalvatore-sorbello@",
     "name": "Salvatore Sorbello",
     "slug": "salvatore-sorbello",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": 1780
+ },
+ {
+  "name": "Sebastiana Spina",
+  "head": "sebastiana-spina",
+  "headId": "@Rsebastiana-spina@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-murabito@",
+    "name": "Venera Murabito",
+    "slug": "venera-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-murabito@",
+    "name": "Alfio Murabito",
+    "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-murabito@",
+    "name": "Maria Murabito",
+    "slug": "maria-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenerando-murabito@",
+    "name": "Venerando Murabito",
+    "slug": "venerando-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgaetano-murabito@",
+    "name": "Gaetano Murabito",
+    "slug": "gaetano-murabito",
     "living": false,
     "via": "read"
    }
@@ -13576,6 +13642,30 @@
   "born": null
  },
  {
+  "name": "Gaetano La Spina",
+  "head": "gaetano-la-spina",
+  "headId": "@Rgaetano-la-spina@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-la-spina@",
+    "name": "Vincenzo La Spina",
+    "slug": "vincenzo-la-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
   "name": "Gaetano Nicotra",
   "head": "gaetano-nicotra-3",
   "headId": "@Rgaetano-nicotra-3@",
@@ -13971,6 +14061,30 @@
     "id": "@Rconcetta-nicotra@",
     "name": "Concetta Nicotra",
     "slug": "concetta-nicotra",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Maria Barbagallo",
+  "head": "maria-barbagallo-1825-2",
+  "headId": "@Rmaria-barbagallo-3@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-la-spina@",
+    "name": "Vincenzo La Spina",
+    "slug": "vincenzo-la-spina",
     "living": false,
     "via": "read"
    }
@@ -14718,30 +14832,6 @@
     "id": "@Rpaolo-nicotra@",
     "name": "Paolo Nicotra",
     "slug": "paolo-nicotra",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Giarre",
-  "born": null
- },
- {
-  "name": "Sebastiana Spina",
-  "head": "sebastiana-spina",
-  "headId": "@Rsebastiana-spina@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rvenera-murabito@",
-    "name": "Venera Murabito",
-    "slug": "venera-murabito",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Ralfio-murabito@",
-    "name": "Alfio Murabito",
-    "slug": "alfio-murabito",
     "living": false,
     "via": "read"
    }

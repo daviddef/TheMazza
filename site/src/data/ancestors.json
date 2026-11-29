@@ -1412,13 +1412,14 @@
      "slug": "sebastiana-spina",
      "name": "Sebastiana Spina",
      "surname": "Spina",
-     "born": null,
-     "died": null,
-     "bornText": "",
-     "diedText": "before 12 September 1825",
+     "born": 1780,
+     "died": 1825,
+     "bornText": "c. 1780",
+     "diedText": "30 August 1825",
      "fromRegister": true,
      "registerSources": [
-      "San Giovanni, Morti 1825 atto 37 (Antenati an_ua19994241, image 21) and Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
+      "San Giovanni, Matrimoni 1825 atto 20 (Antenati an_ua19994199, images 42-44)",
+      "Morti 1825 atti 32 and 37 (an_ua19994241, images 19 and 21)"
      ],
      "living": false,
      "birthPlace": "Giarre",
@@ -1469,7 +1470,7 @@
   {
    "gen": 8,
    "possible": 256,
-   "found": 24,
+   "found": 26,
    "people": [
     {
      "id": "@Rmarta-alfonzetti@",
@@ -1569,6 +1570,23 @@
      "fromRegister": true,
      "registerSources": [
       "San Giovanni, Morti 1825 atti 10 and 37 (Antenati an_ua19994241, images 8 and 21), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
+     "comp": 0
+    },
+    {
+     "id": "@Rmaria-barbagallo-3@",
+     "slug": "maria-barbagallo-1825-2",
+     "name": "Maria Barbagallo",
+     "surname": "Barbagallo",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 31 August 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atto 32 (Antenati an_ua19994241, image 19), read at the image"
      ],
      "living": false,
      "birthPlace": "Giarre",
@@ -1704,6 +1722,23 @@
      ],
      "living": false,
      "birthPlace": "Scilla",
+     "comp": 0
+    },
+    {
+     "id": "@Rgaetano-la-spina@",
+     "slug": "gaetano-la-spina",
+     "name": "Gaetano La Spina",
+     "surname": "La Spina",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 31 August 1825",
+     "fromRegister": true,
+     "registerSources": [
+      "San Giovanni, Morti 1825 atto 32 (Antenati an_ua19994241, image 19), read at the image"
+     ],
+     "living": false,
+     "birthPlace": "Giarre",
      "comp": 0
     },
     {
@@ -1880,11 +1915,11 @@
      "n": 12
     },
     {
-     "name": "Piedimonte Etneo",
-     "n": 2
+     "name": "Giarre",
+     "n": 4
     },
     {
-     "name": "Giarre",
+     "name": "Piedimonte Etneo",
      "n": 2
     },
     {
@@ -2119,6 +2154,6 @@
    ]
   }
  ],
- "total": 116,
+ "total": 118,
  "deepest": 10
 }

@@ -171,6 +171,19 @@
   ]
  },
  {
+  "surname": "Murabito",
+  "n": 10,
+  "dead": 10,
+  "living": 0,
+  "first": 1773,
+  "last": 1845,
+  "places": [
+   "Giarre",
+   "Piedimonte Etneo",
+   "Mascali"
+  ]
+ },
+ {
   "surname": "Comerci",
   "n": 10,
   "dead": 10,
@@ -245,16 +258,16 @@
   ]
  },
  {
-  "surname": "Murabito",
+  "surname": "Barbagallo",
   "n": 7,
   "dead": 7,
   "living": 0,
-  "first": 1773,
-  "last": 1845,
+  "first": 1810,
+  "last": 1810,
   "places": [
    "Giarre",
-   "Piedimonte Etneo",
-   "Mascali"
+   "Riposto",
+   "Piedimonte Etneo"
   ]
  },
  {
@@ -303,19 +316,6 @@
    "Linguaglossa",
    "Piedimonte Etneo",
    "Piedimonte Etneo, Catania, Sicily"
-  ]
- },
- {
-  "surname": "Barbagallo",
-  "n": 6,
-  "dead": 6,
-  "living": 0,
-  "first": 1810,
-  "last": 1810,
-  "places": [
-   "Giarre",
-   "Riposto",
-   "Piedimonte Etneo"
   ]
  },
  {
@@ -718,6 +718,18 @@
   ]
  },
  {
+  "surname": "La Spina",
+  "n": 3,
+  "dead": 3,
+  "living": 0,
+  "first": 1775,
+  "last": 1834,
+  "places": [
+   "Giarre",
+   "Piedimonte Etneo"
+  ]
+ },
+ {
   "surname": "Daidone",
   "n": 3,
   "dead": 3,
@@ -1020,8 +1032,8 @@
   "n": 2,
   "dead": 2,
   "living": 0,
-  "first": 1808,
-  "last": 1808,
+  "first": 1780,
+  "last": 1825,
   "places": [
    "Piedimonte Etneo",
    "Giarre"
@@ -2205,17 +2217,6 @@
   "living": 0,
   "first": null,
   "last": null,
-  "places": [
-   "Piedimonte Etneo"
-  ]
- },
- {
-  "surname": "La Spina",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1834,
-  "last": 1834,
   "places": [
    "Piedimonte Etneo"
   ]

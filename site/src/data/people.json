@@ -51650,6 +51650,73 @@
   "ancGen": 6
  },
  {
+  "id": "@Rgaetano-la-spina@",
+  "slug": "gaetano-la-spina",
+  "name": "Gaetano La Spina",
+  "key": "Gaetano La Spina (probable father of Sebastiana Spina)",
+  "given": "Gaetano",
+  "surname": "La Spina",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 31 August 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 31 August 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "contadino",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atto 32 (Antenati an_ua19994241, image 19), read at the image"
+  ],
+  "registerNote": "Named as the late Gaetano, contadino, father of the Sebastiana whose death of 30 August 1825 is taken to be that of Sebastiana La Spina, wife of Salvadore Murabito. The act writes no surname for him; La Spina is inferred from her brother Vincenzo La Spina, who declared the death. The death index writes Gaetano Murabito, which is taken to be the clerk’s slip. A grandson born about 1808 is called Gaetano Murabito.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-la-spina@",
+    "name": "Vincenzo La Spina",
+    "slug": "vincenzo-la-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 8
+ },
+ {
   "id": "@Rgaetano-mazza@",
   "slug": "gaetano-mazza",
   "name": "Gaetano Mazza",
@@ -51693,6 +51760,65 @@
   "registerGen": "4",
   "photos": [],
   "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgaetano-murabito@",
+  "slug": "gaetano-murabito",
+  "name": "Gaetano Murabito",
+  "key": "Gaetano Murabito (b. c. 1808, husband of Maria Costa)",
+  "given": "Gaetano",
+  "surname": "Murabito",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1808,
+  "died": null,
+  "bornText": "c. 1808",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1808",
+    "year": 1808,
+    "place": "Giarre",
+    "text": "c. 1808"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Matrimoni 1834 atto 9 (Antenati an_ua19994208, image 19) and the closing table, read at the image"
+  ],
+  "registerNote": "Child of Salvadore Murabito and Sebastiana La Spina, so a brother of Venera. Promise of 11 May 1834 with Maria Costa, twenty-four, born at San Giovanni, daughter of Salvadore Costa; the table gives 13 May for the church marriage. The act calls his father the late Salvadore and writes his mother as Sebastiana La Spina with an age and a home, without saying she was dead, although her death is taken to be that of 1825.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -58154,6 +58280,73 @@
   "ancGen": null
  },
  {
+  "id": "@Rmaria-barbagallo-3@",
+  "slug": "maria-barbagallo-1825-2",
+  "name": "Maria Barbagallo",
+  "key": "Maria Barbagallo (mother of Sebastiana Spina)",
+  "given": "Maria",
+  "surname": "Barbagallo",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 31 August 1825",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 31 August 1825"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atto 32 (Antenati an_ua19994241, image 19), read at the image"
+  ],
+  "registerNote": "Named as the late Maria Barbagallo, mother of the Sebastiana who died on 30 August 1825 (see Sebastiana Spina). A different woman from Maria Barbagallo, wife of Alfio Murabito, who was still living in September 1825.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-la-spina@",
+    "name": "Vincenzo La Spina",
+    "slug": "vincenzo-la-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 8
+ },
+ {
   "id": "@Rmaria-barbagallo-2@",
   "slug": "maria-barbagallo-1825",
   "name": "Maria Barbagallo",
@@ -59444,6 +59637,65 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-murabito@",
+  "slug": "maria-murabito",
+  "name": "Maria Murabito",
+  "key": "Maria Murabito (b. c. 1801, wife of Francesco Cardillo)",
+  "given": "Maria",
+  "surname": "Murabito",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1801,
+  "died": null,
+  "bornText": "c. 1801",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1801",
+    "year": 1801,
+    "place": "Giarre",
+    "text": "c. 1801"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Matrimoni 1825 atto 20 and the closing table (Antenati an_ua19994199, images 42-44 and 64), read at the image"
+  ],
+  "registerNote": "Child of Salvadore Murabito and Sebastiana La Spina, so a sister of Venera. Promise of 1 August 1825 with Francesco Cardillo, twenty-six, shoemaker, born at San Giovanni, son of the late Mariano Cardillo and of Venera Cavallaro. Both her parents were present. The closing table writes her Marabito and her mother Spina Maria; the act itself writes Sebastiana La Spina.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -66792,7 +67044,7 @@
    "San Giovanni, Morti 1825 atti 10 and 37 and the closing table (Antenati an_ua19994241, images 8, 21 and 28)",
    "San Giovanni, Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
   ],
-  "registerNote": "Named in his daughter's marriage act as «il fu SALVADORE», father of Venera Murabito (22), whose mother is «[Sebastiana] SPINA» (first name read, not certain). Dead by September 1839. Nothing else is known of him; the Murabito and Morabito of this archive are the same name written two ways (the catalogue holds Murabito as a lead, not a proven spelling). UPDATE 23 NOVEMBER 2026: A SON, ALFIO MURABITO, found in the San Giovanni deaths of 1845, died 10 July 1845, son of the late Salvadore and the late Sebastiana Spina; probably Venera's brother (see Alfio Murabito). FOUND 29 NOVEMBER 2026: HIS DEATH. San Giovanni Morti 1825 atto 37: died at San Giovanni on 12 September 1825, aged fifty, born there, contadino, husband of the late Sebastiana. The act’s own word for his father reads like «Angelo»; the closing table (atto 37) gives Alfio Murabito and Maria Barbagallo, and so does his brother Diego’s act of 21 March 1825, so Alfio is taken. That he is Venera’s father rests on the name, a wife called Sebastiana who was already dead, the quarter of San Giovanni, death before the 1839 marriage, and a son Alfio; the 1825 act does not give the wife’s surname. A different Salvadore Murabito, of S. Alfio, husband of the late Barbara Torrisi, is living in the 1829 death table. The page name still says dead by 1839 so that its address does not change.",
+  "registerNote": "Named in his daughter's marriage act as «il fu SALVADORE», father of Venera Murabito (22), whose mother is «[Sebastiana] SPINA» (first name read, not certain). Dead by September 1839. Nothing else is known of him; the Murabito and Morabito of this archive are the same name written two ways (the catalogue holds Murabito as a lead, not a proven spelling). UPDATE 23 NOVEMBER 2026: A SON, ALFIO MURABITO, found in the San Giovanni deaths of 1845, died 10 July 1845, son of the late Salvadore and the late Sebastiana Spina; probably Venera's brother (see Alfio Murabito). FOUND 29 NOVEMBER 2026: HIS DEATH. San Giovanni Morti 1825 atto 37: died at San Giovanni on 12 September 1825, aged fifty, born there, contadino, husband of the late Sebastiana. The act’s own word for his father reads like «Angelo»; the closing table (atto 37) gives Alfio Murabito and Maria Barbagallo, and so does his brother Diego’s act of 21 March 1825, so Alfio is taken. That he is Venera’s father rests on the name, a wife called Sebastiana who was already dead, the quarter of San Giovanni, death before the 1839 marriage, and a son Alfio; the 1825 act does not give the wife’s surname. A different Salvadore Murabito, of S. Alfio, husband of the late Barbara Torrisi, is living in the 1829 death table. The page name still says dead by 1839 so that its address does not change. UPDATE 29 NOVEMBER 2026: he and his wife were both living on 1 August 1825, at their daughter Maria’s marriage promise; Sebastiana died on 30 August and he on 12 September.",
   "registerGen": "7",
   "photos": [],
   "parents": [
@@ -66823,6 +67075,27 @@
     "id": "@Ralfio-murabito@",
     "name": "Alfio Murabito",
     "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-murabito@",
+    "name": "Maria Murabito",
+    "slug": "maria-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenerando-murabito@",
+    "name": "Venerando Murabito",
+    "slug": "venerando-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgaetano-murabito@",
+    "name": "Gaetano Murabito",
+    "slug": "gaetano-murabito",
     "living": false,
     "via": "read"
    }
@@ -69818,40 +70091,57 @@
   "sex": "F",
   "living": false,
   "fromRegister": true,
-  "born": null,
-  "died": null,
-  "bornText": "",
-  "diedText": "before 12 September 1825",
+  "born": 1780,
+  "died": 1825,
+  "bornText": "c. 1780",
+  "diedText": "30 August 1825",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "",
-    "year": null,
+    "date": "c. 1780",
+    "year": 1780,
     "place": "Giarre",
-    "text": ""
+    "text": "c. 1780"
    },
    {
     "what": "died",
     "tag": "DEAT",
-    "date": "",
-    "year": null,
+    "date": "30 August 1825",
+    "year": 1825,
     "place": "",
-    "text": "before 12 September 1825"
+    "text": "30 August 1825"
    }
   ],
   "birthPlace": "Giarre",
   "deathPlace": "",
   "burialPlace": "",
-  "trade": "",
+  "trade": "filandiera",
   "sources": [],
   "registerSources": [
-   "San Giovanni, Morti 1825 atto 37 (Antenati an_ua19994241, image 21) and Matrimoni 1839 atto 11 (an_ua19994213, image 23), read at the image"
+   "San Giovanni, Matrimoni 1825 atto 20 (Antenati an_ua19994199, images 42-44)",
+   "Morti 1825 atti 32 and 37 (an_ua19994241, images 19 and 21)",
+   "Matrimoni 1834 atto 9 (an_ua19994208, image 19) and 1839 atto 11 (an_ua19994213, image 23), read at the image"
   ],
-  "registerNote": "Venera Murabito’s marriage act of 1839 names her mother as the late Sebastiana Spina, and the death act of her son Alfio (1845) names her the same way. Salvadore Murabito, dying on 12 September 1825, was already the husband of the late Sebastiana, so she died before that day. Her own death was not found: the San Giovanni death indexes of 1822 to 1825 and the Giarre deaths of 1820 and 1821 hold no Sebastiana Spina, so she may have died before civil registration began in 1820.",
+  "registerNote": "Venera Murabito’s marriage act of 1839 names her mother as the late Sebastiana Spina, and the death act of her son Alfio (1845) names her the same way. Salvadore Murabito, dying on 12 September 1825, was already the husband of the late Sebastiana, so she died before that day. HER DEATH, FOUND 29 NOVEMBER 2026. On 1 August 1825 she was living: her daughter Maria’s marriage promise names her as Sebastiana La Spina, forty, and says the bride’s parents were present and could not write. San Giovanni Morti 1825 atto 32, dated 31 August 1825, records the death the day before, in her own house, of «Sebastiana Murabito», spinner, born and living at San Giovanni, daughter of the late Gaetano and the late Maria Barbagallo, declared by Vincenzo La Spina, fifty, her brother. This is taken to be her death entered under her husband’s surname: the declarant is a La Spina and her brother, it falls between 1 August and 12 September, when her husband died a widower of a Sebastiana, and the 1825 death index lists no other Sebastiana under Murabito, La Spina or Spina. The act does not name her husband, and the index gives Murabito as her father’s surname, which does not fit a La Spina brother; so this is a strong identification, not a written one. An earlier search missed it because it looked only for her maiden name.",
   "registerGen": "7",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rgaetano-la-spina@",
+    "name": "Gaetano La Spina",
+    "slug": "gaetano-la-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-barbagallo-3@",
+    "name": "Maria Barbagallo",
+    "slug": "maria-barbagallo-1825-2",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rvenera-murabito@",
@@ -69864,6 +70154,27 @@
     "id": "@Ralfio-murabito@",
     "name": "Alfio Murabito",
     "slug": "alfio-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-murabito@",
+    "name": "Maria Murabito",
+    "slug": "maria-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenerando-murabito@",
+    "name": "Venerando Murabito",
+    "slug": "venerando-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgaetano-murabito@",
+    "name": "Gaetano Murabito",
+    "slug": "gaetano-murabito",
     "living": false,
     "via": "read"
    }
@@ -72050,7 +72361,7 @@
    "Piedimonte Etneo, Matrimoni 1872 atto 20",
    "Mascali, Morti 1890 atto 35, read in the original"
   ],
-  "registerNote": "GIOVANNI NICOTRA'S MOTHER, of MASCALI, named without «fu» and so alive on 7 October 1872. A contadina. The tree's own household holds a daughter VENERA NICOTRA, and a first daughter is named for the paternal grandmother -- though her mother was a Venera too, so the custom points both ways here and is not evidence on its own. ENTIRELY ABSENT FROM THE FAMILY TREE, like every person above generation four on this side. ALIVE ON 4 APRIL 1890. Her husband's death act calls him «MARITO di Murabito Venera» — marito, not vedovo, and that register writes «vedovo» for a widower on the same pages. So she outlived him, and her death act is the next document to find: it would give her age, her parents, and the Murabito household she came from. UPDATE 23 NOVEMBER 2026: named at Giovanni's birth, San Giovanni Nati 1841 atto 3, «Murabito Venera», «di anni trenta» (so about 1811). UPDATE 23 NOVEMBER 2026: her age is «trentadue» in the act of 1845 and «trentotto» in 1847 (as read), against «trenta» in 1841: three ages that do not agree, so about 1805-1813 and no closer. UPDATE 23 NOVEMBER 2026: HER MARRIAGE AND PARENTS. San Giovanni Matrimoni 1839 atto 11: «Venera Murabito, di anni VENTIDUE, nata in S. Giovanni, figlia del fu SALVADORE e di [Sebastiana] SPINA [as read]», marrying Rosario Nicotra, son of Simone. Her age is 22 in 1839 (about 1817), 30 in 1841 (1811), 32 and 38 in 1845-47: the ages do not agree and put her birth between about 1809 and 1817. Born at San Giovanni, which is why her four children of 1841-47 are in that register. UPDATE 29 NOVEMBER 2026: her parents both died before September 1825 (her father on 12 September 1825, San Giovanni Morti 1825 atto 37, which calls her mother already dead), and her paternal grandparents were Alfio Murabito and Maria Barbagallo. If so she was born before September 1825, which all her stated ages (about 1809 to 1817) allow.",
+  "registerNote": "GIOVANNI NICOTRA'S MOTHER, of MASCALI, named without «fu» and so alive on 7 October 1872. A contadina. The tree's own household holds a daughter VENERA NICOTRA, and a first daughter is named for the paternal grandmother -- though her mother was a Venera too, so the custom points both ways here and is not evidence on its own. ENTIRELY ABSENT FROM THE FAMILY TREE, like every person above generation four on this side. ALIVE ON 4 APRIL 1890. Her husband's death act calls him «MARITO di Murabito Venera» — marito, not vedovo, and that register writes «vedovo» for a widower on the same pages. So she outlived him, and her death act is the next document to find: it would give her age, her parents, and the Murabito household she came from. UPDATE 23 NOVEMBER 2026: named at Giovanni's birth, San Giovanni Nati 1841 atto 3, «Murabito Venera», «di anni trenta» (so about 1811). UPDATE 23 NOVEMBER 2026: her age is «trentadue» in the act of 1845 and «trentotto» in 1847 (as read), against «trenta» in 1841: three ages that do not agree, so about 1805-1813 and no closer. UPDATE 23 NOVEMBER 2026: HER MARRIAGE AND PARENTS. San Giovanni Matrimoni 1839 atto 11: «Venera Murabito, di anni VENTIDUE, nata in S. Giovanni, figlia del fu SALVADORE e di [Sebastiana] SPINA [as read]», marrying Rosario Nicotra, son of Simone. Her age is 22 in 1839 (about 1817), 30 in 1841 (1811), 32 and 38 in 1845-47: the ages do not agree and put her birth between about 1809 and 1817. Born at San Giovanni, which is why her four children of 1841-47 are in that register. UPDATE 29 NOVEMBER 2026: her parents both died before September 1825 (her father on 12 September 1825, San Giovanni Morti 1825 atto 37, which calls her mother already dead), and her paternal grandparents were Alfio Murabito and Maria Barbagallo. If so she was born before September 1825, which all her stated ages (about 1809 to 1817) allow. UPDATE 29 NOVEMBER 2026: her mother died on 30 August 1825 and her father on 12 September 1825. Her sister Maria (married 1825) and brothers Venerando (1829) and Gaetano (1834) are found in the San Giovanni marriages, and Alfio (died 1845) is probably a third brother.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -72440,6 +72751,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rvenerando-murabito@",
+  "slug": "venerando-murabito",
+  "name": "Venerando Murabito",
+  "key": "Venerando Murabito (b. c. 1804, husband of Giuseppa Lizzio)",
+  "given": "Venerando",
+  "surname": "Murabito",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1804,
+  "died": null,
+  "bornText": "c. 1804",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1804",
+    "year": 1804,
+    "place": "Giarre",
+    "text": "c. 1804"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "contadino",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Matrimoni 1829 atto 7 (Antenati an_ua19994203, images 15-17), read at the image"
+  ],
+  "registerNote": "Child of Salvadore Murabito and Sebastiana La Spina, so a brother of Venera. Promise of 19 September 1829 with Giuseppa Lizzio, twenty-one, born at San Giovanni, daughter of the late Sebastiano Lizzio and the late Arcangela Pennisi. The documents listed with the act include the death acts of his father and mother.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-murabito@",
+    "name": "Salvadore Murabito",
+    "slug": "salvadore-murabito",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-spina@",
+    "name": "Sebastiana Spina",
+    "slug": "sebastiana-spina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rvenerio-mazza@",
   "slug": "venerio-mazza",
   "name": "Venerio Mazza",
@@ -72613,6 +72983,65 @@
     "id": "@Rlucia-bella@",
     "name": "Lucia Bella",
     "slug": "lucia-bella",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rvincenzo-la-spina@",
+  "slug": "vincenzo-la-spina",
+  "name": "Vincenzo La Spina",
+  "key": "Vincenzo La Spina (brother of Sebastiana Spina)",
+  "given": "Vincenzo",
+  "surname": "La Spina",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1775,
+  "died": null,
+  "bornText": "c. 1775",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1775",
+    "year": 1775,
+    "place": "Giarre",
+    "text": "c. 1775"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "contadino",
+  "sources": [],
+  "registerSources": [
+   "San Giovanni, Morti 1825 atto 32 (Antenati an_ua19994241, image 19), read at the image"
+  ],
+  "registerNote": "Declared the death of 30 August 1825 as the brother of the dead woman (see Sebastiana Spina). Living at San Giovanni then. Nothing else was sought.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgaetano-la-spina@",
+    "name": "Gaetano La Spina",
+    "slug": "gaetano-la-spina",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-barbagallo-3@",
+    "name": "Maria Barbagallo",
+    "slug": "maria-barbagallo-1825-2",
     "living": false,
     "via": "read"
    }
