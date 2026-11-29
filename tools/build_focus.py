@@ -137,6 +137,12 @@ def descent_groups(surname):
             "towns": [t for t, _ in sorted(towns.items(), key=lambda kv: (-kv[1], kv[0]))[:3]],
             "component": min(comp_counts.items(), key=lambda kv: (-kv[1], kv[0]))[0],
             "onSpine": sorted({p["name"] for p in ppl if p["id"] in spine_ids}),
+            # WHICH ROWS ARE ANCESTORS, BY SLUG. A page marks a row from this
+            # list and never by name: a family reuses its names, and matching on
+            # them marked every namesake of an ancestor as one, a child who died
+            # at three weeks among them. It sits on the group, because
+            # «onSpine» may not be set on a living person's own row.
+            "ancestorSlugs": sorted(p["slug"] for p in ppl if p["id"] in spine_ids),
             "people": ppl,
         })
     # Spine groups first, then the biggest; the earliest slug settles the rest,

@@ -370,7 +370,13 @@ if os.path.exists(_dj):
 # the parent's children. That is for the cases where the export gives somebody
 # two complete sets of parents and only one of them can be right: the reason is
 # written on the row, and the person it is taken away from keeps it nowhere.
+#
+# A grade of "hold" also draws nothing, and says something different: the link
+# is not disputed, but the child is a register entry who appears to be one the
+# parent already has from the export. Drawing it would give the parent the same
+# child twice. It stays held until the two records are merged or told apart.
 # ---------------------------------------------------------------------------
+NOT_DRAWN = ("drop", "hold")
 PARENT_VIA = {}
 _pl = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "parent-links.tsv")
 if os.path.exists(_pl):
@@ -899,13 +905,24 @@ for _rp in records:
 # An act's parentage becomes an edge with via «read» — the value this archive
 # already uses for a link a register proved and the tree did not carry. A
 # parent whose own row does not exist is skipped and counted, never invented.
+#
+# A parent's row may carry «inTree»: that parent is already a person, from the
+# export, and the row name resolves to that slug. The name is matched EXACTLY,
+# parenthesis included. This second route never draws an edge with a living or
+# held-out person at either end. A grade or a «drop» or «hold» written in
+# data/parent-links.tsv wins over the «read» set here.
+_intree_slug_by_row = {r["name"].strip(): r["inTree"].strip()
+                       for r in _REG_ROWS if not _reg.blank(r.get("inTree"))}
+_not_living = {r["slug"] for r in records if not r["living"]}
 _reg_unfiled = []
 for kind, child, parent in _reg.edges(_REG_ROWS):
+    cslug = child if kind == "slug" else _reg_slug_by_row.get(child)
     pslug = _reg_slug_by_row.get(parent)
     if not pslug:
-        _reg_unfiled.append(parent)
-        continue
-    cslug = child if kind == "slug" else _reg_slug_by_row.get(child)
+        pslug = _intree_slug_by_row.get(parent)
+        if pslug not in _not_living or cslug not in _not_living:
+            _reg_unfiled.append(parent)
+            continue
     if cslug:
         PARENT_VIA.setdefault((cslug, pslug), "read")
 
@@ -944,13 +961,13 @@ for r in records:
     kept = []
     for pa in r["parents"]:
         v = PARENT_VIA.get((r["slug"], pa["slug"]), "tree")
-        if v == "drop":
+        if v in NOT_DRAWN:
             continue
         pa["via"] = v
         kept.append(pa)
     have = {pa["slug"] for pa in kept}
     for (child, parent), v in PARENT_VIA.items():
-        if child != r["slug"] or v == "drop" or parent in have:
+        if child != r["slug"] or v in NOT_DRAWN or parent in have:
             continue
         pr = by_slug.get(parent)
         if pr:
@@ -961,12 +978,12 @@ for r in records:
     kept, have = [], set()
     for c in r["children"]:
         v = PARENT_VIA.get((c["slug"], r["slug"]), "tree")
-        if v == "drop":
+        if v in NOT_DRAWN:
             continue
         c["via"] = v
         kept.append(c); have.add(c["slug"])
     for (child, parent), v in PARENT_VIA.items():
-        if parent != r["slug"] or v == "drop" or child in have:
+        if parent != r["slug"] or v in NOT_DRAWN or child in have:
             continue
         ch = by_slug.get(child)
         if ch:

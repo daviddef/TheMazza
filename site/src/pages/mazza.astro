@@ -408,7 +408,7 @@ const loose = big - inTree;
                 <td class="m">{x.living ? <span style="color:var(--ink-3)">living</span>
                   : ([x.born, x.died].filter(Boolean).join("–") || "—")}</td>
                 <td>{x.birthPlace || "—"}</td>
-                <td>{g.onSpine.includes(x.name) ? <span class="chip doc">ancestor</span> : ""}</td>
+                <td>{g.ancestorSlugs.includes(x.slug) ?<span class="chip doc">ancestor</span> : ""}</td>
               </tr>))}
             </tbody>
           </table>
