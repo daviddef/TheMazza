@@ -488,19 +488,18 @@
         },
         {
           "id": "rosario-5",
-          "grade": "inf",
-          "text": "The family's tree gives Rosario three sons, Orazio, Ignazio and [Giovanni](person:giovanni-mazza-3), by a wife it calls only Leonarda. The registers show all three names. Giovanni married Maria Costanzo at Piedimonte on 13 July 1902, and Ignazio married Concetta Strano there on 27 January 1910; each act names Rosario and Leonarda Bonanno. Orazio, born at Piedimonte on 21 October 1877, married Rosa Curcuruto at Linguaglossa on 26 January 1905. The civil act calls his mother Bonaccorso and the church entry for the same wedding calls her Bonanno, as happens to a brother's burial entry of 1872. So the two spellings are one woman, and the birth act of 1877 belongs to this household. That the man born in 1877 is the tree's [Orazio](person:orazio-mazza), whom it dates 1883, is the archive's inference from his wives and the names of two sons.",
+          "grade": "doc",
+          "text": "The family's tree gives Rosario three sons, Orazio, Ignazio and [Giovanni](person:giovanni-mazza-3), by a wife it calls only Leonarda. The registers show all three names. Giovanni married Maria Costanzo at Piedimonte on 13 July 1902, and Ignazio married Concetta Strano there on 27 January 1910; each act names Rosario and Leonarda Bonanno. Orazio, born at Piedimonte on 21 October 1877, married Rosa Curcuruto at Linguaglossa on 26 January 1905. The civil act calls his mother Bonaccorso and the church entry for the same wedding calls her Bonanno, as happens to a brother's burial entry of 1872. So the two spellings are one woman, and the birth act of 1877 belongs to this household. He was widowed, and on 22 February 1927, at Fiumefreddo, he married Maria Mangano as a man of 49, son of the late Rosario and of Leonarda Bonaccorso. Those are the two wives, Rosa and Maria, of the tree's [Orazio](person:orazio-mazza): the man born in 1877 is the one it dates 1883.",
           "evidence": [
             {
               "href": "person:orazio-mazza",
-              "why": "«the register has an Orazio of 1877»"
+              "why": "«So the man born in 1877 is the Orazio of the tree»"
             },
             {
               "href": "/the-hundred-and-ten/",
               "why": "The join of the sons, with the acts"
             }
-          ],
-          "tbc": "The archive's pages disagree whether Nati 1877 atto 168 belongs to this household."
+          ]
         },
         {
           "id": "rosario-6",
@@ -553,7 +552,7 @@
       ],
       "tree": {
         "glyph": "field",
-        "note": "Orazio's outline is dashed: a birth act of 1877 is in the register, and tying it to the tree's Orazio is the archive's inference. The others are in registers.",
+        "note": "Every outline here rests on a register. Orazio's birth act of 1877 is tied to the tree's Orazio by his marriages of 1905 and 1927.",
         "thread": "salvatore1",
         "rows": [
           {
@@ -635,7 +634,7 @@
                 "id": "orazio",
                 "name": "Orazio",
                 "years": "b. 1877",
-                "grade": "inf",
+                "grade": "doc",
                 "person": "orazio-mazza"
               }
             ]

@@ -5094,7 +5094,7 @@
     "name": "Orazio Mazza",
     "slug": "orazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I160@",
@@ -5833,6 +5833,23 @@
   ],
   "place": "Scilla, Reggio Calabria",
   "born": 1876
+ },
+ {
+  "name": "Orazio Mazza",
+  "head": "orazio-mazza-1877",
+  "headId": "@Rorazio-mazza@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Regidio-mazza@",
+    "name": "Egidio Mazza",
+    "slug": "egidio-mazza-1923",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": 1877
  },
  {
   "name": "Giovanni Donato & Giovanna Benedetto",
@@ -8810,7 +8827,7 @@
     "name": "Orazio Mazza",
     "slug": "orazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I160@",

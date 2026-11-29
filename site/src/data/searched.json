@@ -34019,5 +34019,109 @@
    ]
   ],
   "logOnly": true
+ },
+ {
+  "key": "src/familysearch-fiumefreddo-matrimoni-1927-act-6-79cff5",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929, Fiumefreddo di Sicilia, Matrimoni 1927",
+  "scope": "Film 007851868 from the catalogue: the 1927 marriage volume found by opening sample images, its index at image 471 read at the letter M, and act 6 on image 449 read at the image. Other acts were not read.",
+  "result": "FOUND. 22 February 1927: Orazio Mazza, widower, 49, bracciante, born at Piedimonte, living at Linguaglossa, son of the late Rosario and of Leonarda Bonaccorso, living at Piedimonte, marries Maria Mangano, 25, born at Giarre in San Giovanni, daughter of Rosario Mangano and Lucia Caniolo? Banns at Fiumefreddo and Linguaglossa on 30 January and 6 February 1927.",
+  "outcome": "done",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/orazio-mazza/",
+    "Orazio Mazza"
+   ],
+   [
+    "/people/maria-2nd-wife/",
+    "Maria 2nd Wife"
+   ],
+   [
+    "/people/leonarda/",
+    "Leonarda"
+   ],
+   [
+    "/people/rosario-mazza/",
+    "Rosario Mazza"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/orazio-mazza/",
+    "Orazio Mazza"
+   ],
+   [
+    "/people/maria-2nd-wife/",
+    "Maria 2nd Wife"
+   ],
+   [
+    "/people/leonarda/",
+    "Leonarda"
+   ],
+   [
+    "/people/rosario-mazza/",
+    "Rosario Mazza"
+   ]
+  ]
+ },
+ {
+  "key": "src/familysearch-piedimonte-morti-1924-act-52-a9002d",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929, Piedimonte Etneo, Morti 1924",
+  "scope": "Index searches for children of Orazio Mazza and Rosa Curcuruto, then act 52 of 1924 read at the image (film 007852112, image 1351).",
+  "result": "FOUND. 1 August 1924: Egidio Mazza, one year old, born at Linguaglossa, dies in via Lunetta, son of Orazio and of the late Rosa Curcuruto, who had lived at Linguaglossa. Rosa therefore died before 1 August 1924.",
+  "outcome": "done",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/orazio-mazza/",
+    "Orazio Mazza"
+   ],
+   [
+    "/people/rosa-1-st-wife/",
+    "Rosa 1 st wife"
+   ],
+   [
+    "/people/egidio-mazza/",
+    "Egidio Mazza"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/orazio-mazza/",
+    "Orazio Mazza"
+   ],
+   [
+    "/people/rosa-1-st-wife/",
+    "Rosa 1 st wife"
+   ],
+   [
+    "/people/egidio-mazza/",
+    "Egidio Mazza"
+   ]
+  ]
+ },
+ {
+  "key": "src/familysearch-orazio-curcuruto-index-searches-4a4c6c",
+  "status": "part",
+  "when": "2026-11-29",
+  "source": "FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929 and Diocesi di Acireale parish indexes",
+  "scope": "Index searches for Rosa Curcuruto as wife and as a death of 1923-1927, for children of Orazio Mazza with a mother Curcuruto or Mangano, for the tree names Grazia, Lucia, Mariano and Leonarda as children of an Orazio, and for the 1927 marriage under Mazza and Mangano.",
+  "result": "The 1927 marriage is not in the name index and was found on the film. The index calls the 1926 banns with Venera Pennisi a marriage of 1 April 1926; the page is in a banns register. A Natala Marra, born 1912, died at Linguaglossa on 26 May 1913, parents Orazio and Rosa Curcuruto, index entry not opened. No death of Rosa Curcuruto and no birth of a Grazia, Lucia, Mariano or Leonarda to this couple appeared. Reach: index entries only, as typed; the Linguaglossa death and birth volumes were not walked.",
+  "outcome": "part",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza",
+   "Pennisi"
+  ]
  }
 ]

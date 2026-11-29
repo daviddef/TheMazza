@@ -1913,7 +1913,7 @@
     "name": "Orazio Mazza",
     "slug": "orazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I160@",
@@ -2040,7 +2040,7 @@
     "name": "Orazio Mazza",
     "slug": "orazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I160@",
@@ -11353,14 +11353,14 @@
     "name": "Rosario Mazza",
     "slug": "rosario-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I24@",
     "name": "Leonarda",
     "slug": "leonarda",
     "living": false,
-    "via": "tree"
+    "via": "read"
    }
   ],
   "children": [
@@ -11437,13 +11437,13 @@
   ],
   "records": [
    {
-    "kind": "probable",
-    "what": "Piedimonte Etneo, Nati 1877 atto 168 and its margin; Linguaglossa, Matrimoni 1905 atto 6; Piedimonte Etneo, Nati 1905 atto 180; Pubblicazioni 1926, Presa, n. 4 (FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929), the FamilySearch acts read at the image 29 November 2026",
+    "kind": "documented",
+    "what": "Piedimonte Etneo, Nati 1877 atto 168; Linguaglossa, Matrimoni 1905 atto 6; Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026; Fiumefreddo di Sicilia, Matrimoni 1927, Parte I, atto 6 (FamilySearch, film 007851868, image 449), read at the image 29 November 2026; Antenati, Piedimonte Etneo annual birth indexes 1878 to 1886",
     "href": "/corrections"
    }
   ],
   "corrections": [
-   "Birth year -- the register has an Orazio of 1877 — Orazio Mazza, son of Rosario and Leonarda Bonanno, was born at Piedimonte on 21 October 1877 (act 168). He married Rosa Curcuruto at Linguaglossa on 26 January 1905; banns of 14 March 1926 call him a widower and name Venera Pennisi, with no marriage act seen; a margin note on his birth act records a marriage of 1927 with a woman whose name reads Mangano? Maria. That he is the Orazio of the tree rests on its two wives, Rosa and Maria, and on sons of those names: a Rosario born to him and Rosa Curcuruto on 15 December 1905 (act read) and a Leonardus born 8 February 1911 (index only). An earlier version of this row said the act of 1877 was another family; that is withdrawn. No birth of an Orazio appears in the Piedimonte annual index of 1883; the other years near 1883 are not all read."
+   "Birth year -- 21 October 1877, not 1883 — Orazio Mazza, son of Rosario and Leonarda Bonanno, was born at Piedimonte on 21 October 1877 (act 168). He married Rosa Curcuruto at Linguaglossa on 26 January 1905. She was dead by 1 August 1924, when the death act of their son Egidio calls her so. On 22 February 1927 he married Maria Mangano at Fiumefreddo: the act calls him a widower aged 49, born at Piedimonte, son of the late Rosario and of Leonarda Bonaccorso. These are the parents and the two wives, Rosa and Maria, that the tree gives its Orazio, and the Piedimonte annual birth indexes of 1878 to 1886, each read for Mazza, hold no Orazio. So the man born in 1877 is the Orazio of the tree. Banns of 14 March 1926 with Venera Pennisi were followed by no marriage that has been found. Earlier versions of this row said the act of 1877 was another family, and later that the identification was only probable; both are withdrawn."
   ],
   "onSpine": false,
   "ancGen": null
@@ -31265,7 +31265,7 @@
    }
   ],
   "corrections": [
-   "Parentage — a cycle in the export — THE SECOND ORAZIO IS HIS SON, NOT A SECOND FATHER AND NOT A DUPLICATE OF THE FIRST. Rosario Mazza and Anna Cassanite named a son Orazio for his grandfather, exactly as the naming custom predicts, and the export then recorded that son in both the parents and the children. The child link stands; the parent link is removed. His father remains the Orazio Mazza born 1883 at Piedimonte Etneo, son of Rosario Mazza and Leonarda.",
+   "Parentage — a cycle in the export — THE SECOND ORAZIO IS HIS SON, NOT A SECOND FATHER AND NOT A DUPLICATE OF THE FIRST. Rosario Mazza and Anna Cassanite named a son Orazio for his grandfather, exactly as the naming custom predicts, and the export then recorded that son in both the parents and the children. The child link stands; the parent link is removed. His father remains the Orazio Mazza of Piedimonte Etneo, born in 1877 (the tree dates him 1883), son of Rosario Mazza and Leonarda.",
    "Birth -- a first record beside the tree — A Rosario Mazza was born at Piedimonte, via Terremorte, on 15 December 1905, to Orazio Mazza, 28, and Curcuruto Rosa. The margin is blank. That he is this Rosario is probable from the names of both parents; no later record joins them."
   ],
   "onSpine": false,
@@ -33796,8 +33796,16 @@
    }
   ],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented",
+    "what": "Linguaglossa, Matrimoni 1905 atto 6; Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "The first wife, named — Rosa Curcuruto, 21 at her marriage at Linguaglossa on 26 January 1905, born there to Leonardo Curcuruto and the late Natala Vecchio. She was dead by 1 August 1924: the death act of her son Egidio, born at Linguaglossa about 1923, calls her the late Rosa Curcuruto."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -33845,8 +33853,16 @@
    }
   ],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented",
+    "what": "Fiumefreddo di Sicilia, Matrimoni 1927, Parte I, atto 6 (FamilySearch, film 007851868, image 449), read at the image 29 November 2026",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "The second wife, named — Maria Mangano, unmarried, aged 25 on 22 February 1927 when she married Orazio at Fiumefreddo, born at Giarre in San Giovanni, living at Fiumefreddo, daughter of Rosario Mangano and Lucia Caniolo? (the third letter may be m). Her own birth has not been sought."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -49865,6 +49881,66 @@
   "ancGen": null
  },
  {
+  "id": "@Regidio-mazza@",
+  "slug": "egidio-mazza-1923",
+  "name": "Egidio Mazza",
+  "key": "Egidio Mazza (c. 1923–1924, of Orazio and Rosa Curcuruto)",
+  "given": "Egidio",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1923,
+  "died": 1924,
+  "bornText": "c. 1923",
+  "diedText": "1 August 1924",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1923",
+    "year": 1923,
+    "place": "Piedimonte Etneo",
+    "text": "c. 1923"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "1 August 1924",
+    "year": 1924,
+    "place": "",
+    "text": "1 August 1924"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Morti 1924 atto 52 (FamilySearch, film 007852112, image 1351), read at the image 29 November 2026"
+  ],
+  "registerNote": "Died at four on 1 August 1924 in via Lunetta, Piedimonte. His mother is written as the late Rosa Curcuruto, who lived at Linguaglossa, so she died before him. The first declarant is a Salvatore Mazza, 51, contadino, whose relationship is not stated.",
+  "registerGen": "3",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rorazio-mazza@",
+    "name": "Orazio Mazza",
+    "slug": "orazio-mazza-1877",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Relisa-santinelli@",
   "slug": "elisa-santinelli",
   "name": "Elisa Santinelli",
@@ -64167,7 +64243,7 @@
   "key": "Orazio Mazza (b. 1877, of Rosario and Leonarda Bonanno)",
   "given": "Orazio",
   "surname": "Mazza",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": 1877,
@@ -64191,13 +64267,22 @@
   "sources": [],
   "registerSources": [
    "Piedimonte Etneo, Nati 1877 atto 168",
-   "the marginal notes of the same act (an_ua83490, image 76, read at the image by the session)"
+   "the marginal notes of the same act (an_ua83490, image 76, read at the image by the session)",
+   "Fiumefreddo di Sicilia, Matrimoni 1927, Parte I, atto 6 (FamilySearch, film 007851868, image 449), read at the image 29 November 2026"
   ],
-  "registerNote": "Born at Piedimonte, via Grotta Nicodemo (Nati 1877 atto 168, already in the acts file). He is probably the Orazio Mazza the family tree dates 1883: see the corrections. The two entries are kept apart until the owner decides to merge them. His death has not been sought.TWICE MARRIED, by the margin of his own birth act: «Unito in matrimonio con Curcuruto Rosa di Leonardo con atto del 26 Genn.° 905, inscritto in Linguaglossa», the note entered at Catania on 7 February 1905; and a later printed ANNOTAZIONE: he «ha contratto matrimonio con» a woman whose name reads MANGANO? MARIA «in Fiumefreddo?» (reading uncertain) by an act of 22 FEBRUARY 1927, the note entered at Catania on 25 May 1927. So the first wife was Rosa Curcuruto, married at LINGUAGLOSSA on 26 January 1905. Whether the first marriage had ended by 1927 is not stated. His death has not been sought. 29 NOV 2026: the 1905 marriage is read (Linguaglossa Matrimoni 1905 atto 6, 26 January): Orazio, 27, bracciante, born at Piedimonte, living at Linguaglossa, son of Rosario and Leonarda BONACCORSO; Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The church entry for the same wedding writes his mother Leonarda Bonanno. Banns of 14 March 1926 (Piedimonte, Presa, n. 4): a widower of 48, son of the late Rosario and of Leonarda Bonaccorso, with Venera Pennisi, 30, daughter of Alfio and Maria Foti; no marriage act seen, and the 1927 margin note names another woman.",
+  "registerNote": "Born at Piedimonte, via Grotta Nicodemo (Nati 1877 atto 168, already in the acts file). He is the Orazio Mazza the family tree dates 1883: see the corrections. The two entries are kept apart until the owner decides to merge them. TWICE MARRIED, by the margin of his own birth act: «Unito in matrimonio con Curcuruto Rosa di Leonardo con atto del 26 Genn.° 905, inscritto in Linguaglossa», the note entered at Catania on 7 February 1905; and a later printed ANNOTAZIONE: he «ha contratto matrimonio con» a woman whose name reads Mangano Maria, at Fiumefreddo by an act of 22 FEBRUARY 1927, the note entered at Catania on 25 May 1927. So the first wife was Rosa Curcuruto, married at LINGUAGLOSSA on 26 January 1905. His death has not been sought. 29 NOV 2026: the 1905 marriage is read (Linguaglossa Matrimoni 1905 atto 6, 26 January): Orazio, 27, bracciante, born at Piedimonte, living at Linguaglossa, son of Rosario and Leonarda BONACCORSO; Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The church entry for the same wedding writes his mother Leonarda Bonanno. Banns of 14 March 1926 (Piedimonte, Presa, n. 4): a widower of 48, son of the late Rosario and of Leonarda Bonaccorso, with Venera Pennisi, 30, daughter of Alfio and Maria Foti; no marriage with her has been found. 29 NOV 2026, LATER: the 1927 act is read (Fiumefreddo di Sicilia, Matrimoni 1927, Parte I, atto 6 (FamilySearch, film 007851868, image 449)). On 22 February 1927 Orazio, widower, 49, bracciante, born at Piedimonte, living at Linguaglossa, son of the late Rosario and of Leonarda Bonaccorso, married Maria Mangano, 25, born at Giarre in San Giovanni. Leonarda is written as living at Piedimonte. The banns were published at Fiumefreddo and Linguaglossa on 30 January and 6 February 1927. Rosa Curcuruto was dead by 1 August 1924 (death act of their son Egidio).",
   "registerGen": "4",
   "photos": [],
   "parents": [],
-  "children": [],
+  "children": [
+   {
+    "id": "@Regidio-mazza@",
+    "name": "Egidio Mazza",
+    "slug": "egidio-mazza-1923",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],

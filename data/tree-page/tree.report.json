@@ -1,6 +1,6 @@
 {
- "individuals": 998,
- "kept": 751,
+ "individuals": 999,
+ "kept": 752,
  "living": 217,
  "living_policy": "omit",
  "undated_dropped": 50,
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1130,
+  "in_file": 1131,
   "living_not_read": 132,
-  "not_living_read": 998
+  "not_living_read": 999
  },
  "canvas_extras": {
   "undrawn_detailed": 26,
@@ -59,7 +59,7 @@
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 322,
+  "people_coloured_by_a_catalogued_family": 323,
   "catalogue_families_present": [
    "barbuto",
    "bonanno",
@@ -93,7 +93,7 @@
    {
     "name": "Mazza",
     "from_catalogue": true,
-    "people": 82
+    "people": 83
    },
    {
     "name": "Arena",
