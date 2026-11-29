@@ -3380,11 +3380,17 @@
     "kind": "documented",
     "what": "NAA passenger arrivals, K269, 21 April 1925 PALERMO, item 12260784, image 31 (line 593)",
     "href": "/corrections"
+   },
+   {
+    "kind": "candidate",
+    "what": "Find a Grave memorial 284112630",
+    "href": "/corrections"
    }
   ],
   "corrections": [
    "Port — Arrived BRISBANE, 21 April 1925, on the Palermo out of MESSINA.",
-   "Destination — HE WAS BOUND FOR NORTH QUEENSLAND, to «Mrs. Mazza Rosario — Redlynch — Cairns N.Q.»: the address in Australia typed against line 593 of the Quarantine Service report of the PALERMO, which embarked him at MESSINA and landed him at BRISBANE on 21 April 1925. Read at the image by the session (NAA K269, item 12260784, image 31; the line before is «Filippo Cantarella, c/o Nicotra, Innisfail», the line after «Santo Scandurra, Ingham»). The report gives no age, trade or relationship, only the name, the ports and the address; the «Mrs.» is the typist's habit on every line of the list, not a statement about the person. A Rosario Mazza, his brother, is the obvious reading (see the next row), and nothing in the report says so."
+   "Destination — HE WAS BOUND FOR NORTH QUEENSLAND, to «Mrs. Mazza Rosario — Redlynch — Cairns N.Q.»: the address in Australia typed against line 593 of the Quarantine Service report of the PALERMO, which embarked him at MESSINA and landed him at BRISBANE on 21 April 1925. Read at the image by the session (NAA K269, item 12260784, image 31; the line before is «Filippo Cantarella, c/o Nicotra, Innisfail», the line after «Santo Scandurra, Ingham»). The report gives no age, trade or relationship, only the name, the ports and the address; the «Mrs.» is the typist's habit on every line of the list, not a statement about the person. A Rosario Mazza, his brother, is the obvious reading (see the next row), and nothing in the report says so.",
+   "Burial -- a candidate, not proved — A volunteer memorial written «Michali Mazza», 1906 (age 20) to 15 November 1926, at INNISFAIL CEMETERY, section 3, row 4, lot 18. The spelling is that of his death registration and the date is a day after it; the age does not fit. No photograph and no source."
   ],
   "onSpine": false,
   "ancGen": null
@@ -9574,10 +9580,16 @@
     "kind": "documented",
     "what": "NAA passenger arrivals index",
     "href": "/corrections"
+   },
+   {
+    "kind": "probable",
+    "what": "NAA: A446, 1955/41844 (item 8348649), catalogue title",
+    "href": "/corrections"
    }
   ],
   "corrections": [
-   "Port — Embarked at NAPLES, on the Surriento."
+   "Port — Embarked at NAPLES, on the Surriento.",
+   "Birth date — Born 4 SEPTEMBER 1917, as the title of an Australian naturalisation application gives it. The file was not opened."
   ],
   "onSpine": false,
   "ancGen": null
@@ -10037,8 +10049,28 @@
     "living": false
    }
   ],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "probable",
+    "what": "NAA: A1, 1925/25718 (item 1615458); Toowong Cemetery, Brisbane City Council register, Mon 7-105/18",
+    "href": "/corrections"
+   },
+   {
+    "kind": "probable",
+    "what": "NAA: A1, 1925/25718 (item 1615458)",
+    "href": "/corrections"
+   },
+   {
+    "kind": "probable",
+    "what": "Toowong Cemetery, Brisbane City Council register, Mon 7-105/18",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "Birth -- missing entirely — Born 19 APRIL 1890 at SCILLA, a son of CAMILLO POLISTINA, by his own declaration of November 1925; he signs Francesco Polistina. He is taken to be this man because the father agrees and the Toowong plot holds a Maria and a Giovanna, the names of the wife and daughter here. His birth act has not been read.",
+   "Crossing -- missing entirely — By his declaration he lived in New York from 1913 for seven years and landed from Naples at SYDNEY off the INDARA on 16 JUNE 1920, then lived at Mourilyan and Brisbane; he was a prawner at Breakfast Creek, unmarried in 1925, and naturalised on 9 March 1926. The police report in the same file differs: America for four years when very young, and registration as an alien at Fremantle on landing.",
+   "Burial -- missing entirely — Buried at TOOWONG on 25 May 1965, aged 75."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -23177,12 +23209,12 @@
   "records": [
    {
     "kind": "documented addition",
-    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1818 atto 129); Matrimoni 1844 atto 20; Nati 1855 atto 163",
+    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1817 atto 129); Matrimoni 1844 atto 20; Nati 1855 atto 163",
     "href": "/corrections"
    }
   ],
   "corrections": [
-   "MICHELE DONATO'S FATHER, and a great-great-grandfather of the two children. A sailor, like the Arena men. HE IS IN THE FAMILY TREE as Michele's father and nothing more -- no dates, no trade, no parents. This archive claimed for a time that he was absent; that was wrong. What is new is everything else about him: born about 1817, MARINARO, and son of CANDELORO DONATO and MARIA PALADINO, who are absent. UPDATE 18 NOVEMBER 2026, A CONFLICT BETWEEN TWO COPIES OF ONE ACT: the register itself (Scilla Nati 1816 atto 207, an_ua2002801, image 108, right page, re-zoomed by the session) reads «è comparso DOMENICO Donato d'anni trentatre, Marinaro» as the declarant, the child a boy born at eleven o'clock the same day and named Domenico, and the mother SANTA Paladino, thirty, his lawful wife; the date word is Diciassette or Diciotto, not settled at the heading. The copy in the 1844 marriage bundle, as this row was first written, gave the father as CANDELORO. The act is a faded, ink-blotted page and the declarant's name may be the clerk's slip for the child's own name; Candeloro is the father in the acts of 1818 and 1823 and in the 1844 papers, so the line to Candeloro is KEPT, but the 1816 act alone does not support it and must not be quoted as naming him."
+   "MICHELE DONATO'S FATHER, and a great-great-grandfather of the two children. A sailor, like the Arena men. HE IS IN THE FAMILY TREE as Michele's father and nothing more -- no dates, no trade, no parents. This archive claimed for a time that he was absent; that was wrong. What is new is everything else about him: born in December 1816, MARINARO, and son of CANDELORO DONATO and his wife PALADINO, who are absent from the tree. UPDATE 18 NOVEMBER 2026, A CONFLICT BETWEEN TWO COPIES OF ONE ACT: the register itself (Scilla Nati 1816 atto 207, an_ua2002801, image 108, right page, re-zoomed by the session) reads «è comparso DOMENICO Donato d'anni trentatre, Marinaro» as the declarant, the child a boy born at eleven o'clock the same day and named Domenico, and the mother SANTA Paladino, thirty, his lawful wife; the day word was left unsettled at that reading (see the update of 29 November). The copy in the 1844 marriage bundle, as this row was first written, gave the father as CANDELORO. The act is a faded, ink-blotted page and the declarant's name may be the clerk's slip for the child's own name; Candeloro is the father in the acts of 1818 and 1823 and in the 1844 papers, so the line to Candeloro is KEPT, but the 1816 act alone does not support it and must not be quoted as naming him. UPDATE 29 NOVEMBER 2026, THE DAY AND THE MOTHER: act 207 and its 1844 copy were enlarged again. Both write a day ending «-sette», read as SEVENTEEN, and say the boy was born that same day at eleven o'clock; the note of the baptism in the margin of the register, partly lost to ink, ends «-tto» and may be the 18th. Both write the mother SANTA Paladino, thirty; in the 1844 copy the name is broken over a line, «San-ta», which is where the withdrawn reading «Mar-ta» came from."
   ],
   "onSpine": true,
   "ancGen": 6
@@ -23242,12 +23274,18 @@
   "records": [
    {
     "kind": "documented addition",
-    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1818 atto 129)",
+    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1817 atto 129); Scilla, Nati 1817 atto 129 (an_ua2002803, image 81, read at the image)",
+    "href": "/corrections"
+   },
+   {
+    "kind": "documented",
+    "what": "Scilla, Nati 1817 atto 129 (an_ua2002803, image 81); the copy in Matrimoni processetti 1842-1845 fascicolo 20",
     "href": "/corrections"
    }
   ],
   "corrections": [
-   "MICHELE DONATO'S MOTHER. IN THE FAMILY TREE, under the fuller form ANNUNZIATA SOFI, with no dates and no parents. Her son married a SOFI in his turn -- Maria Sofi -- and named his daughter NUNZIATA for her. What the 1844 Tavola adds is her parents, PASQUALE SOFI and MARIA DE AMICO, who are absent. UPDATE 18 NOVEMBER 2026, HER DEATH: Scilla Morti 1901 atto 74 (an_ua16601213, image 38, re-zoomed by the session): «SOFI ANNUNZIATA, di anni ottantaquattro circa» (she was 82: the age is the act's and not relied on), died at 2.25 in the afternoon of 8 June 1901 in via Grotte, born at Scilla, DAUGHTER OF THE LATE PASQUALE, pescatore, AND THE LATE MARIA D'AMICO, casalinga, and WIDOW OF DONATO DOMENICO; declared by the gravediggers Filippo Arena and Domenico Tescoriere?, the witnesses Pasquale Defrancesco (48, terrazziere) and Angelo Labate? (43, panettiere), before the assessore Gaetano D'Amico. Her parents are the same pair as Domenico Sofi's, so they were brother and sister, and the widow of Domenico Donato is Michele Donato's mother, who lived to see his children born."
+   "MICHELE DONATO'S MOTHER. IN THE FAMILY TREE, under the fuller form ANNUNZIATA SOFI, with no dates and no parents. Her son married a SOFI in his turn -- Maria Sofi -- and named his daughter NUNZIATA for her. What the 1844 Tavola adds is her parents, PASQUALE SOFI and MARIA DE AMICO, who are absent. UPDATE 18 NOVEMBER 2026, HER DEATH: Scilla Morti 1901 atto 74 (an_ua16601213, image 38, re-zoomed by the session): «SOFI ANNUNZIATA, di anni ottantaquattro circa» (she was 83: the age is the act's and not relied on), died at 2.25 in the afternoon of 8 June 1901 in via Grotte, born at Scilla, DAUGHTER OF THE LATE PASQUALE, pescatore, AND THE LATE MARIA D'AMICO, casalinga, and WIDOW OF DONATO DOMENICO; declared by the gravediggers Filippo Arena and Domenico Tescoriere?, the witnesses Pasquale Defrancesco (48, terrazziere) and Angelo Labate? (43, panettiere), before the assessore Gaetano D'Amico. Her parents are the same pair as Domenico Sofi's, so they were brother and sister, and the widow of Domenico Donato is Michele Donato's mother, who lived to see his children born. UPDATE 29 NOVEMBER 2026, HER BIRTH: act 129 of Nati 1817, read in the register itself (an_ua2002803, image 81, right page): on 12 November 1817 PASQUALE SOFI, twenty-eight, marinaro, declares a girl born the day before at twenty-three hours to MARIA D'AMICO, twenty-five, and names her NUNZIATA; Rocco Sofi, sixty-three, marinaro, and Santo Galli, forty-two, are witnesses, and Pasquale signs. The copy in the 1844 bundle (an_ua2002480, image 1196) also reads 1817 and twenty-eight. This archive's earlier «November 1818», and Pasquale as «thirty-eight», were misreadings of that copy and are withdrawn.",
+   "A date — read in the register — BORN 11 NOVEMBER 1817 at Scilla to PASQUALE SOFI, marinaro, and MARIA D'AMICO: the birth act of 12 November 1817 names her Nunziata and says she was born the day before. This archive had first published November 1818, from a misreading of the copy in her 1844 marriage bundle; the register and the copy both read 1817."
   ],
   "onSpine": true,
   "ancGen": 6
@@ -28280,8 +28318,16 @@
    }
   ],
   "siblings": [],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "probable",
+    "what": "Toowong Cemetery, Brisbane City Council register, Mon 7-105/18",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "Burial -- missing entirely — A MARIA POLISTINA, aged 41, was buried on 18 August 1948 in the same plot as Francesco: probably this woman, born about 1907. Her own surname is not shown."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -28359,8 +28405,16 @@
     "living": false
    }
   ],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "candidate",
+    "what": "Find a Grave",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "Death -- a candidate, not proved — A volunteer memorial of CAMILLO A POLISTINA, died 9 June 1983, Albany Creek Memorial Park, Brisbane."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -28416,8 +28470,16 @@
     "living": false
    }
   ],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "probable",
+    "what": "Toowong Cemetery, Brisbane City Council register, Mon 7-105/18",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "Death -- missing entirely — A GIOVANNA MARIA POLISTINA, aged 41, died on 21 December 1972 and was buried on 27 December in the same plot."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -44168,6 +44230,73 @@
   "ancGen": null
  },
  {
+  "id": "@Rantonio-arlotta@",
+  "slug": "antonio-arlotta",
+  "name": "Antonio Arlotta",
+  "key": "Antonio Arlotta (b. c. 1840, of Orazio Arlotta)",
+  "given": "Antonio",
+  "surname": "Arlotta",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1840,
+  "died": null,
+  "bornText": "c. 1840",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1840",
+    "year": 1840,
+    "place": "Scilla",
+    "text": "c. 1840"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mulattiere (muleteer)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 4 (an_ua2002937, image 5, read at the image)"
+  ],
+  "registerNote": "Declared the birth of his son Orazio on 6 January 1863 and signed. His wife is Nicolina Caratozzolo. Taken, on the two names together, to be the father of Rocco Arlotta (b. 1878).",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rorazio-arlotta-2@",
+    "name": "Orazio Arlotta",
+    "slug": "orazio-arlotta-1863",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rrocco-arlotta@",
+    "name": "Rocco Arlotta",
+    "slug": "rocco-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arlotta@",
+    "name": "Orazio Arlotta",
+    "slug": "orazio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rantonio-costa@",
   "slug": "antonio-costa",
   "name": "Antonio Costa",
@@ -44219,6 +44348,58 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 6
+ },
+ {
+  "id": "@Rantonio-donato@",
+  "slug": "antonio-donato",
+  "name": "Antonio Donato",
+  "key": "Antonio Donato (b. 1816, of Candeloro Donato and Giovanna Vita)",
+  "given": "Antonio",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1816,
+  "died": null,
+  "bornText": "22 August 1816",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "22 August 1816",
+    "year": 1816,
+    "place": "Scilla",
+    "text": "22 August 1816"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1816 atto 150 (an_ua2002801, image 78, read at the image)"
+  ],
+  "registerNote": "A BROTHER OF CARMINE DONATO. His father, a marinaro, declared him; the mother is given forty-one. A second given name, beginning «Clemen», is partly under ink. Not the line of Michele Donato.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-3@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1827",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rantonio-fichera@",
@@ -44721,7 +44902,7 @@
   "sources": [],
   "registerSources": [
    "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207",
-   "Nati 1818 atto 129)",
+   "Nati 1817 atto 129)",
    "Matrimoni 1845, atto 31"
   ],
   "registerNote": "THE OLDEST DONATO, and now dated. A sailor, like his son and his grandson. He was alive when his son Michele married in August 1845 -- «FIGLIO DI Candeloro Donato», not «del fu» -- and alive the year before too: his son Domenico's marriage bundle of July 1844 runs to FIVE FOGLI and contains no death certificate for either father, which this series required when a parent had died. HE IS WHERE THE SCILLA LINE STOPS. His own marriage, and any birth of his own, fall before 1816 when Scilla's civil registration begins, and his son Michele was born at MESSINA about 1814 where registration does not begin until 1820. Everything earlier is a parish record.",
@@ -44809,6 +44990,74 @@
   "photos": [],
   "parents": [],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rcandeloro-donato-3@",
+  "slug": "candeloro-donato-1827",
+  "name": "Candeloro Donato",
+  "key": "Candeloro Donato (husband of Giovanna Vita)",
+  "given": "Candeloro",
+  "surname": "Donato",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before November 1827",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Scilla",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before November 1827"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "marinaro (sailor)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1816 atto 150 (an_ua2002801, image 78, read at the image)",
+   "Scilla, Matrimoni 1827 atto 22"
+  ],
+  "registerNote": "A SECOND CANDELORO DONATO AT SCILLA, NOT MICHELE'S GRANDFATHER: this one's wife is Giovanna Vita and he was dead by November 1827, when his son Carmine married, while the husband of Santa Paladino was living in 1844. Both men are in the births of 1816.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rcarmine-donato@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonio-donato@",
+    "name": "Antonio Donato",
+    "slug": "antonio-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -45485,6 +45734,58 @@
   "ancGen": null
  },
  {
+  "id": "@Rcarmine-donato-2@",
+  "slug": "carmine-donato-1863",
+  "name": "Carmine Donato",
+  "key": "Carmine Donato (b. 1863, of Domenicantonio)",
+  "given": "Carmine",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1863,
+  "died": null,
+  "bornText": "9 April 1863",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "9 April 1863",
+    "year": 1863,
+    "place": "Scilla",
+    "text": "9 April 1863"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 85 (an_ua2002937, image 46, read at the image)"
+  ],
+  "registerNote": "His mother, Giuseppa De Girolamo, is given twenty-seven.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rdomenicantonio-donato@",
+    "name": "Domenicantonio Donato",
+    "slug": "domenicantonio-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rcarmine-donato@",
   "slug": "carmine-donato",
   "name": "Carmine Donato",
@@ -45519,7 +45820,15 @@
   "registerNote": "A DONATO WHO IS NOT MICHELE'S LINE, so far as anything shows: son of the LATE Candeloro Donato and Giovanna Vita, whereas Michele Donato's grandfather Candeloro (b. c. 1783, wife Marta Paladino) was alive in 1844-45. Married Nunziata Sofi (26, born at Scilla, daughter of the late Domenico Sofi and Angela Longordo) on 30 November 1827; the celebration witnesses were D. Rocco Chilinge? and Gennaro Sofi. His sister Candida (daughter of the late Candeloro Donato and Giovanna Vita) married Domenico Vita on 15 September 1834 (Matrimoni 1834 atto 28, not read here). Not in the family tree.",
   "registerGen": "—",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-3@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1827",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rcarmela-donato@",
@@ -48026,6 +48335,20 @@
     "slug": "domenico-arena-1827",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rorazio-arena-3@",
+    "name": "Orazio Arena",
+    "slug": "orazio-arena-1816",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-arena-2@",
+    "name": "Giovanni Arena",
+    "slug": "giovanni-arena-1817",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -48389,6 +48712,58 @@
   "ancGen": null
  },
  {
+  "id": "@Rdomenicantonio-donato@",
+  "slug": "domenicantonio-donato",
+  "name": "Domenicantonio Donato",
+  "key": "Domenicantonio Donato (b. c. 1831, of Carmine)",
+  "given": "Domenicantonio",
+  "surname": "Donato",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1831,
+  "died": null,
+  "bornText": "c. 1831",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1831",
+    "year": 1831,
+    "place": "Scilla",
+    "text": "c. 1831"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "marinaro (sailor)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 85 (an_ua2002937, image 46, read at the image)"
+  ],
+  "registerNote": "The act calls him son of Carmine; which Carmine Donato is not proven, though one born about 1805 (son of Candeloro Donato and Giovanna Vita) is of an age to be his father. His wife is Giuseppa De Girolamo.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rcarmine-donato-2@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato-1863",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rdomenico-arena-3@",
   "slug": "domenico-arena-1827",
   "name": "Domenico Arena",
@@ -48420,7 +48795,7 @@
   "registerSources": [
    "Scilla, Nati 1827 atto 42, read in the original (image 24)"
   ],
-  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE, the fifth child found for them. Filippo is 33, a marinaro; the mother's age reads 34?. The witnesses are Camillo Furfari, 34, and Domenico Merito?, 22, a soapmaker. He is named for no one in Filippo's line that is known; DO NOT CONFUSE HIM with the Domenico Arena who married Teresa Polistina in 1838 (a son of Orazio Arena b. c. 1751) or with the Domenico Arena of 1853.",
+  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE, the seventh child found for them (counting Orazio of 1816 and Giovanni of 1817, found on 29 November 2026). Filippo is 33, a marinaro; the mother's age reads 34?. The witnesses are Camillo Furfari, 34, and Domenico Merito?, 22, a soapmaker. He is named for no one in Filippo's line that is known; DO NOT CONFUSE HIM with the Domenico Arena who married Teresa Polistina in 1838 (a son of Orazio Arena b. c. 1751) or with the Domenico Arena of 1853.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -49826,6 +50201,20 @@
     "id": "@Rdomenico-arena-3@",
     "name": "Domenico Arena",
     "slug": "domenico-arena-1827",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arena-3@",
+    "name": "Orazio Arena",
+    "slug": "orazio-arena-1816",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-arena-2@",
+    "name": "Giovanni Arena",
+    "slug": "giovanni-arena-1817",
     "living": false,
     "via": "read"
    }
@@ -53118,6 +53507,117 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiovanna-polistina@",
+  "slug": "giovanna-polistina",
+  "name": "Giovanna Polistina",
+  "key": "Giovanna Polistina (b. 1863, of Raffaele and Teresa Donato)",
+  "given": "Giovanna",
+  "surname": "Polistina",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1863,
+  "died": null,
+  "bornText": "16 July 1863",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "16 July 1863",
+    "year": 1863,
+    "place": "Scilla",
+    "text": "16 July 1863"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 166 (an_ua2002937, image 87, read at the image)"
+  ],
+  "registerNote": "Her mother is written Teresa Donato and given thirty-seven. Which Teresa Donato she is has not been settled, so no parent link is drawn to her.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rraffaele-polistina-2@",
+    "name": "Raffaele Polistina",
+    "slug": "raffaele-polistina-1820",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgiovanni-arena-2@",
+  "slug": "giovanni-arena-1817",
+  "name": "Giovanni Arena",
+  "key": "Giovanni Arena (b. 1817, of Filippo and Domenica Costa)",
+  "given": "Giovanni",
+  "surname": "Arena",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1817,
+  "died": null,
+  "bornText": "13 November 1817",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "13 November 1817",
+    "year": 1817,
+    "place": "Scilla",
+    "text": "13 November 1817"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1817 atto 131 (an_ua2002803, image 82, read at the image)"
+  ],
+  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE. Filippo, twenty-four, pescatore, declared him and signed; the mother, «Domenica di Costa», is given twenty-six; the witnesses are Orazio Arena, fifty-six, marinaro, and Giuseppe Arena, twenty-two, marinaro, very probably the grandfather and an uncle. Another son was named Giovanni in October 1821, so this one had probably died by then; no death act has been read. Two different people from the family tree's Giovanni Arena, born in 1870 to Francesco Antonio Arena and Serafina Arlotta.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rfilippo-arena@",
+    "name": "Filippo Arena",
+    "slug": "filippo-arena",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-costa@",
+    "name": "Domenica Costa",
+    "slug": "domenica-costa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiovanni-arena@",
   "slug": "giovanni-arena-1821",
   "name": "Giovanni Arena",
@@ -53149,7 +53649,7 @@
   "registerSources": [
    "Scilla, Nati 1821 atto 125, read in the original (image 72)"
   ],
-  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE, born two years after Francesco Antonio (act 186 of 1819). «Filippo Arena, di anni ventisei, marinaro» declares him; the mother is written «Domenica di Costa», her age either 27 or 17 at 1700 pixels (27 fits her baptism of 1787 less well than 34 would; the ages are approximations). The witnesses are a notary, Giuseppe Melidoni?, 51, and a merchant, Antonino Zagari, 50. His death is not known. A NAMESAKE, NOT THE GIOVANNI ARENA OF THE TREE (two different people): that man was born in 1870, a son of Francesco Antonio Arena and Serafina Arlotta, so he is this boy's nephew and is probably named for him.",
+  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE, born two years after Francesco Antonio (act 186 of 1819). «Filippo Arena, di anni ventisei, marinaro» declares him; the mother is written «Domenica di Costa», her age either 27 or 17 at 1700 pixels (27 fits her baptism of 1787 less well than 34 would; the ages are approximations). The witnesses are a notary, Giuseppe Melidoni?, 51, and a merchant, Antonino Zagari, 50. His death is not known. A NAMESAKE, NOT THE GIOVANNI ARENA OF THE TREE (two different people): that man was born in 1870, a son of Francesco Antonio Arena and Serafina Arlotta, so he is this boy's nephew and is probably named for him. UPDATE 29 NOVEMBER 2026: an earlier son of the same name was born on 13 November 1817 (Nati 1817 atto 131); the name given again suggests, and no death act read here shows, that the first had died.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -53284,6 +53784,58 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 7
+ },
+ {
+  "id": "@Rgiovanni-arlotta-2@",
+  "slug": "giovanni-arlotta-1863",
+  "name": "Giovanni Arlotta",
+  "key": "Giovanni Arlotta (b. 1863, of Giuseppe Antonio and Annunziata Pizzarello)",
+  "given": "Giovanni",
+  "surname": "Arlotta",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1863,
+  "died": null,
+  "bornText": "16 April 1863",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "16 April 1863",
+    "year": 1863,
+    "place": "Scilla",
+    "text": "16 April 1863"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 91 (an_ua2002937, image 49, read at the image)"
+  ],
+  "registerNote": "A nephew of Serafina Arlotta, on the identification of his father: the act names Giuseppe Arlotta, son of Giovanni, twenty-seven, marinaro. The mother's age reads eighteen.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-antonio-arlotta@",
+    "name": "Giuseppe Antonio Arlotta",
+    "slug": "giuseppe-antonio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rgiovanni-costa@",
@@ -54969,7 +55521,7 @@
   "key": "Giuseppe Antonio Arlotta",
   "given": "Giuseppe",
   "surname": "Arlotta",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": null,
@@ -55002,7 +55554,7 @@
   "registerSources": [
    "Antenati name index, Scilla, atto di morte 2 June 1918"
   ],
-  "registerNote": "A THIRD CHILD OF GIOVANNI ARLOTTA AND MARIA COSTA, husband of ANGELA NUNZIATA PIZZARELLO. Serafina Arlotta was an only child in this archive until today; she now has three documented siblings.",
+  "registerNote": "A THIRD CHILD OF GIOVANNI ARLOTTA AND MARIA COSTA, husband of ANGELA NUNZIATA PIZZARELLO. Serafina Arlotta was an only child in this archive until today; she now has three documented siblings. UPDATE 29 NOVEMBER 2026: on 16 April 1863 Giuseppe Arlotta, son of Giovanni, twenty-seven, marinaro, declared a son Giovanni born that day to Annunziata Pizzarello (Scilla Nati 1863 atto 91, an_ua2002937, image 49), taken to be this couple. The age gives about 1836.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -55021,7 +55573,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rgiovanni-arlotta-2@",
+    "name": "Giovanni Arlotta",
+    "slug": "giovanni-arlotta-1863",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -58548,6 +59108,58 @@
   "ancGen": null
  },
  {
+  "id": "@Rluigi-polistina@",
+  "slug": "luigi-polistina",
+  "name": "Luigi Polistina",
+  "key": "Luigi Polistina (father of Raffaele)",
+  "given": "Luigi",
+  "surname": "Polistina",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Scilla",
+    "text": ""
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 166 (an_ua2002937, image 87, read at the image)"
+  ],
+  "registerNote": "Named as the father of Raffaele Polistina in 1863; the act does not say whether he was living. A Leonardo Polistina, son of Luigi, thirty-eight, married to Maria Famà, declared a son Francesco on 22 October 1863 (atto 228, image 118): probably Raffaele's brother, not proven.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rraffaele-polistina-2@",
+    "name": "Raffaele Polistina",
+    "slug": "raffaele-polistina-1820",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rmarco-nicotra@",
   "slug": "marco-nicotra",
   "name": "Marco Nicotra",
@@ -61707,13 +62319,13 @@
   "sources": [],
   "registerSources": [
    "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207",
-   "Nati 1818 atto 129)",
+   "Nati 1817 atto 129)",
    "Matrimoni 1844, Tavola entry 17",
    "Scilla, Matrimoni 1816, atto 20 (an_ua2002512, images 23-24, read at the image)",
    "Scilla, Morti 1873 atto 163 (an_ua16601185, images 32-33, read by a delegated reader)",
    "Scilla, Matrimoni processetti 1816 (an_ua2093354, image 269)"
   ],
-  "registerNote": "Nunziata Sofi's mother. Not in the family tree. HER NAME IS CONFIRMED TWICE, by her daughter's birth act of 1818 and by the 1844 Tavola independently, which is why the Tavola's reading of the OTHER mother in the same entry is a question rather than a verdict -- see [[Marta Paladino]]. NOTE A COINCIDENCE, NOT A JOIN: the Michele Donato of act 31 of 1845 married an ANGELA DE AMICO. De Amico is common at Scilla and nothing yet connects the two women. 17 NOV 2026 -- HER PARENTS AND HER MARRIAGE: married Pasquale Sofi at Scilla on 29 August 1816 (promise; Matrimoni 1816 atto 20), aged TWENTY-FIVE, a filatrice, the eldest daughter of the late Rocco d'Amico (died at Pistone in Sicily, 2 December 1808, the act says, quoting the death act of that comune) and of Angela di Tuzzo, fifty. Her age here (25 in 1816) and in 1818 (25) is the same number twice: one of the two is loose. The Michele Donato who married an ANGELA DE AMICO in 1845 is still only a coincidence of surnames. UPDATE 18 NOVEMBER 2026, HER DEATH: Scilla Morti 1873 atto 163 (read by a delegated reader at the image, the day and month partly read): «dei furono Rocco e Mariangela Tuzzo?, vedova di Sofi Pasquale, ottantasette circa», a filatrice, died in November 1873, four months after her husband. Her mother is written Mariangela Tuzzo here and Angela di Tuzzo in the 1816 promise: the same name in two hands.",
+  "registerNote": "Nunziata Sofi's mother. Not in the family tree. HER NAME IS CONFIRMED TWICE, by her daughter's birth act of 1817 and by the 1844 Tavola independently, and the OTHER mother in that Tavola entry is read as Santa Paladino -- see [[Marta Paladino]]. NOTE A COINCIDENCE, NOT A JOIN: the Michele Donato of act 31 of 1845 married an ANGELA DE AMICO. De Amico is common at Scilla and nothing yet connects the two women. 17 NOV 2026 -- HER PARENTS AND HER MARRIAGE: married Pasquale Sofi at Scilla on 29 August 1816 (promise; Matrimoni 1816 atto 20), aged TWENTY-FIVE, a filatrice, the eldest daughter of the late Rocco d'Amico (died at Pistone in Sicily, 2 December 1808, the act says, quoting the death act of that comune) and of Angela di Tuzzo, fifty. Her age here (25 in 1816) and in November 1817 (25) is the same number in two years: one of the two is loose. The Michele Donato who married an ANGELA DE AMICO in 1845 is still only a coincidence of surnames. UPDATE 18 NOVEMBER 2026, HER DEATH: Scilla Morti 1873 atto 163 (read by a delegated reader at the image, the day and month partly read): «dei furono Rocco e Mariangela Tuzzo?, vedova di Sofi Pasquale, ottantasette circa», a filatrice, died in November 1873, four months after her husband. Her mother is written Mariangela Tuzzo here and Angela di Tuzzo in the 1816 promise: the same name in two hands.",
   "registerGen": "7",
   "photos": [],
   "parents": [
@@ -62397,11 +63009,11 @@
   "sources": [],
   "registerSources": [
    "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207",
-   "Nati 1818 atto 129)",
+   "Nati 1817 atto 129)",
    "Matrimoni 1844, Tavola entry 17",
    "Matrimoni 1845, atto 31"
   ],
-  "registerNote": "CANDELORO DONATO'S WIFE. HER GIVEN NAME IS IN DISPUTE AND THE DISPUTE IS WORTH KEEPING. Her son's birth act of 18 December 1816, written while she was in the next room, reads «e da MAR-TA PALADINO, di anni trenta, sua moglie legittima» -- the name broken across a line, and the second line beginning plainly «ta». The 1844 marriage Tavola calls her «Paladino MARIA». The act is contemporaneous and primary and the Tavola is an index made up at the year's end, and THIS VERY INDEX SERIES HAS ALREADY BEEN CAUGHT GIVING A MOTHER THE WRONG NAME -- the 1854 Tavola calls Serafina Arlotta «Rosa», and that error briefly made a brother into a cousin. Against that: the same 1844 Tavola gets the OTHER mother in the same entry exactly right, «de Amico Maria», as her own daughter's birth act confirms. So the index is not uniformly careless. MARTA is published here because the act says it; MARIA is recorded because the index says it. Another child of Candeloro in the Scilla births of 1810-1830 would settle it. UPDATE 18 NOVEMBER 2026, A CORRECTION OF THE READING ABOVE: re-zoomed at the image, act 207 of Nati 1816 (an_ua2002801, image 108) reads «e da SANTA Paladino, d'anni trenta, sua Moglie Legittima, Uno Maschio» with the name whole on one line and the capital a large looped S, so the «MAR-TA broken across a line» reading is withdrawn. Santa is now the reading of the 1816 act itself and of the indexes of 1818, 1823 and 1824 and the 1823 act; Maria and Marta are the 1844 Tavola's and the earlier reading's. The row keeps the name Marta Paladino until the name is changed for every page that links to it, which is a decision, not a correction. UPDATE 22 NOVEMBER 2026, THE 1844 TAVOLA IS ALSO SANTA: the Matrimoni 1844 Tavola (an_ua2002588, image 50, entry 17) was zoomed again at the image and reads «Candeloro e Paladino Santa» for the groom’s parents, with the bride’s «Pasquale e De Amico Maria» below, so the earlier statement above that the Tavola calls her «Maria» was a misreading of that line and is withdrawn. Every reading at the image now agrees on Santa: the act of 1816, the acts of 1818 (atto 62) and 1823, the indexes of 1818, 1823 and 1824, and the Tavola of 1844. Only the first reading of the 1816 act, now withdrawn, ever read Marta. The row still carries the name Marta Paladino until David decides to rename it for every page that links to it.",
+  "registerNote": "CANDELORO DONATO'S WIFE. EVERY DOCUMENT READ AT THE IMAGE FOR HER GIVEN NAME GIVES SANTA: the register's own act of her son Domenico's birth (Scilla Nati 1816 atto 207, an_ua2002801, image 108, «e da Santa Paladino, d'anni trenta, sua Moglie Legittima»); the copy of that act in the 1844 marriage bundle (an_ua2002480, image 1195), where the name is broken over a line, «San-ta»; the act of 1818 (atto 62) and the act of 1823 (atto 58, first letter doubtful); the annual indexes of 1818, 1823 and 1824; and the 1844 marriage Tavola (an_ua2002588, image 50, entry 17). This archive first published her as Maria and then as Marta, from misreadings of the Tavola and of the 1844 copy; both are withdrawn. Her page is still headed Marta Paladino until a decision is made to rename it, since every link to her points there.",
   "registerGen": "7",
   "photos": [],
   "parents": [],
@@ -62672,6 +63284,65 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rnicolina-caratozzolo@",
+  "slug": "nicolina-caratozzolo",
+  "name": "Nicolina Caratozzolo",
+  "key": "Nicolina Caratozzolo",
+  "given": "Nicolina",
+  "surname": "Caratozzolo",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1840,
+  "died": null,
+  "bornText": "c. 1840",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1840",
+    "year": 1840,
+    "place": "Scilla",
+    "text": "c. 1840"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 4 (an_ua2002937, image 5, read at the image)"
+  ],
+  "registerNote": "Wife of Antonio Arlotta, son of Orazio; the American record of Rocco Arlotta writes the surname Caratozzola.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rrocco-arlotta@",
+    "name": "Rocco Arlotta",
+    "slug": "rocco-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arlotta@",
+    "name": "Orazio Arlotta",
+    "slug": "orazio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -62988,6 +63659,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rorazio-arena-3@",
+  "slug": "orazio-arena-1816",
+  "name": "Orazio Arena",
+  "key": "Orazio Arena (b. 1816, of Filippo and Domenica Costa)",
+  "given": "Orazio",
+  "surname": "Arena",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1816,
+  "died": null,
+  "bornText": "24 July 1816",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "24 July 1816",
+    "year": 1816,
+    "place": "Scilla",
+    "text": "24 July 1816"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1816 atto 133 (an_ua2002801, image 69, read at the image)"
+  ],
+  "registerNote": "A SON OF FILIPPO ARENA AND DOMENICA COSTA NOT IN THE TREE, and the earliest of their children found: born eight months after the marriage of November 1815. Filippo, twenty-three, marinaro, declared him and signed; the mother, «Domenica Costa», is given twenty-five; the witnesses are Orazio Arena, fifty-eight, and Domenico Arena, fifty-five, both marinari, the first very probably the child's grandfather. No death or marriage for him has been read. Two different people from the family tree's Orazio Arena: this is NOT the Orazio Arena born in 1821 to Giuseppe Arena, and nothing read joins him to the husband of Giovanna Zirilli.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rfilippo-arena@",
+    "name": "Filippo Arena",
+    "slug": "filippo-arena",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-costa@",
+    "name": "Domenica Costa",
+    "slug": "domenica-costa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rorazio-arena@",
   "slug": "orazio-arena-1751",
   "name": "Orazio Arena",
@@ -63142,6 +63872,125 @@
     "id": "@Rdomenico-arena-4@",
     "name": "Domenico Arena",
     "slug": "domenico-arena-1923",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rorazio-arlotta@",
+  "slug": "orazio-arlotta",
+  "name": "Orazio Arlotta",
+  "key": "Orazio Arlotta (b. 1863)",
+  "given": "Orazio",
+  "surname": "Arlotta",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1863,
+  "died": null,
+  "bornText": "5 January 1863",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "5 January 1863",
+    "year": 1863,
+    "place": "Scilla",
+    "text": "5 January 1863"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 4 (an_ua2002937, image 5, read at the image)"
+  ],
+  "registerNote": "Named for his father's late father. No death or marriage for him has been looked for.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rantonio-arlotta@",
+    "name": "Antonio Arlotta",
+    "slug": "antonio-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rnicolina-caratozzolo@",
+    "name": "Nicolina Caratozzolo",
+    "slug": "nicolina-caratozzolo",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rorazio-arlotta-2@",
+  "slug": "orazio-arlotta-1863",
+  "name": "Orazio Arlotta",
+  "key": "Orazio Arlotta (d. before 1863)",
+  "given": "Orazio",
+  "surname": "Arlotta",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before January 1863",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Scilla",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before January 1863"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 4 (an_ua2002937, image 5, read at the image)"
+  ],
+  "registerNote": "Named only as the late father of Antonio Arlotta. Which Arlotta household he belongs to has not been traced.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rantonio-arlotta@",
+    "name": "Antonio Arlotta",
+    "slug": "antonio-arlotta",
     "living": false,
     "via": "read"
    }
@@ -63909,12 +64758,12 @@
   "sources": [],
   "registerSources": [
    "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207",
-   "Nati 1818 atto 129)",
+   "Nati 1817 atto 129)",
    "Scilla, Matrimoni 1816, atto 20 (an_ua2002512, images 23-24, read at the image)",
    "Scilla, Morti 1873 atto 89 (an_ua16601185, image 19, read at the image)",
    "Scilla, Matrimoni processetti 1816 (an_ua2093354, image 268)"
   ],
-  "registerNote": "NUNZIATA SOFI'S FATHER, and a sailor like the Donato men he married into. Alive in July 1844: his daughter's marriage bundle holds no death certificate for him. Not in the family tree. 17 NOV 2026 -- HIS MARRIAGE AND HIS PARENTS. Scilla Matrimoni 1816 atto 20: on 29 August 1816 PASQUALE SOFI, marinaro, eldest son of ROCCO SOFI (62, also a marinaro) and NUNZIA GALLI (56), both present and consenting, promises marriage to MARIA D'AMICO (25, a filatrice), eldest daughter of the late Rocco d'Amico, who died at Pistone in Sicily on 2 December 1808, and of Angela di Tuzzo (50; the surname reading is uncertain); publications 18 and 25 August; the groom signs «Pascale Sofi»; the foot note says they were married by the parish priest of Scilla in early September 1816 (the day word is doubtful). His age is overwritten in the act and reads thirty, against thirty-eight in 1818 and the forty-three or forty-four of 1827-34: ages in these acts are loose. Nothing here says he is or is not the Pasquale Sofi of the tree. UPDATE 18 NOVEMBER 2026, HIS DEATH: Scilla Morti 1873 atto 89 (read at the image): «PASQUALE SOFI, dei furono Rocco ed Annunziata D'Pasquale (the surname is doubtful), marito di Maria D'Amico», about eighty-seven, a PESCATORE, died at 7 a.m. on 3 July 1873 in his own house in the rione Acquagrande, declared by two bidelli. His age is the act's and agrees with the 1816-27 acts only loosely (about 83 by the 1827 birth act); the mother is written Annunziata here and Nunzia Galli in his 1816 marriage promise, so the act's second name is not relied on.",
+  "registerNote": "NUNZIATA SOFI'S FATHER, and a sailor like the Donato men he married into. Alive in July 1844: his daughter's marriage bundle holds no death certificate for him. Not in the family tree. 17 NOV 2026 -- HIS MARRIAGE AND HIS PARENTS. Scilla Matrimoni 1816 atto 20: on 29 August 1816 PASQUALE SOFI, marinaro, eldest son of ROCCO SOFI (62, also a marinaro) and NUNZIA GALLI (56), both present and consenting, promises marriage to MARIA D'AMICO (25, a filatrice), eldest daughter of the late Rocco d'Amico, who died at Pistone in Sicily on 2 December 1808, and of Angela di Tuzzo (50; the surname reading is uncertain); publications 18 and 25 August; the groom signs «Pascale Sofi»; the foot note says they were married by the parish priest of Scilla in early September 1816 (the day word is doubtful). His age is overwritten in the act and reads thirty, against twenty-eight in 1817 and the forty-three or forty-four of 1827-34: ages in these acts are loose. Nothing here says he is or is not the Pasquale Sofi of the tree. UPDATE 18 NOVEMBER 2026, HIS DEATH: Scilla Morti 1873 atto 89 (read at the image): «PASQUALE SOFI, dei furono Rocco ed Annunziata D'Pasquale (the surname is doubtful), marito di Maria D'Amico», about eighty-seven, a PESCATORE, died at 7 a.m. on 3 July 1873 in his own house in the rione Acquagrande, declared by two bidelli. His age is the act's and agrees with the 1816-27 acts only loosely (about 83 by the 1827 birth act); the mother is written Annunziata here and Nunzia Galli in his 1816 marriage promise, so the act's second name is not relied on.",
   "registerGen": "7",
   "photos": [],
   "parents": [
@@ -64705,6 +65554,67 @@
   "ancGen": null
  },
  {
+  "id": "@Rraffaele-polistina-2@",
+  "slug": "raffaele-polistina-1820",
+  "name": "Raffaele Polistina",
+  "key": "Raffaele Polistina (b. c. 1820, of Luigi)",
+  "given": "Raffaele",
+  "surname": "Polistina",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1820,
+  "died": null,
+  "bornText": "c. 1820",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1820",
+    "year": 1820,
+    "place": "Scilla",
+    "text": "c. 1820"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "marinaro (sailor)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1863 atto 166 (an_ua2002937, image 87, read at the image)",
+   "Scilla, Matrimoni 1882 atto 48"
+  ],
+  "registerNote": "Husband of Teresa Donato, and so one of the Donato and Polistina marriages: their son Luigi Carmelo married Nunziata Matra in 1882. The birth of their daughter Giovanna in 1863 names his father, Luigi. NOT the Raffaele Polistina who was dead by 1821.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rluigi-polistina@",
+    "name": "Luigi Polistina",
+    "slug": "luigi-polistina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rgiovanna-polistina@",
+    "name": "Giovanna Polistina",
+    "slug": "giovanna-polistina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rrocco-arlotta@",
   "slug": "rocco-arlotta",
   "name": "Rocco Arlotta",
@@ -64735,12 +65645,28 @@
   "sources": [],
   "registerSources": [
    "FindMyPast, United States Marriages",
-   "US census 1900"
+   "US census 1900",
+   "Scilla, Nati 1863 atto 4 (an_ua2002937, image 5)"
   ],
-  "registerNote": "THE ARLOTTA IN ROCCO ARENA'S HOUSEHOLD in the Manhattan census of June 1900, now identified: he married ANTONIETTA TAVANI in Manhattan on 4 June that same month. His father was ANTONIO Arlotta -- NOT the Giovanni Arlotta who was Serafina's father -- so he is not her nephew; a cousin is likelier and is untested. He stayed in New York: a Rocco Arlotta baptises children at Our Lady of Loretto, the Arena's own parish, in 1905 and 1908. NOT IN THE FAMILY TREE.",
+  "registerNote": "THE ARLOTTA IN ROCCO ARENA'S HOUSEHOLD in the Manhattan census of June 1900, now identified: he married ANTONIETTA TAVANI in Manhattan on 4 June that same month. His father was ANTONIO Arlotta -- NOT the Giovanni Arlotta who was Serafina's father -- so he is not her nephew; a cousin is likelier and is untested. He stayed in New York: a Rocco Arlotta baptises children at Our Lady of Loretto, the Arena's own parish, in 1905 and 1908. NOT IN THE FAMILY TREE. UPDATE 29 NOVEMBER 2026: a Scilla birth act of 6 January 1863 (Nati 1863 atto 4) names a couple Antonio Arlotta, twenty-three, son of the late Orazio, and Nicolina Caratozzolo, twenty-three. The two names together match the parents the American record gives Rocco (his mother written Caratozzola there), so they are taken to be his parents, fifteen years before his birth; no act of Rocco's own birth has been read.",
   "registerGen": "5",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rantonio-arlotta@",
+    "name": "Antonio Arlotta",
+    "slug": "antonio-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rnicolina-caratozzolo@",
+    "name": "Nicolina Caratozzolo",
+    "slug": "nicolina-caratozzolo",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -64942,9 +65868,10 @@
   "trade": "marinaro (sailor)",
   "sources": [],
   "registerSources": [
-   "Scilla, Matrimoni 1816, atto 20 (an_ua2002512, images 23-24, read at the image)"
+   "Scilla, Matrimoni 1816, atto 20 (an_ua2002512, images 23-24, read at the image)",
+   "Scilla, Nati 1817 atto 129 (an_ua2002803, image 81)"
   ],
-  "registerNote": "PASQUALE SOFI'S FATHER, alive and present in August 1816, a sailor like his son. Not in the family tree. His wife is Nunzia Galli.",
+  "registerNote": "PASQUALE SOFI'S FATHER, alive and present in August 1816, a sailor like his son. Not in the family tree. His wife is Nunzia Galli. UPDATE 29 NOVEMBER 2026: he is a witness, aged sixty-three, to his granddaughter Nunziata's birth on 12 November 1817 (Scilla Nati 1817 atto 129), so he was alive then.",
   "registerGen": "8",
   "photos": [],
   "parents": [],
@@ -72017,7 +72944,7 @@
   "registerSources": [
    "Scilla, Nati 1824, annual index (an_ua2002823, image 16)"
   ],
-  "registerNote": "A SISTER OF DOMENICO DONATO FROM THE INDEX ALONE: Teresa, born at Scilla about 22 October 1824 to Candeloro Donato and a Paladino wife (written Santa), the last child of the couple so far found. THE MOTHER'S FIRST NAME IS STILL THREE WAYS: «Mar-ta» in Domenico's own birth act of 1816, «Maria» in the 1844 marriage Tavola, and «Santa» as the annual indexes of 1818, 1823 and 1824 and the 1823 act itself seem to read it (a cursive M and a cursive S are close in these hands); the act of 1823 (atto 58), read at the image, is written «Santa Paladino» with the first letter doubtful, and her age is thirty-eight. TWO DIFFERENT PEOPLE from the tree's Teresa Donato (no dates), who has no parents in the tree. Held as an index reading until the act is opened.",
+  "registerNote": "A SISTER OF DOMENICO DONATO FROM THE INDEX ALONE: Teresa, born at Scilla about 22 October 1824 to Candeloro Donato and a Paladino wife (written Santa), the last child of the couple so far found. THE MOTHER'S FIRST NAME IS STILL THREE WAYS: «Mar-ta» in Domenico's own birth act of 1816, «Maria» in the 1844 marriage Tavola, and «Santa» as the annual indexes of 1818, 1823 and 1824 and the 1823 act itself seem to read it (a cursive M and a cursive S are close in these hands); the act of 1823 (atto 58), read at the image, is written «Santa Paladino» with the first letter doubtful, and her age is thirty-eight. TWO DIFFERENT PEOPLE from the tree's Teresa Donato (no dates), who has no parents in the tree. Held as an index reading until the act is opened. UPDATE 29 NOVEMBER 2026: a Teresa Donato, thirty-seven in July 1863, was then the wife of Raffaele Polistina (Nati 1863 atto 166). That age gives about 1826, two years from this one, and nothing read joins the two women.",
   "registerGen": "6",
   "photos": [],
   "parents": [

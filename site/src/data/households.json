@@ -1335,6 +1335,20 @@
     "slug": "domenico-arena-1827",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rorazio-arena-3@",
+    "name": "Orazio Arena",
+    "slug": "orazio-arena-1816",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-arena-2@",
+    "name": "Giovanni Arena",
+    "slug": "giovanni-arena-1817",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -1624,6 +1638,20 @@
     "id": "@Rdomenico-arena-3@",
     "name": "Domenico Arena",
     "slug": "domenico-arena-1827",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arena-3@",
+    "name": "Orazio Arena",
+    "slug": "orazio-arena-1816",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-arena-2@",
+    "name": "Giovanni Arena",
+    "slug": "giovanni-arena-1817",
     "living": false,
     "via": "read"
    }
@@ -3313,6 +3341,23 @@
   "born": 1820
  },
  {
+  "name": "Raffaele Polistina",
+  "head": "raffaele-polistina-1820",
+  "headId": "@Rraffaele-polistina-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanna-polistina@",
+    "name": "Giovanna Polistina",
+    "slug": "giovanna-polistina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1820
+ },
+ {
   "name": "Orazio Arena & Giovana Zirilli",
   "head": "orazio-arena",
   "headId": "@I371@",
@@ -4111,6 +4156,23 @@
   "born": 1830
  },
  {
+  "name": "Domenicantonio Donato",
+  "head": "domenicantonio-donato",
+  "headId": "@Rdomenicantonio-donato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcarmine-donato-2@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato-1863",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1831
+ },
+ {
   "name": "Maria Sciacca",
   "head": "maria-sciacca",
   "headId": "@Rmaria-sciacca@",
@@ -4596,6 +4658,30 @@
   "born": 1839
  },
  {
+  "name": "Antonio Arlotta",
+  "head": "antonio-arlotta",
+  "headId": "@Rantonio-arlotta@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrocco-arlotta@",
+    "name": "Rocco Arlotta",
+    "slug": "rocco-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arlotta@",
+    "name": "Orazio Arlotta",
+    "slug": "orazio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1840
+ },
+ {
   "name": "Antonio Costa",
   "head": "antonio-costa",
   "headId": "@Rantonio-costa@",
@@ -4634,6 +4720,30 @@
    }
   ],
   "place": "Giarre",
+  "born": 1840
+ },
+ {
+  "name": "Nicolina Caratozzolo",
+  "head": "nicolina-caratozzolo",
+  "headId": "@Rnicolina-caratozzolo@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrocco-arlotta@",
+    "name": "Rocco Arlotta",
+    "slug": "rocco-arlotta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazio-arlotta@",
+    "name": "Orazio Arlotta",
+    "slug": "orazio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": 1840
  },
  {
@@ -13308,6 +13418,30 @@
   "born": null
  },
  {
+  "name": "Candeloro Donato",
+  "head": "candeloro-donato-1827",
+  "headId": "@Rcandeloro-donato-3@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcarmine-donato@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonio-donato@",
+    "name": "Antonio Donato",
+    "slug": "antonio-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
   "name": "Carlo Catalano",
   "head": "carlo-catalano",
   "headId": "@Rcarlo-catalano@",
@@ -13885,6 +14019,23 @@
   "born": null
  },
  {
+  "name": "Giuseppe Antonio Arlotta",
+  "head": "giuseppe-antonio-arlotta",
+  "headId": "@Rgiuseppe-antonio-arlotta@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanni-arlotta-2@",
+    "name": "Giovanni Arlotta",
+    "slug": "giovanni-arlotta-1863",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
   "name": "Giuseppe Costa",
   "head": "giuseppe-costa",
   "headId": "@Rgiuseppe-costa@",
@@ -14169,6 +14320,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Luigi Polistina",
+  "head": "luigi-polistina",
+  "headId": "@Rluigi-polistina@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rraffaele-polistina-2@",
+    "name": "Raffaele Polistina",
+    "slug": "raffaele-polistina-1820",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": null
  },
  {
@@ -14487,6 +14655,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Orazio Arlotta",
+  "head": "orazio-arlotta-1863",
+  "headId": "@Rorazio-arlotta-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rantonio-arlotta@",
+    "name": "Antonio Arlotta",
+    "slug": "antonio-arlotta",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": null
  },
  {

@@ -2931,10 +2931,10 @@
  },
  "Arena": {
   "surname": "Arena",
-  "total": 78,
+  "total": 80,
   "groups": [
    {
-    "n": 58,
+    "n": 60,
     "earliest": 1751,
     "latest": 1937,
     "towns": [
@@ -3021,6 +3021,40 @@
       "registerSources": [
        "Scilla, Matrimoni 1838 atto 20",
        "Tavola annuale 1838"
+      ],
+      "living": false,
+      "birthPlace": "Scilla",
+      "comp": 0
+     },
+     {
+      "id": "@Rorazio-arena-3@",
+      "slug": "orazio-arena-1816",
+      "name": "Orazio Arena",
+      "surname": "Arena",
+      "born": 1816,
+      "died": null,
+      "bornText": "24 July 1816",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Scilla, Nati 1816 atto 133 (an_ua2002801, image 69, read at the image)"
+      ],
+      "living": false,
+      "birthPlace": "Scilla",
+      "comp": 0
+     },
+     {
+      "id": "@Rgiovanni-arena-2@",
+      "slug": "giovanni-arena-1817",
+      "name": "Giovanni Arena",
+      "surname": "Arena",
+      "born": 1817,
+      "died": null,
+      "bornText": "13 November 1817",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Scilla, Nati 1817 atto 131 (an_ua2002803, image 82, read at the image)"
       ],
       "living": false,
       "birthPlace": "Scilla",

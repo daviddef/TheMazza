@@ -1,13 +1,13 @@
 {
- "individuals": 984,
- "kept": 733,
+ "individuals": 998,
+ "kept": 748,
  "living": 220,
  "living_policy": "omit",
  "undated_dropped": 53,
- "birth_year_estimated": 320,
- "death_year_estimated": 531,
- "placed_from_relative": 50,
- "dropped_unplaced": 18,
+ "birth_year_estimated": 323,
+ "death_year_estimated": 545,
+ "placed_from_relative": 51,
+ "dropped_unplaced": 17,
  "unresolved_places": {
   "Italy": 7,
   "Sicily": 2,
@@ -46,12 +46,12 @@
   }
  },
  "people_json": {
-  "in_file": 1116,
+  "in_file": 1130,
   "living_not_read": 132,
-  "not_living_read": 984
+  "not_living_read": 998
  },
  "canvas_extras": {
-  "undrawn_detailed": 27,
+  "undrawn_detailed": 26,
   "undrawn_without_dates_conflict": 8,
   "name_only_cards": 357,
   "living": 132,
@@ -59,9 +59,10 @@
   "placeholders": 33
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 316,
+  "people_coloured_by_a_catalogued_family": 320,
   "catalogue_families_present": [
    "barbuto",
+   "caratozzolo",
    "cassaniti",
    "casuscelli",
    "collia",
@@ -95,7 +96,7 @@
    {
     "name": "Arena",
     "from_catalogue": false,
-    "people": 48
+    "people": 50
    },
    {
     "name": "Prostamo",
@@ -108,14 +109,14 @@
     "people": 37
    },
    {
-    "name": "Polistena",
-    "from_catalogue": true,
-    "people": 30
-   },
-   {
     "name": "Donato",
     "from_catalogue": false,
-    "people": 30
+    "people": 34
+   },
+   {
+    "name": "Polistena",
+    "from_catalogue": true,
+    "people": 33
    }
   ]
  }

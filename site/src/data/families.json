@@ -43,8 +43,8 @@
  },
  {
   "surname": "Arena",
-  "n": 78,
-  "dead": 75,
+  "n": 80,
+  "dead": 77,
   "living": 3,
   "first": 1743,
   "last": 2012,
@@ -69,6 +69,19 @@
   ]
  },
  {
+  "surname": "Donato",
+  "n": 39,
+  "dead": 39,
+  "living": 0,
+  "first": 1783,
+  "last": 1937,
+  "places": [
+   "Scilla",
+   "Scilla, Reggio Calabria",
+   "New York, New York"
+  ]
+ },
+ {
   "surname": "Patane",
   "n": 37,
   "dead": 37,
@@ -79,19 +92,6 @@
    "Piedimonte Etneo",
    "Giarre",
    "Mascali"
-  ]
- },
- {
-  "surname": "Donato",
-  "n": 35,
-  "dead": 35,
-  "living": 0,
-  "first": 1783,
-  "last": 1937,
-  "places": [
-   "Scilla, Reggio Calabria",
-   "Scilla",
-   "New York, New York"
   ]
  },
  {
@@ -143,6 +143,17 @@
   "last": 2000,
   "places": [
    "Scilla, Reggio Calabria"
+  ]
+ },
+ {
+  "surname": "Arlotta",
+  "n": 12,
+  "dead": 12,
+  "living": 0,
+  "first": 1728,
+  "last": 1918,
+  "places": [
+   "Scilla"
   ]
  },
  {
@@ -208,6 +219,17 @@
   ]
  },
  {
+  "surname": "Polistina",
+  "n": 9,
+  "dead": 9,
+  "living": 0,
+  "first": 1800,
+  "last": 1863,
+  "places": [
+   "Scilla"
+  ]
+ },
+ {
   "surname": "Coco",
   "n": 8,
   "dead": 6,
@@ -244,17 +266,6 @@
    "New York, New York",
    "Catanzaro, Calabria",
    "Italy"
-  ]
- },
- {
-  "surname": "Arlotta",
-  "n": 8,
-  "dead": 8,
-  "living": 0,
-  "first": 1728,
-  "last": 1918,
-  "places": [
-   "Scilla"
   ]
  },
  {
@@ -344,17 +355,6 @@
    "Linguaglossa",
    "Piedimonte Etneo",
    "Piedimonte Etneo, Catania, Sicily"
-  ]
- },
- {
-  "surname": "Polistina",
-  "n": 6,
-  "dead": 6,
-  "living": 0,
-  "first": 1800,
-  "last": 1840,
-  "places": [
-   "Scilla"
   ]
  },
  {
@@ -2325,6 +2325,17 @@
   "living": 0,
   "first": 1783,
   "last": 1783,
+  "places": [
+   "Scilla"
+  ]
+ },
+ {
+  "surname": "Caratozzolo",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1840,
+  "last": 1840,
   "places": [
    "Scilla"
   ]
