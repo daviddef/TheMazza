@@ -34123,5 +34123,155 @@
    "Mazza",
    "Pennisi"
   ]
+ },
+ {
+  "key": "src/trove-trove-polistina-and-fasone-notices-7d22d4",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "National Library of Australia, Trove newspapers",
+  "scope": "Newspaper searches for Polistina, Polistena and Polestena limited to Queensland, for Fasone without limit and for Fasone in Queensland in 1926. Notices of 15 and 19 February 1936, 17 August 1948 and 4 September 1926 read at the page image or in the library text, and the Italo-Australian article of 12 March 1932 in the library text. Only the first page of the longer result lists was read.",
+  "result": "FOUND. 1936: the funeral of Natale Fasone leaves from the house of his son-in-law F. Polistina, Sandgate Road, Breakfast Creek, and Mr and Mrs F. Polistina are among the children asked. 17 August 1948: funeral notice of Mrs Maria Polistina, wife of F. Polistina, for Toowong the next day. 4 September 1926: a kitchen tea for the approaching marriage of Miss Mary Fasone. Polistena in Queensland gave 3 articles on the town and a racehorse; Polestena in Queensland gave none.",
+  "outcome": "done",
+  "url": "https://trove.nla.gov.au/",
+  "tags": [
+   "Polistina",
+   "Polistena"
+  ],
+  "for": [
+   [
+    "/people/maria/",
+    "Maria"
+   ],
+   [
+    "/people/fransceco-polistena/",
+    "Fransceco Polistena"
+   ],
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/maria/",
+    "Maria"
+   ],
+   [
+    "/people/fransceco-polistena/",
+    "Fransceco Polistena"
+   ],
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ]
+  ]
+ },
+ {
+  "key": "src/naa-naa-fasone-namesearch-and-naturalisation-a1-1909-12799-c67b7d",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "National Archives of Australia, RecordSearch guest search: NameSearch, and item 5473 (A1, 1909/12799)",
+  "scope": "NameSearch on the family name Fasone, all categories, and the digitised pages of item 5473 viewed in the browser: the application, the statutory declaration, the oath and certificate pages, a letter and the receipt. Other Fasone items were not opened.",
+  "result": "FOUND. Natale Fasone, hairdresser and tobacconist of Brisbane, declares in 1909 that he was born at Scilla on 14 February 1879. He is a citizen of the United States, naturalised at New York on 18 April 1900, landed at Brisbane on 16 March 1901, and is married with two daughters. Certificate 9191 was received on 7 March 1910.",
+  "outcome": "done",
+  "url": "https://recordsearch.naa.gov.au/",
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ],
+   [
+    "/people/maria/",
+    "Maria"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ],
+   [
+    "/people/maria/",
+    "Maria"
+   ]
+  ]
+ },
+ {
+  "key": "src/antenati-antenati-scilla-nati-1879-act-48-8f5336",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Nati 1879 (an_ua16601242)",
+  "scope": "an_ua16601242: act margins on images 17 to 24 read for the name, act 48 on image 23 read at the image, a few further images looked at while locating it. The other acts were not read.",
+  "result": "FOUND act 48, made on 14 February 1879: Natale, born at 11.22 at night on 13 February to Luisa Briganti, a spinner, wife of Filippo Fasone. A midwife declares the birth because the father is in prison. The margin carries only the name of the child.",
+  "outcome": "found",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601242/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601242/"
+  ],
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/natale-fasone/",
+    "Natale Fasone"
+   ]
+  ]
+ },
+ {
+  "key": "src/web-toowong-polistina-headstone-indexes-c0296d",
+  "status": "done",
+  "when": "2026-11-29",
+  "source": "BillionGraves, Find a Grave and the FamilySearch index of BillionGraves, free pages",
+  "scope": "The Polistina entries for Toowong Cemetery, Brisbane. BillionGraves shows only a small thumbnail without a subscription, so the inscription was not read.",
+  "result": "FOUND in the index only: Mary (Maria) Fasone Polistina, died 16 August 1948, married 8 September 1926; Francesco, 1890 to May 1965, married the same day, in plot 7-105-18. The Find a Grave entries for these two carry no photograph.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Polistina"
+  ],
+  "for": [
+   [
+    "/people/maria/",
+    "Maria"
+   ],
+   [
+    "/people/fransceco-polistena/",
+    "Fransceco Polistena"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/maria/",
+    "Maria"
+   ],
+   [
+    "/people/fransceco-polistena/",
+    "Fransceco Polistena"
+   ]
+  ]
+ },
+ {
+  "key": "src/web-qsa-and-naa-polistina-open-searches-1a31f2",
+  "status": "part",
+  "when": "2026-11-29",
+  "source": "Queensland State Archives ArchivesSearch; National Archives of Australia, RecordSearch NameSearch and passenger arrivals index",
+  "scope": "ArchivesSearch keyword searches for Polistina, Polistena and Polestena; NAA NameSearch and passenger arrivals index on Polistina.",
+  "result": "ArchivesSearch returned no entry for Francesco or Maria. NAA lists J25 1949/13503, Polistina Francesco, Brisbane, open and not digitised (item 1127180). The passenger index showed no arrival of 1920. Reach: catalogue and index entries only, which says nothing about the files themselves; the Indara passenger list has not been seen.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Polistina",
+   "Polistena"
+  ]
  }
 ]

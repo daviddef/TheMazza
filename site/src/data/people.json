@@ -28446,13 +28446,25 @@
   "siblings": [],
   "records": [
    {
+    "kind": "documented",
+    "what": "Toowong Cemetery, Brisbane City Council register, Mon 7-105/18; Brisbane Telegraph, 17 August 1948, p. 6 (Trove 216600306), read at the page image 29 November 2026",
+    "href": "/corrections"
+   },
+   {
+    "kind": "documented",
+    "what": "The Courier-Mail (Brisbane), 15 February 1936, p. 1, and 19 February 1936, p. 1 (Trove 36808198 and 36790748), read at the page images 29 November 2026; NAA: A1, 1909/12799 (item 5473), pages read in the browser 29 November 2026; Scilla, Nati 1879 atto 48 (Antenati an_ua16601242, image 23), read at the image 29 November 2026",
+    "href": "/corrections"
+   },
+   {
     "kind": "probable",
-    "what": "Toowong Cemetery, Brisbane City Council register, Mon 7-105/18",
+    "what": "Headstone index, Toowong Cemetery: BillionGraves, and its FamilySearch index entry QL9N-5ZMQ; the stone itself was not read; The Telegraph (Brisbane), 4 September 1926, p. 4 (Trove 179960469)",
     "href": "/corrections"
    }
   ],
   "corrections": [
-   "Burial -- missing entirely — A MARIA POLISTINA, aged 41, was buried on 18 August 1948 in the same plot as Francesco: probably this woman, born about 1907. Her own surname is not shown."
+   "Burial -- missing entirely — Maria Polistina was buried at Toowong on 18 August 1948, aged 41, in the plot where Francesco was later buried. A funeral notice of 17 August names Mrs Maria Polistina, wife of F. Polistina of Sandgate Road, Breakfast Creek, and mother of two children, to be taken from St Christopher's church to Toowong the next afternoon.",
+   "Surname -- missing — She was born Fasone, a daughter of NATALE FASONE, a Brisbane hairdresser born at Scilla in 1879. The notices for his funeral in February 1936 ask Mr and Mrs F. Polistina to attend that of their father and father-in-law, from the house of his son-in-law F. Polistina on Sandgate Road.",
+   "Marriage -- missing entirely — An index of the Toowong headstone gives a marriage on 8 September 1926. A newspaper of 4 September 1926 reports a kitchen tea for the approaching marriage of Miss Mary Fasone; it does not name the man. That Mary is this Maria is the archive's inference. No marriage act has been seen."
   ],
   "onSpine": false,
   "ancGen": null
@@ -63449,6 +63461,61 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rnatale-fasone@",
+  "slug": "natale-fasone",
+  "name": "Natale Fasone",
+  "key": "Natale Fasone",
+  "given": "Natale",
+  "surname": "Fasone",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1879,
+  "died": 1936,
+  "bornText": "13 February 1879",
+  "diedText": "February 1936",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "13 February 1879",
+    "year": 1879,
+    "place": "Scilla",
+    "text": "13 February 1879"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "February 1936",
+    "year": 1936,
+    "place": "",
+    "text": "February 1936"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "Hairdresser and tobacconist",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Nati 1879 atto 48 (Antenati an_ua16601242, image 23), read at the image 29 November 2026",
+   "NAA: A1, 1909/12799 (item 5473), pages read in the browser 29 November 2026",
+   "The Courier-Mail (Brisbane), 15 February 1936, p. 1, and 19 February 1936, p. 1 (Trove 36808198 and 36790748), read at the page images 29 November 2026",
+   "Italo-Australian (Sydney), 12 March 1932, p. 3 (Trove 259229531), read in the library text"
+  ],
+  "registerNote": "THE FATHER OF MARIA FASONE, wife of Francesco Polistina: two Scilla families joined again in Brisbane. NOT IN THE FAMILY TREE. His birth act: made at Scilla on 14 February 1879; born at 11.22 at night on the 13th to LUISA BRIGANTI, a spinner, wife of FILIPPO FASONE. A midwife declared the birth because the father was in prison. The margin carries only the child's name. His naturalisation file of 1909 and 1910: born at Scilla (he gives 14 February 1879); a citizen of the United States, naturalised at New York on 18 April 1900; landed at Brisbane (Pinkenba) on 16 March 1901 from an Orient line steamer, giving Italy as the country he came from; hairdresser and tobacconist of Albert Street; married, with two daughters, one of them apparently aged two. Certificate 9191, received 7 March 1910. An Italian newspaper of 12 March 1932 calls him a son of Calabria who came to Brisbane from the United States over thirty years before and was by then a grandfather several times. The Courier-Mail of 15 February 1936 gives notice of his funeral that day, to Toowong, from the house of his son-in-law F. Polistina.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
