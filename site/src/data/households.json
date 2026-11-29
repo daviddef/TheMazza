@@ -13711,6 +13711,23 @@
   "born": null
  },
  {
+  "name": "Filippo Fasone",
+  "head": "filippo-fasone",
+  "headId": "@Rfilippo-fasone@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rnatale-fasone@",
+    "name": "Natale Fasone",
+    "slug": "natale-fasone",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
   "name": "Francesca Grimaldi",
   "head": "francesca-grimaldi",
   "headId": "@Rfrancesca-grimaldi@",
@@ -14349,6 +14366,23 @@
     "id": "@Rraffaele-polistina-2@",
     "name": "Raffaele Polistina",
     "slug": "raffaele-polistina-1820",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
+  "name": "Luisa Briganti",
+  "head": "luisa-briganti",
+  "headId": "@Rluisa-briganti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rnatale-fasone@",
+    "name": "Natale Fasone",
+    "slug": "natale-fasone",
     "living": false,
     "via": "read"
    }
