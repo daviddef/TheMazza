@@ -1,0 +1,254 @@
+{
+  "tables": {
+    "vol": {
+      "file": "site/src/data/records.json",
+      "at": "vol"
+    },
+    "lingua": {
+      "file": "data/linguaglossa-arks.tsv",
+      "key": "Linguaglossa|{kind}|{year}",
+      "value": "{ark}"
+    },
+    "sangiovanni": {
+      "file": "data/sangiovanni-arks.tsv",
+      "key": "San Giovanni|{tipologia}|{year}",
+      "value": "{ark}"
+    }
+  },
+  "patterns": [
+    {
+      "re": "(?:\\b(?P<c>(?:San Giovanni|Scilla|Piedimonte Etneo|Piedimonte|Mascali|Giarre|Riposto|Briatico|Macchia|Zambrone|Pizzo|Bagnara|Linguaglossa|Fiumefreddo)|[A-Z][a-z]+)(?:,|:)?\\s+)?\\b(?P<k>(?:Matrimoni[ -]processetti|Matrimoni[ -]pubblicazioni|Processetti|Pubblicazioni|Nati|Matrimoni|Morti))\\s+(?P<y>1[5-9]\\d\\d)\\b(?!\\s*[-–/]\\s*\\d)(?:,?\\s+(?:parte\\s+[IVX]+,?\\s+)?att[oi]\\s+\\d+)?",
+      "carry": {
+        "c": {
+          "re": "((?:San )?[A-Z][\\w']+(?: Etneo)?)(?:[,:]| \\()?\\s+(?:(?:Matrimoni[ -]processetti|Matrimoni[ -]pubblicazioni|Processetti|Pubblicazioni|Nati|Matrimoni|Morti)|births|marriages|deaths)\\b",
+          "stop": "\\b(?:San Giovanni|Scilla|Piedimonte Etneo|Piedimonte|Mascali|Giarre|Riposto|Briatico|Macchia|Zambrone|Pizzo|Bagnara|Linguaglossa|Fiumefreddo)\\b"
+        }
+      },
+      "alias": {
+        "c": {
+          "Piedimonte": "Piedimonte Etneo"
+        },
+        "k": {
+          "Matrimoni processetti": "Processetti",
+          "Matrimoni-processetti": "Processetti",
+          "Matrimoni pubblicazioni": "Pubblicazioni",
+          "Matrimoni-pubblicazioni": "Pubblicazioni",
+          "births": "Nati",
+          "marriages": "Matrimoni",
+          "deaths": "Morti"
+        }
+      },
+      "lookup": [
+        {
+          "table": "vol",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        },
+        {
+          "table": "lingua",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        },
+        {
+          "table": "sangiovanni",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        }
+      ]
+    },
+    {
+      "re": "\\b[Aa]ct\\s+\\d+\\s+of\\s+the\\s+(?P<c>(?:Scilla|Piedimonte Etneo|Piedimonte|Mascali|Giarre|Riposto|Briatico|Macchia|Zambrone|Pizzo|Bagnara|Linguaglossa))\\s+(?P<k>births|marriages|deaths)\\s+of\\s+(?P<y>\\d{4})",
+      "alias": {
+        "c": {
+          "Piedimonte": "Piedimonte Etneo"
+        },
+        "k": {
+          "Matrimoni processetti": "Processetti",
+          "Matrimoni-processetti": "Processetti",
+          "Matrimoni pubblicazioni": "Pubblicazioni",
+          "Matrimoni-pubblicazioni": "Pubblicazioni",
+          "births": "Nati",
+          "marriages": "Matrimoni",
+          "deaths": "Morti"
+        }
+      },
+      "lookup": [
+        {
+          "table": "vol",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        },
+        {
+          "table": "lingua",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        },
+        {
+          "table": "sangiovanni",
+          "key": "{c}|{k}|{y}",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/{0}",
+          "grade": "register",
+          "title": "Antenati: {c}, {k} {y}"
+        }
+      ]
+    },
+    {
+      "re": "\\bitem\\s+(?P<id>\\d{4,9})\\b",
+      "carry": {
+        "n": {
+          "re": "\\b(NAA|RecordSearch|National Archives of Australia)\\b",
+          "stop": "\\b(?:QSA|Queensland State Archives|FamilySearch|PROV|DGS|series S\\d+)\\b"
+        }
+      },
+      "need": [
+        "n"
+      ],
+      "url": "https://recordsearch.naa.gov.au/scripts/AutoSearch.asp?Number={id}",
+      "grade": "record",
+      "title": "National Archives of Australia: item {id}"
+    },
+    {
+      "re": "\\bitems\\s+(?P<id>\\d{6,9})\\b",
+      "carry": {
+        "n": {
+          "re": "\\b(NAA|RecordSearch|National Archives of Australia)\\b",
+          "stop": "\\b(?:QSA|Queensland State Archives|FamilySearch|PROV|DGS|series S\\d+)\\b"
+        }
+      },
+      "need": [
+        "n"
+      ],
+      "url": "https://recordsearch.naa.gov.au/scripts/AutoSearch.asp?Number={id}",
+      "grade": "record",
+      "title": "National Archives of Australia: item {id}"
+    },
+    {
+      "re": "(?<=items \\d{7}, )(?P<id>\\d{7})\\b",
+      "carry": {
+        "n": {
+          "re": "\\b(NAA|RecordSearch|National Archives of Australia)\\b",
+          "stop": "\\b(?:QSA|Queensland State Archives|FamilySearch|PROV|DGS|series S\\d+)\\b"
+        }
+      },
+      "need": [
+        "n"
+      ],
+      "url": "https://recordsearch.naa.gov.au/scripts/AutoSearch.asp?Number={id}",
+      "grade": "record",
+      "title": "National Archives of Australia: item {id}"
+    },
+    {
+      "re": "(?<=items \\d{7} and )(?P<id>\\d{7})\\b",
+      "carry": {
+        "n": {
+          "re": "\\b(NAA|RecordSearch|National Archives of Australia)\\b",
+          "stop": "\\b(?:QSA|Queensland State Archives|FamilySearch|PROV|DGS|series S\\d+)\\b"
+        }
+      },
+      "need": [
+        "n"
+      ],
+      "url": "https://recordsearch.naa.gov.au/scripts/AutoSearch.asp?Number={id}",
+      "grade": "record",
+      "title": "National Archives of Australia: item {id}"
+    },
+    {
+      "re": "(?<=items \\d{7}, \\d{7} and )(?P<id>\\d{7})\\b",
+      "carry": {
+        "n": {
+          "re": "\\b(NAA|RecordSearch|National Archives of Australia)\\b",
+          "stop": "\\b(?:QSA|Queensland State Archives|FamilySearch|PROV|DGS|series S\\d+)\\b"
+        }
+      },
+      "need": [
+        "n"
+      ],
+      "url": "https://recordsearch.naa.gov.au/scripts/AutoSearch.asp?Number={id}",
+      "grade": "record",
+      "title": "National Archives of Australia: item {id}"
+    },
+    {
+      "re": "\\bTrove\\s+(?:article\\s+)?(?P<id>\\d{7,9})\\b",
+      "url": "https://nla.gov.au/nla.news-article{id}",
+      "grade": "record",
+      "title": "Trove: the article"
+    },
+    {
+      "re": "(?<=Trove \\d{8} and )(?P<id>\\d{7,9})\\b",
+      "url": "https://nla.gov.au/nla.news-article{id}",
+      "grade": "record",
+      "title": "Trove: the article"
+    },
+    {
+      "re": "\\bitem\\s+(?P<id>\\d{5,7})\\b",
+      "carry": {
+        "q": {
+          "re": "\\b(QSA|Queensland State Archives)\\b",
+          "stop": "\\b(?:NAA|RecordSearch|National Archives of Australia|FamilySearch|PROV|DGS)\\b"
+        }
+      },
+      "need": [
+        "q"
+      ],
+      "url": "https://www.archivessearch.qld.gov.au/items/ITM{id}",
+      "grade": "record",
+      "title": "Queensland State Archives: item {id}"
+    },
+    {
+      "re": "\\bitems\\s+(?P<id>\\d{5,7})\\b",
+      "carry": {
+        "q": {
+          "re": "\\b(QSA|Queensland State Archives)\\b",
+          "stop": "\\b(?:NAA|RecordSearch|National Archives of Australia|FamilySearch|PROV|DGS)\\b"
+        }
+      },
+      "need": [
+        "q"
+      ],
+      "url": "https://www.archivessearch.qld.gov.au/items/ITM{id}",
+      "grade": "record",
+      "title": "Queensland State Archives: item {id}"
+    },
+    {
+      "re": "(?<=items \\d{6}, )(?P<id>\\d{6})\\b",
+      "carry": {
+        "q": {
+          "re": "\\b(QSA|Queensland State Archives)\\b",
+          "stop": "\\b(?:NAA|RecordSearch|National Archives of Australia|FamilySearch|PROV|DGS)\\b"
+        }
+      },
+      "need": [
+        "q"
+      ],
+      "url": "https://www.archivessearch.qld.gov.au/items/ITM{id}",
+      "grade": "record",
+      "title": "Queensland State Archives: item {id}"
+    },
+    {
+      "re": "(?<=items \\d{6} and )(?P<id>\\d{6})\\b",
+      "carry": {
+        "q": {
+          "re": "\\b(QSA|Queensland State Archives)\\b",
+          "stop": "\\b(?:NAA|RecordSearch|National Archives of Australia|FamilySearch|PROV|DGS)\\b"
+        }
+      },
+      "need": [
+        "q"
+      ],
+      "url": "https://www.archivessearch.qld.gov.au/items/ITM{id}",
+      "grade": "record",
+      "title": "Queensland State Archives: item {id}"
+    }
+  ],
+  "names": []
+}
