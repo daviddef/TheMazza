@@ -34768,5 +34768,18 @@
    "/people/anna-maria-accorinti/",
    "/briatico/"
   ]
+ },
+ {
+  "key": "src/web-trove-prostagno-newspapers-97c38d",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "Trove, Newspapers and Gazettes, public search page",
+  "scope": "Rows 21 and 26: the phrase Prostagno, all states and years, the one spelling whose result list had not loaded",
+  "result": "The list loaded and Trove returned no results. This says nothing about notices the scanning misread in other ways.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza"
+  ]
  }
 ]
