@@ -9,8 +9,9 @@ read in one image instead of eight.
 """
 import io, json, sys, time, urllib.request
 from PIL import Image, ImageDraw
+from refusal import stop_if_refused
 
-H = {"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "Mozilla/5.0"}
+H = {"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "FamilyArchiveScript/1.0"}
 
 def full(tag, num):
     ims = json.load(open(f"data/manifests/scilla-{tag}.json"))["images"]
@@ -23,7 +24,8 @@ def full(tag, num):
             r = urllib.request.Request(
                 f"https://iiif-antenati.cultura.gov.it/iiif/2/{iid}/full/{W},/0/default.jpg", headers=H)
             return Image.open(io.BytesIO(urllib.request.urlopen(r, timeout=120).read())).convert("L")
-        except Exception:
+        except Exception as e:
+            stop_if_refused(e)
             time.sleep(4)
 
 if __name__ == "__main__":

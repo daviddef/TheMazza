@@ -28,8 +28,7 @@ import json, os, subprocess, sys, tempfile, urllib.request
 
 HDRS = {
     "Referer": "https://antenati.cultura.gov.it/",
-    "User-Agent": ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                   "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"),
+    "User-Agent": "FamilyArchiveScript/1.0",
 }
 MANIFEST = "https://dam-antenati.cultura.gov.it/antenati/containers/{}/manifest"
 # ImageMagick on this machine has no default font and BOTH magick and montage

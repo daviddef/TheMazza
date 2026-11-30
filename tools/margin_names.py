@@ -10,8 +10,9 @@ damaged.
 """
 import io, json, sys, time, urllib.request
 from PIL import Image, ImageDraw, ImageOps
+from refusal import stop_if_refused
 
-H = {"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "Mozilla/5.0"}
+H = {"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "FamilyArchiveScript/1.0"}
 
 def box(tag, num):
     ims = json.load(open(f"data/manifests/scilla-{tag}.json"))["images"]
@@ -30,7 +31,8 @@ def box(tag, num):
                     urllib.request.Request(u, headers=H), timeout=120).read())).convert("L")
                 out.append(ImageOps.autocontrast(im))
             return out
-        except Exception:
+        except Exception as e:
+            stop_if_refused(e)
             time.sleep(4)
     return []
 

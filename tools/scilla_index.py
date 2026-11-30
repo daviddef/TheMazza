@@ -10,16 +10,18 @@ import json, sys, os, time, urllib.request, io
 from PIL import Image, ImageDraw
 sys.path.insert(0, "tools")
 from manifest import manifest, images
+from refusal import stop_if_refused
 
 def fetch(iid, dest, width):
     url = f"https://iiif-antenati.cultura.gov.it/iiif/2/{iid}/full/{width},/0/default.jpg"
     req = urllib.request.Request(url, headers={
-        "Referer": "https://antenati.cultura.gov.it/", "User-Agent": "Mozilla/5.0"})
+        "Referer": "https://antenati.cultura.gov.it/", "User-Agent": "FamilyArchiveScript/1.0"})
     for a in range(3):
         try:
             d = urllib.request.urlopen(req, timeout=120).read()
             open(dest, "wb").write(d); return len(d)
         except Exception as e:
+            stop_if_refused(e)
             print("   retry", str(e)[:30]); time.sleep(4)
     return 0
 

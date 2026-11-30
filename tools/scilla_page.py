@@ -5,15 +5,17 @@
 """
 import json, sys, time, io, urllib.request
 from PIL import Image
+from refusal import stop_if_refused
 
 def get(iid, region, size, tries=3):
     url = f"https://iiif-antenati.cultura.gov.it/iiif/2/{iid}/{region}/{size}/0/default.jpg"
     req = urllib.request.Request(url, headers={
-        "Referer": "https://antenati.cultura.gov.it/", "User-Agent": "Mozilla/5.0"})
+        "Referer": "https://antenati.cultura.gov.it/", "User-Agent": "FamilyArchiveScript/1.0"})
     for a in range(tries):
         try:
             return Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read()))
         except Exception as e:
+            stop_if_refused(e)
             print("   retry", str(e)[:30]); time.sleep(4)
 
 if __name__ == "__main__":
@@ -24,7 +26,7 @@ if __name__ == "__main__":
     iid = ims[num-1]["id"]
     req = urllib.request.Request(
         f"https://iiif-antenati.cultura.gov.it/iiif/2/{iid}/info.json",
-        headers={"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "Mozilla/5.0"})
+        headers={"Referer": "https://antenati.cultura.gov.it/", "User-Agent": "FamilyArchiveScript/1.0"})
     info = json.load(urllib.request.urlopen(req, timeout=90))
     W = info["width"]
     region = {"F": "full", "L": "pct:0,0,50,100", "R": "pct:48,0,52,100"}[half]

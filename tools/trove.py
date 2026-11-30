@@ -79,7 +79,7 @@ def text(aid):
     """
     import re, html as _html
     url = f"https://nla.gov.au/nla.news-article{aid}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "FamilyArchiveScript/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         h = r.read().decode("utf-8", "ignore")
     h = re.sub(r"(?s)<script.*?</script>", " ", h)

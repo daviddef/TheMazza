@@ -14,7 +14,7 @@ def manifest(container):
     url = f"https://dam-antenati.cultura.gov.it/antenati/containers/{container}/manifest"
     req = urllib.request.Request(url, headers={
         "Referer": "https://antenati.cultura.gov.it/",
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"})
+        "User-Agent": "FamilyArchiveScript/1.0"})
     with urllib.request.urlopen(req, timeout=90) as r:
         return json.load(r)
 

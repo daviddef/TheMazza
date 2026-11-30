@@ -12,11 +12,11 @@ Rate limiting is real: Antenati returns a blanket 403 to everything, including
 its own home page, after a burst. Requests are paced.
 """
 import sys, os, time, json, urllib.request
+from refusal import stop_if_refused
 
 HDRS = {
     "Referer": "https://antenati.cultura.gov.it/",
-    "User-Agent": ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                   "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"),
+    "User-Agent": "FamilyArchiveScript/1.0",
 }
 
 def native(img_id):
@@ -60,5 +60,6 @@ if __name__ == "__main__":
                     time.sleep(1.2); continue
                 except Exception as e2:
                     e = e2
+            stop_if_refused(e)
             print(f"  p{n:03d} {i} FAILED {e}")
         time.sleep(1.2)

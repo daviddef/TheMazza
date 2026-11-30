@@ -24,6 +24,7 @@ sys.exit("fetch_photos.py is retired: it would put living people's and minors' p
 import sys, os, re, json, urllib.request, collections
 sys.path.insert(0, os.path.dirname(__file__))
 from ged import parse, kid, kids, val
+from refusal import stop_if_refused
 
 R = parse()
 I = {x: v for x, v in R.items() if v["tag"] == "INDI"}
@@ -80,11 +81,12 @@ for m in manifest:
         skip += 1
         continue
     try:
-        req = urllib.request.Request(m["url"], headers={"User-Agent": "Mozilla/5.0"})
+        req = urllib.request.Request(m["url"], headers={"User-Agent": "FamilyArchiveScript/1.0"})
         with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as fh:
             fh.write(r.read())
         ok += 1
     except Exception as e:
+        stop_if_refused(e)
         m["error"] = str(e)[:120]
         fail += 1
 

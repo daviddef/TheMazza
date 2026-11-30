@@ -9,6 +9,7 @@ does not have for any of its thirteen Nudgee burials.
 Endpoint recovered from the Falco archive's research notes.
 """
 import re, json, html, urllib.parse, urllib.request, sys, time
+from refusal import stop_if_refused
 
 URL = "https://search.cemsearch.com.au/mapguide/BrisbaneRCA/Private/query.php?type=Deceased"
 SURNAMES = ["Mazza", "Prostamo", "Arena", "Polistena", "Nicotra", "Cavallaro",
@@ -21,7 +22,7 @@ def query(surname):
         "Surname": surname, "GivenNames": "",
     }).encode()
     req = urllib.request.Request(URL, data=data, headers={
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+        "User-Agent": "FamilyArchiveScript/1.0",
         "Content-Type": "application/x-www-form-urlencoded",
     })
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -45,6 +46,7 @@ for s in SURNAMES:
     try:
         page = query(s)
     except Exception as e:
+        stop_if_refused(e)
         print(f"{s}: ERROR {e}", file=sys.stderr)
         continue
     rs = rows(page)
