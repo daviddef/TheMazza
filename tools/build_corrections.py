@@ -9,7 +9,10 @@ made the tree, with the source for every line so he can check each one himself.
 Nothing here has been changed in the tree or in the charts on this site. The
 export is drawn exactly as it was given.
 """
-import csv, json, collections
+import csv, json, collections, os
+
+# Run by the site build from site/, so the paths below are taken from the project root.
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 rows = list(csv.DictReader(open("data/corrections.tsv"), delimiter="\t"))
 ORDER = ["Missing people — TWO NEW GENERATIONS", "Parentage", "Birth year", "Birth date",
