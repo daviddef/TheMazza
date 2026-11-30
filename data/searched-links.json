@@ -4125,5 +4125,128 @@
    "/people/maria-teresa-polistina/",
    "/scilla/"
   ]
+ },
+ "src/antenati-scilla-morti-1862-filippo-arena-77020d": {
+  "for": [
+   [
+    "/people/filippo-arena/",
+    "Filippo Arena"
+   ],
+   [
+    "/people/domenica-costa/",
+    "Domenica Costa"
+   ],
+   [
+    "/people/litteria-morabito/",
+    "Litteria Morabito"
+   ]
+  ],
+  "ev": [
+   "/people/filippo-arena/",
+   "/people/domenica-costa/",
+   "/people/litteria-morabito/",
+   "/scilla/"
+  ]
+ },
+ "src/antenati-scilla-morti-1864-donato-69076e": {
+  "for": [
+   [
+    "/people/candeloro-donato/",
+    "Candeloro Donato"
+   ],
+   [
+    "/people/marta-paladino/",
+    "Marta Paladino"
+   ],
+   [
+    "/people/michele-donato-1864/",
+    "Michele Donato"
+   ],
+   [
+    "/people/vittoria-pizzarello/",
+    "Vittoria Pizzarello"
+   ],
+   [
+    "/people/clemente-donato/",
+    "Clemente Donato"
+   ]
+  ],
+  "ev": [
+   "/people/candeloro-donato/",
+   "/people/marta-paladino/",
+   "/people/michele-donato-1864/",
+   "/people/vittoria-pizzarello/",
+   "/people/clemente-donato/",
+   "/scilla/"
+  ]
+ },
+ "src/antenati-scilla-morti-1869-domenica-costa-d9698f": {
+  "for": [
+   [
+    "/people/domenica-costa/",
+    "Domenica Costa"
+   ],
+   [
+    "/people/filippo-arena/",
+    "Filippo Arena"
+   ],
+   [
+    "/people/giovanni-costa/",
+    "Giovanni Costa"
+   ],
+   [
+    "/people/marta-alfonzetti/",
+    "Marta Alfonzetti"
+   ]
+  ],
+  "ev": [
+   "/people/domenica-costa/",
+   "/people/filippo-arena/",
+   "/people/giovanni-costa/",
+   "/people/marta-alfonzetti/",
+   "/scilla/"
+  ]
+ },
+ "src/naa-rosario-mazza-internment-dossiers-9e31a5": {
+  "for": [
+   [
+    "/people/rosario-mazza-1899/",
+    "Rosario Mazza"
+   ],
+   [
+    "/people/salvatore-mazza/",
+    "Salvatore Mazza"
+   ],
+   [
+    "/people/maria-nicotra/",
+    "Maria Nicotra"
+   ]
+  ],
+  "ev": [
+   "/people/rosario-mazza-1899/",
+   "/people/salvatore-mazza/",
+   "/people/maria-nicotra/",
+   "/queensland/"
+  ]
+ },
+ "src/naa-antonino-crupi-internment-dossiers-65260d": {
+  "for": [
+   [
+    "/people/antonino-crupi/",
+    "Antonino Crupi"
+   ],
+   [
+    "/people/francesco-crupi/",
+    "Francesco Crupi"
+   ]
+  ],
+  "ev": [
+   "/people/antonino-crupi/",
+   "/people/francesco-crupi/",
+   "/queensland/"
+  ]
+ },
+ "src/naa-andrea-mazza-naturalisation-1934-5548c4": {
+  "nobody": true
  }
 }

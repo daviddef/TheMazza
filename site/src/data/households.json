@@ -14899,6 +14899,30 @@
   "born": null
  },
  {
+  "name": "Michele Donato",
+  "head": "michele-donato-1864",
+  "headId": "@Rmichele-donato-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcandeloro-donato@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rclemente-donato@",
+    "name": "Clemente Donato",
+    "slug": "clemente-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
   "name": "Nunzia Coco",
   "head": "nunzia-coco",
   "headId": "@Rnunzia-coco@",
@@ -15590,6 +15614,30 @@
     "id": "@Rteresa-polistina@",
     "name": "Teresa Polistina",
     "slug": "teresa-polistina",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": null
+ },
+ {
+  "name": "Vittoria Pizzarello",
+  "head": "vittoria-pizzarello",
+  "headId": "@Rvittoria-pizzarello@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcandeloro-donato@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rclemente-donato@",
+    "name": "Clemente Donato",
+    "slug": "clemente-donato",
     "living": false,
     "via": "read"
    }

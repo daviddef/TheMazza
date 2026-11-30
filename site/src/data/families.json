@@ -55,6 +55,19 @@
   ]
  },
  {
+  "surname": "Donato",
+  "n": 41,
+  "dead": 41,
+  "living": 0,
+  "first": 1783,
+  "last": 1975,
+  "places": [
+   "Scilla",
+   "Scilla, Reggio Calabria",
+   "New York, New York"
+  ]
+ },
+ {
   "surname": "Polistena",
   "n": 40,
   "dead": 31,
@@ -66,19 +79,6 @@
    "Brisbane, Queensland",
    "New York, New York",
    "Scillla"
-  ]
- },
- {
-  "surname": "Donato",
-  "n": 39,
-  "dead": 39,
-  "living": 0,
-  "first": 1783,
-  "last": 1975,
-  "places": [
-   "Scilla",
-   "Scilla, Reggio Calabria",
-   "New York, New York"
   ]
  },
  {
@@ -2534,6 +2534,17 @@
   "last": null,
   "places": [
    "Zambrone"
+  ]
+ },
+ {
+  "surname": "Pizzarello",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Scilla"
   ]
  }
 ]

@@ -904,6 +904,44 @@
       "id": "donato",
       "cards": [
         {
+          "name": "Michele Donato",
+          "years": "d. before 1864",
+          "origin": "Scilla",
+          "originGrade": "doc",
+          "spouse": "Vittoria Pizzarello",
+          "spouseOrigin": "of Scilla",
+          "atPlace": "",
+          "atYear": "",
+          "living": false,
+          "person": "michele-donato-1864",
+          "title": "Michele Donato: born Scilla; died before 18 June 1864",
+          "spousePerson": "vittoria-pizzarello",
+          "flags": [
+            {
+              "kind": "today",
+              "line": "from",
+              "place": "Scilla",
+              "svg": "italy-flags--era-1946.svg",
+              "flag": "italy-flags--era-1946",
+              "country": "IT",
+              "year": null,
+              "label": "from Scilla: Italy today",
+              "grade": "doc"
+            },
+            {
+              "kind": "today",
+              "line": "spouse",
+              "place": "Scilla",
+              "svg": "italy-flags--era-1946.svg",
+              "flag": "italy-flags--era-1946",
+              "country": "IT",
+              "year": null,
+              "label": "spouse of Scilla: Italy today",
+              "grade": "doc"
+            }
+          ]
+        },
+        {
           "name": "Candeloro Donato",
           "years": "b. c. 1783",
           "origin": "Scilla",

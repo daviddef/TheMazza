@@ -1,11 +1,11 @@
 {
- "individuals": 996,
- "kept": 752,
+ "individuals": 999,
+ "kept": 755,
  "living": 218,
  "living_policy": "omit",
  "undated_dropped": 51,
- "birth_year_estimated": 323,
- "death_year_estimated": 534,
+ "birth_year_estimated": 325,
+ "death_year_estimated": 536,
  "placed_from_relative": 53,
  "dropped_unplaced": 13,
  "unresolved_places": {
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1128,
+  "in_file": 1131,
   "living_not_read": 132,
-  "not_living_read": 996
+  "not_living_read": 999
  },
  "canvas_extras": {
   "undrawn_detailed": 22,
@@ -59,7 +59,7 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 469,
+  "people_coloured_by_a_catalogued_family": 472,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -81,6 +81,7 @@
    "nicotra",
    "patane",
    "pennisi",
+   "pizzarello",
    "polistena",
    "pontello",
    "prostamo",
@@ -121,7 +122,7 @@
    {
     "name": "Donato",
     "from_catalogue": true,
-    "people": 34
+    "people": 36
    },
    {
     "name": "Polistena",

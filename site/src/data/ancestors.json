@@ -1490,7 +1490,7 @@
   {
    "gen": 8,
    "possible": 256,
-   "found": 26,
+   "found": 28,
    "people": [
     {
      "id": "@Rmarta-alfonzetti@",
@@ -1696,6 +1696,24 @@
      "comp": 1
     },
     {
+     "id": "@Rmichele-donato-2@",
+     "slug": "michele-donato-1864",
+     "name": "Michele Donato",
+     "surname": "Donato",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 18 June 1864",
+     "fromRegister": true,
+     "registerSources": [
+      "Scilla, Morti 1864 atto 95",
+      "Scilla, Morti 1864 atto 174"
+     ],
+     "living": false,
+     "birthPlace": "Scilla",
+     "comp": 0
+    },
+    {
      "id": "@Rnunzia-galli@",
      "slug": "nunzia-galli",
      "name": "Nunzia Galli",
@@ -1829,6 +1847,24 @@
      "comp": 0
     },
     {
+     "id": "@Rvittoria-pizzarello@",
+     "slug": "vittoria-pizzarello",
+     "name": "Vittoria Pizzarello",
+     "surname": "Pizzarello",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 18 June 1864",
+     "fromRegister": true,
+     "registerSources": [
+      "Scilla, Morti 1864 atto 95",
+      "Scilla, Morti 1864 atto 174"
+     ],
+     "living": false,
+     "birthPlace": "Scilla",
+     "comp": 0
+    },
+    {
      "id": "@I221@",
      "slug": "pasquale-prostamo",
      "name": "Pasquale Prostamo",
@@ -1933,7 +1969,7 @@
    "towns": [
     {
      "name": "Scilla",
-     "n": 12
+     "n": 14
     },
     {
      "name": "Giarre",
@@ -2213,6 +2249,6 @@
    ]
   }
  ],
- "total": 121,
+ "total": 123,
  "deepest": 10
 }

@@ -412,12 +412,26 @@
    "title": "Donato",
    "page": "/donato/",
    "status": "origin-unknown",
-   "statusNote": "the registers stop at Candeloro Donato",
+   "statusNote": "the registers stop at Michele Donato",
    "span": [
-    1783,
+    1864,
     null
    ],
    "cards": [
+    {
+     "name": "Michele Donato",
+     "years": "d. before 1864",
+     "origin": "Scilla",
+     "originGrade": "doc",
+     "spouse": "Vittoria Pizzarello",
+     "spouseOrigin": "of Scilla",
+     "atPlace": "",
+     "atYear": "",
+     "living": false,
+     "person": "michele-donato-1864",
+     "title": "Michele Donato: born Scilla; died before 18 June 1864",
+     "spousePerson": "vittoria-pizzarello"
+    },
     {
      "name": "Candeloro Donato",
      "years": "b. c. 1783",

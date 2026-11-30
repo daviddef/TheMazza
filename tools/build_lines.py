@@ -67,14 +67,14 @@ TOP_NOTE = {
     "piedimonte-etneo": "to Simone Nicotra, named in his son's death act (documented-line.json, Mascali Morti 1890 atto 35)",
     "briatico": "the generations above Pasquale Prostamo are the family tree's alone (walls.json; /briatico-tested/)",
     "scilla-arena": "to Filippo Arena, named in his son Orazio's death act (documented-line.json, Scilla Morti 1830 atto 64)",
-    "scilla-polistena": "Candeloro Donato's own birth and marriage pre-date Scilla's registers (walls.json)",
+    "scilla-polistena": "to Michele Donato, named in the 1864 death acts of two sons, born before Scilla's registers (walls.json)",
 }
 # Short forms of the notes as the page prints them (the status line is limited to 100 characters).
 PRINT_NOTE = {
     "piedimonte-etneo": "to Simone Nicotra, named in his son's death act",
     "briatico": "the generations above Pasquale are the family tree's alone",
     "scilla-arena": "to Filippo, named in his son Orazio's death act",
-    "scilla-polistena": "Candeloro's birth and marriage pre-date Scilla's registers",
+    "scilla-polistena": "to Michele, named in his son Candeloro's death act",
 }
 
 

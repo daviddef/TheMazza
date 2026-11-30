@@ -1,6 +1,6 @@
 {
- "count": 283,
- "documented": 211,
+ "count": 285,
+ "documented": 213,
  "groups": [
   {
    "kind": "Missing people — TWO NEW GENERATIONS",
@@ -3441,6 +3441,34 @@
      "recordSays": "A Giovanni Mazza was born to Rosario Mazza and Leonarda Bonanno at Piedimonte Etneo on 28 April 1875. The name and parents match; a death in 1971 would put that man at 95 or 96.",
      "source": "Piedimonte Etneo, Nati 1875 atto 64",
      "confidence": "candidate"
+    }
+   ]
+  },
+  {
+   "kind": "Arrival in Australia",
+   "rows": [
+    {
+     "kind": "Arrival in Australia",
+     "who": "Rosario Mazza (b. 1899)",
+     "slug": "rosario-mazza-1899",
+     "treeSays": "No arrival recorded",
+     "recordSays": "ARRIVED AT SYDNEY ON 1 FEBRUARY 1924 on the Regina d’Italia (the form writes Regina Italia), by his own account on 16 March 1942, the day he was interned. He visited Italy in 1927 and came back to Sydney in 1928 on the Maria Cristina, and said all his time had been spent in North Queensland. He also gave two years in the Italian army, 1917 to 1919, and his parents as Salvatore Mazza, dead, and Maria Nicotra, with Fiumefreddo written beside her name. A form of 1943 gives another entry date, an October, whose year does not read surely. These are statements in a file: neither passenger list has been opened.",
+     "source": "NAA: MP1103/2, Q8110 and D1901, M1243, read at the image 1 December 2026",
+     "confidence": "documented"
+    }
+   ]
+  },
+  {
+   "kind": "Internment, the dates",
+   "rows": [
+    {
+     "kind": "Internment, the dates",
+     "who": "Rosario Mazza (b. 1899)",
+     "slug": "rosario-mazza-1899",
+     "treeSays": "Interned, no dates of arrest or release",
+     "recordSays": "Arrested at Ingham on 6 March 1942; interned at Gaythorne on 16 March; sent to Loveday, South Australia, later that month. Released at Wayville on 15 February 1944 and enrolled in the Civil Aliens Corps for work at Alice Springs. By 10 August 1944 he had returned to Queensland on compassionate leave and was to stay.",
+     "source": "NAA: MP1103/1, Q8110 and D1901, M1243, read at the image 1 December 2026",
+     "confidence": "documented"
     }
    ]
   }

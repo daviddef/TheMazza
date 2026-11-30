@@ -283,56 +283,58 @@
    "label": "Scilla — Angela Polistena",
    "href": "/polistena/",
    "read": "The Polistena page →",
-   "status": "documented",
-   "statusNote": "Candeloro's birth and marriage pre-date Scilla's registers",
+   "status": "origin-unknown",
+   "statusNote": "to Michele, named in his son Candeloro's death act",
    "span": [
-    1754,
+    1783,
     null
    ],
-   "statusWhy": "the oldest person on the chain is itself on a document and no wall names them: documented. Source: Candeloro Donato's own birth and marriage pre-date Scilla's registers (walls.json)",
+   "statusWhy": "the oldest person on the chain is the person a wall in walls.json names: origin-unknown. Source: to Michele Donato, named in the 1864 death acts of two sons, born before Scilla's registers (walls.json)",
    "members": [
+    "rocco-sofi",
     "nunzia-galli",
     "angela-di-tuzzo",
-    "candeloro-donato",
     "concetta-pontello",
     "marta-paladino",
+    "pasquale-sofi",
     "domenico-romano",
     "maria-de-amico",
     "domenico-sofi",
     "santa-romano",
     "giovanni-polistena",
+    "annunziata-sofi",
     "antonio-polistena-2",
-    "domenico-donato-2",
     "giovanna-pontillo",
     "giuseppi-pontillo",
     "maria-sofi",
     "nunziatta-pontillo",
-    "rocco-damico"
+    "rocco-damico",
+    "vittoria-pizzarello"
    ],
    "nodes": [
     {
-     "place": "Rocco",
-     "year": "c. 1754",
-     "why": "Rocco Sofi: born Scilla c. 1754",
-     "person": "rocco-sofi",
-     "evidence": "read"
-    },
-    {
-     "place": "Pasquale",
-     "year": "1786",
-     "why": "Pasquale Sofi: born Scilla 4 June 1786; died 3 July 1873, at Acquagrande, Scilla (Morti 1873 atto 89)",
-     "person": "pasquale-sofi",
-     "evidence": "read"
-    },
-    {
-     "place": "Annunziata",
+     "place": "Michele",
      "year": "",
-     "why": "Annunziata Sofi: no date and no place in the archive",
-     "person": "annunziata-sofi",
+     "why": "Michele Donato: born Scilla; died before 18 June 1864",
+     "person": "michele-donato-1864",
      "evidence": "read"
     },
     {
-     "place": "Michele Donato",
+     "place": "Candeloro",
+     "year": "c. 1783",
+     "why": "Candeloro Donato: born Scilla c. 1783; alive at Scilla, July 1844",
+     "person": "candeloro-donato",
+     "evidence": "read"
+    },
+    {
+     "place": "Domenico",
+     "year": "",
+     "why": "Domenico Donato: no date and no place in the archive",
+     "person": "domenico-donato-2",
+     "evidence": "read"
+    },
+    {
+     "place": "Michele",
      "year": "1855",
      "why": "Michele Donato: born Scilla 1855; died Scilla 1936",
      "person": "michele-donato",
