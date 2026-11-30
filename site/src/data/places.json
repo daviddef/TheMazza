@@ -2,7 +2,7 @@
  {
   "name": "Scilla, Reggio Calabria",
   "born": 200,
-  "died": 8,
+  "died": 13,
   "buried": 0,
   "lived": 0,
   "first": 1728,
@@ -12,6 +12,8 @@
    "angela-polistena",
    "giovanni-polistena",
    "nunnziata-donato",
+   "nunnziata-donato",
+   "michele-donato",
    "michele-donato",
    "maria-sofi",
    "antonio-polistena-2",
@@ -37,19 +39,17 @@
    "anna-arena",
    "anna-arena",
    "giovanni-arena",
+   "giovanni-arena",
    "rocco-arena",
+   "rocco-arena",
+   "generosa-costa",
    "giovanni-arena-1922",
    "giovanni-arena-1922",
    "antonio-arena-1926",
    "clemente-arena",
-   "giuseppe-arena-1932",
-   "giuseppe-arena-1932",
-   "mario-salvatore-arena",
-   "concetta-russo",
-   "domenico-donato",
-   "santa-donato"
+   "giuseppe-arena-1932"
   ],
-  "n": 208
+  "n": 213
  },
  {
   "name": "Giarre",
@@ -210,7 +210,7 @@
  {
   "name": "Piedimonte Etneo, Catania, Sicily",
   "born": 40,
-  "died": 1,
+  "died": 2,
   "buried": 0,
   "lived": 0,
   "first": 1845,
@@ -219,6 +219,7 @@
    "sebastiano-mazza",
    "salvatore-mazza",
    "maria-nicotra",
+   "rosario-mazza",
    "rosario-mazza",
    "venera-cavallaro",
    "carmelo-armanno",
@@ -254,10 +255,9 @@
    "valeria-mazza",
    "leo-mazza",
    "francesca-mazza",
-   "rosaria-raiti",
-   "leonardo-mazza"
+   "rosaria-raiti"
   ],
-  "n": 41
+  "n": 42
  },
  {
   "name": "Brisbane, Queensland",
@@ -1070,6 +1070,19 @@
   "last": 1961,
   "who": [
    "francesco-melluso"
+  ],
+  "n": 1
+ },
+ {
+  "name": "San Giovanni, Giarre, Catania, Sicily",
+  "born": 1,
+  "died": 0,
+  "buried": 0,
+  "lived": 0,
+  "first": 1841,
+  "last": 1841,
+  "who": [
+   "john-nicotra"
   ],
   "n": 1
  },

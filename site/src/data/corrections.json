@@ -1,6 +1,6 @@
 {
- "count": 282,
- "documented": 210,
+ "count": 283,
+ "documented": 211,
  "groups": [
   {
    "kind": "Missing people — TWO NEW GENERATIONS",
@@ -3115,6 +3115,15 @@
      "treeSays": "No date and no birthplace",
      "recordSays": "Born 19 APRIL 1890 at half past five in the afternoon, at Via Grotte 12, SCILLA, to CAMILLO ANTONIO POLISTINA, a fisherman, and GIOVANNA ROMANO his wife; registered on 21 April. His naturalisation declaration of November 1925 gives the same day and the same father, and he signs Francesco Polistina.",
      "source": "Scilla, Nati 1890, atto 108, read at the image; NAA: A1, 1925/25718 (item 1615458)",
+     "confidence": "documented"
+    },
+    {
+     "kind": "Birth -- missing entirely",
+     "who": "John Nicotra",
+     "slug": "john-nicotra",
+     "treeSays": "No birth date.",
+     "recordSays": "BORN AT SAN GIOVANNI (GIARRE), 7 January 1841: Nati 1841 atto 3 and the annual index, which names ROSARIO NICOTRA and VENERA MURABITO as the parents. The mother's name and the baptism note are read on the act; the father's first name rests on the index. This settles the two declared ages in favour of the marriage of 1872.",
+     "source": "San Giovanni (Giarre), Nati 1841 atto 3 and its annual index (Antenati an_ua19994298)",
      "confidence": "documented"
     }
    ]

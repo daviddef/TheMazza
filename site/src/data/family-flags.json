@@ -158,7 +158,7 @@
         },
         {
           "name": "Giovanni Arena",
-          "years": "b. 1854",
+          "years": "1854–1936",
           "origin": "Scilla",
           "originGrade": "doc",
           "spouse": "Concetta Russo",
@@ -167,7 +167,7 @@
           "atYear": "",
           "living": false,
           "person": "giovanni-arena",
-          "title": "Giovanni Arena: born Scilla 1854",
+          "title": "Giovanni Arena: born Scilla 1854; died Scilla 1936",
           "spousePerson": "concetta-russo",
           "flags": [
             {
@@ -368,16 +368,16 @@
         },
         {
           "name": "John Nicotra",
-          "years": "",
-          "origin": "place not known",
-          "originGrade": "lore",
+          "years": "b. 1841",
+          "origin": "San Giovanni",
+          "originGrade": "doc",
           "spouse": "Venera Cassaneti",
           "spouseOrigin": "place not known",
           "atPlace": "",
           "atYear": "",
           "living": false,
           "person": "john-nicotra",
-          "title": "John Nicotra: no date and no place in the archive",
+          "title": "John Nicotra: born San Giovanni 1841",
           "spousePerson": "venera-cassaneti"
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "name": "Michele Donato",
-          "years": "b. 1855",
+          "years": "1855–1936",
           "origin": "Scilla",
           "originGrade": "doc",
           "spouse": "Maria Sofi",
@@ -966,7 +966,7 @@
           "atYear": "",
           "living": false,
           "person": "michele-donato",
-          "title": "Michele Donato: born Scilla 1855",
+          "title": "Michele Donato: born Scilla 1855; died Scilla 1936",
           "spousePerson": "maria-sofi",
           "flags": [
             {
@@ -995,7 +995,7 @@
         },
         {
           "name": "Nunnziata Donato",
-          "years": "b. 1892",
+          "years": "1892–1975",
           "origin": "Scilla",
           "originGrade": "doc",
           "spouse": "Giovanni Polistena",
@@ -1004,30 +1004,32 @@
           "atYear": "",
           "living": false,
           "person": "nunnziata-donato",
-          "title": "Nunnziata Donato: born Scilla 1892",
+          "title": "Nunnziata Donato: born Scilla 1892; died Scilla 1975",
           "spousePerson": "giovanni-polistena",
           "flags": [
             {
-              "kind": "today",
+              "kind": "era",
               "line": "from",
               "place": "Scilla",
-              "svg": "italy-flags--era-1946.svg",
-              "flag": "italy-flags--era-1946",
-              "country": "IT",
-              "year": null,
-              "label": "from Scilla: Italy today",
-              "grade": "doc"
+              "svg": "italy-flags--era-1861.svg",
+              "flag": "italy-flags--era-1861",
+              "era": "calabria--era-1861",
+              "year": 1892,
+              "label": "from Scilla, 1892: Italy then",
+              "grade": "doc",
+              "assessed": true
             },
             {
-              "kind": "today",
+              "kind": "era",
               "line": "spouse",
               "place": "Scilla",
-              "svg": "italy-flags--era-1946.svg",
-              "flag": "italy-flags--era-1946",
-              "country": "IT",
-              "year": null,
-              "label": "spouse of Scilla: Italy today",
-              "grade": "doc"
+              "svg": "italy-flags--era-1861.svg",
+              "flag": "italy-flags--era-1861",
+              "era": "calabria--era-1861",
+              "year": 1892,
+              "label": "spouse of Scilla, 1892: Italy then",
+              "grade": "doc",
+              "assessed": true
             }
           ]
         }

@@ -243,8 +243,10 @@ const palette = { bg: "var(--panel)", "node-bg": "var(--ground)", line: "var(--t
           refuses. So it says that one of them is, and where to look. */}
       {hasCorrections ? (
         <p class="small">
-          <strong>A register contradicts {p.treeBorn ? "the family tree here" : "what is written above"}.</strong>{" "}
-          {p.treeBorn ? `The birth date above is the register's; the family tree says ${p.treeBorn}. The other lines in this block are` : "The lines in this block are"}
+          <strong>A register contradicts {p.treeBorn || p.treeDied ? "the family tree here" : "what is written above"}.</strong>{" "}
+          {p.treeBorn ? (p.treeBorn === "—" ? "The birth date above is a register's; the family tree gives none. " : `The birth date above is the register's; the family tree says ${p.treeBorn}. `) : ""}
+          {p.treeDied ? (p.treeDied === "—" ? "The death date above is taken from the records; the family tree gives none. " : `The death date above is the register's; the family tree says ${p.treeDied}. `) : ""}
+          {p.treeBorn || p.treeDied ? "Any other line in this block is" : "The lines in this block are"}
           {" "}the family tree's account. {p.corrections.length === 1 ? "One reading" : `${p.corrections.length} readings`}
           {" "}taken from the original acts {p.corrections.length === 1 ? "disagrees" : "disagree"} with
           it — <a href="#disputed">what the registers say →</a>

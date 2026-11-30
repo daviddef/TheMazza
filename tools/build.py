@@ -50,25 +50,45 @@ if os.path.exists(_dn):
         _n["kids"] = [k for k in _n["kids"] if k["tag"] not in ("GIVN", "SURN")] + [
             {"tag": "GIVN", "val": _r["given"], "kids": []}, {"tag": "SURN", "val": _r["surname"], "kids": []}]
 
-# data/display-births.tsv does the same for a birth date, where a register has
-# settled that the export's is wrong. The person record carries «treeBorn», so
-# the page can say which line is not the tree's. A newer export that changes the
-# date stops the build.
-OWNER_BORN = {}
-_db = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "display-births.tsv")
-if os.path.exists(_db):
+# data/display-births.tsv and data/display-deaths.tsv do the same for a birth
+# or a death date, where a register has settled that the export's is wrong or the
+# export holds none (treeBorn / treeDied «—»). The person record carries
+# «treeBorn» / «treeDied», so the page can say which line is not the tree's. A
+# newer export that changes the date, or gains one, stops the build.
+def _owner_dates(fname, tag, tree_col, new_col):
+    done = {}
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", fname)
+    if not os.path.exists(path):
+        return done
     import csv as _csv
-    _led = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "src", "data", "person-slugs.json")
-    _id_of = {s: i for i, s in json.load(open(_led, encoding="utf-8"))["slugs"].items()}
-    for _r in _csv.DictReader(open(_db, encoding="utf-8"), delimiter="\t"):
-        _x = _id_of.get(_r["slug"])
-        _d = kid(kid(I[_x], "BIRT") or {"kids": []}, "DATE") if _x in I else None
-        if not _d:
-            sys.exit(f"display-births.tsv: {_r['slug']} has no birth date in the export")
-        if _d["val"].strip() != _r["treeBorn"]:
-            sys.exit(f"display-births.tsv: {_r['slug']}: the export now says «{_d['val']}», the row expects «{_r['treeBorn']}»")
-        _d["val"] = _r["born"]
-        OWNER_BORN[_x] = _r["treeBorn"]
+    led = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "src", "data", "person-slugs.json")
+    id_of = {s: i for i, s in json.load(open(led, encoding="utf-8"))["slugs"].items()}
+    for r in _csv.DictReader(open(path, encoding="utf-8"), delimiter="\t"):
+        x = id_of.get(r["slug"])
+        if x not in I:
+            sys.exit(f"{fname}: {r['slug']} is not a person in the export")
+        ev = kid(I[x], tag)
+        d = kid(ev, "DATE") if ev else None
+        was = d["val"].strip() if d else "\u2014"
+        if was != r[tree_col]:
+            sys.exit(f"{fname}: {r['slug']}: the export now says «{was}», the row expects «{r[tree_col]}»")
+        if not ev:
+            ev = {"tag": tag, "val": "", "kids": []}
+            I[x]["kids"].append(ev)
+        if d:
+            d["val"] = r[new_col]
+        else:
+            ev["kids"].append({"tag": "DATE", "val": r[new_col], "kids": []})
+        place = (r.get("place") or "").strip()
+        if place:
+            if kid(ev, "PLAC"):
+                sys.exit(f"{fname}: {r['slug']}: the export already gives a place; leave «place» empty")
+            ev["kids"].append({"tag": "PLAC", "val": place, "kids": []})
+        done[x] = r[tree_col]
+    return done
+
+OWNER_BORN = _owner_dates("display-births.tsv", "BIRT", "treeBorn", "born")
+OWNER_DIED = _owner_dates("display-deaths.tsv", "DEAT", "treeDied", "died")
 
 # ---------------------------------------------------------------- names, dates
 
@@ -927,6 +947,8 @@ def record(x):
     })
     if x in OWNER_BORN:
         rec["treeBorn"] = OWNER_BORN[x]
+    if x in OWNER_DIED:
+        rec["treeDied"] = OWNER_DIED[x]
     return rec
 
 records = [record(x) for x in people_ids if not is_held(x)]

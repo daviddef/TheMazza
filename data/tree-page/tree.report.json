@@ -4,9 +4,9 @@
  "living": 217,
  "living_policy": "omit",
  "undated_dropped": 50,
- "birth_year_estimated": 325,
- "death_year_estimated": 541,
- "placed_from_relative": 54,
+ "birth_year_estimated": 324,
+ "death_year_estimated": 535,
+ "placed_from_relative": 53,
  "dropped_unplaced": 13,
  "unresolved_places": {
   "Italy": 7,
@@ -29,7 +29,7 @@
  ],
  "places": {
   "from_gazetteer": 38,
-  "from_additions": 4,
+  "from_additions": 5,
   "refused": {
    "America": "a country (the United States) or a continent, not a place",
    "Austria": "a country, not a place",
@@ -59,8 +59,9 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 322,
+  "people_coloured_by_a_catalogued_family": 469,
   "catalogue_families_present": [
+   "arena",
    "barbuto",
    "bonanno",
    "briganti",
@@ -70,21 +71,26 @@
    "collia",
    "curcuruto",
    "d-agostino",
+   "donato",
    "faro",
    "fasone",
+   "fragala",
    "mazza",
+   "melluso",
    "morabito",
    "nicotra",
    "patane",
    "pennisi",
    "polistena",
    "pontello",
+   "prostamo",
    "ragusa",
    "raiti",
    "spina",
    "suderi",
    "varbaro",
-   "vasta"
+   "vasta",
+   "ventrice"
   ],
   "colours": [
    {
@@ -99,12 +105,12 @@
    },
    {
     "name": "Arena",
-    "from_catalogue": false,
+    "from_catalogue": true,
     "people": 53
    },
    {
     "name": "Prostamo",
-    "from_catalogue": false,
+    "from_catalogue": true,
     "people": 39
    },
    {
@@ -114,7 +120,7 @@
    },
    {
     "name": "Donato",
-    "from_catalogue": false,
+    "from_catalogue": true,
     "people": 34
    },
    {

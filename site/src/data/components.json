@@ -4,7 +4,7 @@
   "n": 555,
   "earliest": 1697,
   "latest": 1970,
-  "dated": 201,
+  "dated": 202,
   "towns": [
    {
     "name": "Briatico, Vibo Valentia, Calabria",
@@ -402,6 +402,15 @@
     "birthPlace": ""
    },
    {
+    "slug": "john-nicotra",
+    "name": "John Nicotra",
+    "surname": "Nicotra",
+    "born": 1841,
+    "died": null,
+    "living": false,
+    "birthPlace": "San Giovanni, Giarre, Catania, Sicily"
+   },
+   {
     "slug": "francesco-anile",
     "name": "Francesco Anile",
     "surname": "Anile",
@@ -415,7 +424,7 @@
     "name": "Rosario Mazza",
     "surname": "Mazza",
     "born": 1845,
-    "died": null,
+    "died": 1924,
     "living": false,
     "birthPlace": "Piedimonte Etneo, Catania, Sicily"
    },
@@ -478,7 +487,7 @@
     "name": "Giovanni Arena",
     "surname": "Arena",
     "born": 1854,
-    "died": null,
+    "died": 1936,
     "living": false,
     "birthPlace": "Scilla, Reggio Calabria"
    },
@@ -496,7 +505,7 @@
     "name": "Michele Donato",
     "surname": "Donato",
     "born": 1855,
-    "died": null,
+    "died": 1936,
     "living": false,
     "birthPlace": "Scilla, Reggio Calabria"
    },
@@ -613,7 +622,7 @@
     "name": "Rocco Arena",
     "surname": "Arena",
     "born": 1861,
-    "died": null,
+    "died": 1932,
     "living": false,
     "birthPlace": "Scilla, Reggio Calabria"
    },
@@ -910,7 +919,7 @@
     "name": "Nunnziata Donato",
     "surname": "Donato",
     "born": 1892,
-    "died": null,
+    "died": 1975,
     "living": false,
     "birthPlace": "Scilla, Reggio Calabria"
    },
@@ -2989,7 +2998,7 @@
     "name": "Generosa Costa",
     "surname": "Costa",
     "born": null,
-    "died": null,
+    "died": 1916,
     "living": false,
     "birthPlace": "Italy"
    },
@@ -3411,15 +3420,6 @@
     "slug": "john-corones",
     "name": "John Corones",
     "surname": "Corones",
-    "born": null,
-    "died": null,
-    "living": false,
-    "birthPlace": ""
-   },
-   {
-    "slug": "john-nicotra",
-    "name": "John Nicotra",
-    "surname": "Nicotra",
     "born": null,
     "died": null,
     "living": false,

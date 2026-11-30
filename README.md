@@ -10,38 +10,35 @@ and of Brisbane.
 > every Sicilian step a document.
 >
 > The same day cost the archive its other headline. The Calabrian **Prostamo of Briatico** were said
-> to run nine generations to **1697**. Audited, they are **documented to Domenico Prostamo, a sailor
-> dead before 1886**, and **asserted for four generations above him** by a tree already shown to be
-> six years out on two Sicilian births. **A surname is a poor guide to where a family comes from —
-> and an undated pedigree is a poor guide to anything.**
+> to run nine generations to **1697**. Audited that day, they could not carry it. Marriage papers read
+> since take the line, act by act, to **Pasquale Prostamo of Pizzo**, born about 1753; the two
+> generations above him still rest on the family tree alone. **A surname is a poor guide to where a
+> family comes from — and an undated pedigree is a poor guide to anything.**
 
 Built from a MyHeritage tree contributed by **Michael Mazza**, exported 9 September 2026.
 Sister archive to [The Falco Archive](https://github.com/daviddef/TheFalco).
 
 ## What is here
 
-- **599 people**, 280 households, 63 places, 123 surnames.
-  Only **69** of them have a death recorded anywhere — a measure of how undated this
-  tree still is, not of who is alive.
-- **The ancestors of the two children.** 62 people across 10 generations, counted
-  against the 2,046 there ought to be: **complete** for grandparents, **50%** at the third generation,
-  **5.5%** at the seventh, **0.2%** at the tenth. What survives that far is one thread.
-- **The Mazza name line runs seven generations** — from **Mariano Mazza**, born about 1815 and named
-  only in his grandson's act of birth, to two children born in Brisbane. It was four generations deep,
-  ending at an undated Rosario, on the morning the archive was built.
-- **The four quarters.** Michael Rocco Mazza's four grandparents were born 1920–1928 in three towns
-  that had no connection to each other, and all four were in Queensland by 1954.
-- **Four plots in a row.** Those same four grandparents lie in **consecutive plots V-1026 to V-1029**
-  at Nudgee, buried in the order they died — nineteen years between the first and the last.
-- **Nine ships, named.** The tree recorded eighteen crossings and no vessel. The NAA passenger index
-  gave nine: the *Toscana* out of Genoa for Sebastiano Mazza, 4 October 1949; the *Surriento*; the
-  *Roma*; the *Palermo* that landed a sixteen-year-old Michele Mazza at Brisbane in 1925.
-- **The Mazza and the Arena as names.** 121 Mazza in **7
-  descent groups that no record joins**; 65 Arena in **16 descent groups**, 47 of them in one.
-  The surname the archive is named for is the most fragmented thing in it.
-- **Two emigrations, fifty years apart** — New York from 1906, Fremantle and Brisbane 1949–1957 —
-  and a third branch to **Buenos Aires**.
-- **133 family photographs**, downloaded before the MyHeritage links expired on 16 September 2026.
+Counts as built on 30 November 2026. The site's own pages are the current figures.
+
+- **1,128 people**, 506 households, 54 places, 232 surnames. 132 are held as living, and 25 more who may
+  be children are not published.
+- **The ancestors of the two children.** 121 people across ten generations, counted against the 2,046
+  there ought to be: complete for parents and grandparents, 24 of 128 at the seventh generation, and 2 at
+  the tenth.
+- **The Mazza name line runs seven generations**, from **Mariano Mazza**, born about 1809, to two children
+  born in Brisbane. It was four generations deep, ending at an undated Rosario, on the morning the archive
+  was built.
+- **The four quarters.** Four grandparents born 1920–1928 in three towns that had no connection to each
+  other, all four in Queensland by 1954.
+- **Four plots in a row.** Those same four lie in **consecutive plots V-1026 to V-1029** at Nudgee, buried
+  in the order they died, nineteen years between the first and the last.
+- **Ships, named.** The tree recorded crossings and no vessel; the National Archives of Australia
+  passenger index and the arrival lists have since named many of them (`/crossings/`).
+- **Two emigrations, fifty years apart** — to New York, and then to Fremantle and Brisbane from 1949 — and
+  a third branch to **Buenos Aires**.
+- **Photographs** of people who are not living, saved before the MyHeritage links expired on 16 September 2026.
 
 ## The hundred and ten, joined
 
@@ -57,18 +54,18 @@ Mariano», aged 28**, and his mother as **Leonarda Bonanno di Gaetano**. Marriag
 **Orazio, Ignazio and Giovanni**. One man.
 
 All hundred and ten are the families of **Michael Rocco Mazza's great-great-uncles**. The main
-component is now **581 people**.
+component held **577 people** on 30 November 2026.
 
 The join is **declared**, not inferred: automatic merges here require evidence inside the export,
 and this argument comes from outside it. It lives in `data/documented-joins.tsv` with its citation,
 and is published in full at
-[/the-hundred-and-ten](https://daviddef.github.io/TheMazza/the-hundred-and-ten/) so it can be
+[/the-hundred-and-ten](https://mazza.defranceski.com/the-hundred-and-ten/) so it can be
 attacked.
 
 The build still merges two records only on **evidence** — the same birth year, or the same parents,
 or the same spouse and children. A shared name is not evidence: this tree holds four undated men
-called Rosario Mazza and four called Giuseppe Arena. **58 shared names are still left
-standing apart** rather than invent a descent.
+called Rosario Mazza and four called Giuseppe Arena. **Shared names are still left
+standing apart** (50 on 30 November 2026) rather than invent a descent.
 
 ## Method
 
@@ -126,18 +123,22 @@ or when `/who/` links a name page.
 ```bash
 cd site
 npm install
-npm run dev      # http://localhost:4324
+npm run dev      # http://localhost:4326
 npm run build    # static output in site/dist
 ```
 
-Deploys to GitHub Pages on every push to `main`.
+`npm run build` does not rebuild `people.json`: after a change to the export, to `data/display-*.tsv`, to
+`data/documented-*.tsv` or to `data/corrections.tsv`, run the builders in `tools/` first (`build.py` and those after
+it), then `python3 tools/build-tree-page.py`, which the build checks.
+
+Deploys to GitHub Pages on every push to `main`: <https://mazza.defranceski.com/>.
 
 ## Layout
 
 ```
 sources/mazza-myheritage.ged     the export everything is built from
-tools/                           ged.py, build.py, build_more.py, build_spine.py, fetch_photos.py
-data/                            audit.json, photo-manifest.json, ahnentafel.json
+tools/                           the builders and the gates (ged.py, build.py, ...)
+data/                            the tables the archive writes by hand (*.tsv) and the files built from them
 photos/                          photographs of people who are NOT living; a living person's photograph is never kept here
 site/src/data/                   people, quarters, spine, places, families, crossings, burials
 site/src/pages/                  the archive itself
@@ -145,8 +146,7 @@ site/src/pages/                  the archive itself
 
 ## The work
 
-No Italian civil register has been read for this family yet. The Antenati portal of the Italian
-state archives holds the *stato civile* from 1809 for **Catania** (Piedimonte Etneo),
-**Catanzaro / Vibo Valentia** (Briatico) and **Reggio Calabria** (Scilla), and it is free.
-That, the National Archives of Australia passenger records that would name the ships, and the
-Nudgee burial register are the next three things.
+The Italian civil registers on the Antenati portal of the state archives are the main source: most rows of the
+search log (`/searched/`) are Antenati volumes for the Catania and Reggio Calabria towns and for Briatico and Pizzo.
+What is still wanted is on `/worklist/` and `/open-questions/`; among it are the access requests to the National
+Archives of Australia.

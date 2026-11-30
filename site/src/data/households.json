@@ -4747,6 +4747,70 @@
   "born": 1840
  },
  {
+  "name": "John Nicotra & Venera Cassaneti",
+  "head": "john-nicotra",
+  "headId": "@I358@",
+  "spouse": {
+   "id": "@I359@",
+   "name": "Venera Cassaneti",
+   "slug": "venera-cassaneti",
+   "living": false
+  },
+  "children": [
+   {
+    "id": "@I525@",
+    "name": "Rosa Nicotra",
+    "slug": "rosa-nicotra",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I5@",
+    "name": "Maria Nicotra",
+    "slug": "maria-nicotra",
+    "living": false,
+    "via": "index"
+   },
+   {
+    "id": "@I500001@",
+    "name": "Antonina Nicotra",
+    "slug": "antonina-nicotra",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I528@",
+    "name": "Angela Nicotra",
+    "slug": "angela-nicotra",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I529@",
+    "name": "Rosario Nicotra",
+    "slug": "rosario-nicotra",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I526@",
+    "name": "Venera Nicotra",
+    "slug": "venera-nicotra",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@I527@",
+    "name": "Nina Nicotra",
+    "slug": "nina-nicotra",
+    "living": false,
+    "via": "tree"
+   }
+  ],
+  "place": "San Giovanni, Giarre, Catania, Sicily",
+  "born": 1841
+ },
+ {
   "name": "Salvatore Mazza",
   "head": "salvatore-mazza-1841",
   "headId": "@Rsalvatore-mazza@",
@@ -10457,70 +10521,6 @@
     "slug": "rocco-donato-1852",
     "living": false,
     "via": "read"
-   }
-  ],
-  "place": "",
-  "born": null
- },
- {
-  "name": "John Nicotra & Venera Cassaneti",
-  "head": "john-nicotra",
-  "headId": "@I358@",
-  "spouse": {
-   "id": "@I359@",
-   "name": "Venera Cassaneti",
-   "slug": "venera-cassaneti",
-   "living": false
-  },
-  "children": [
-   {
-    "id": "@I525@",
-    "name": "Rosa Nicotra",
-    "slug": "rosa-nicotra",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I5@",
-    "name": "Maria Nicotra",
-    "slug": "maria-nicotra",
-    "living": false,
-    "via": "index"
-   },
-   {
-    "id": "@I500001@",
-    "name": "Antonina Nicotra",
-    "slug": "antonina-nicotra",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I528@",
-    "name": "Angela Nicotra",
-    "slug": "angela-nicotra",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I529@",
-    "name": "Rosario Nicotra",
-    "slug": "rosario-nicotra",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I526@",
-    "name": "Venera Nicotra",
-    "slug": "venera-nicotra",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@I527@",
-    "name": "Nina Nicotra",
-    "slug": "nina-nicotra",
-    "living": false,
-    "via": "tree"
    }
   ],
   "place": "",

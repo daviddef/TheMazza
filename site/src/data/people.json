@@ -1882,7 +1882,7 @@
   "living": false,
   "comp": 1,
   "born": 1845,
-  "died": null,
+  "died": 1924,
   "events": [
    {
     "what": "born",
@@ -1890,15 +1890,23 @@
     "date": "2 June 1845",
     "year": 1845,
     "place": "Piedimonte Etneo, Catania, Sicily"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "15 November 1924",
+    "year": 1924,
+    "place": "Piedimonte Etneo, Catania, Sicily"
    }
   ],
   "birthPlace": "Piedimonte Etneo, Catania, Sicily",
-  "deathPlace": "",
+  "deathPlace": "Piedimonte Etneo, Catania, Sicily",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
   "treeBorn": "1850",
+  "treeDied": "—",
   "parents": [
    {
     "id": "@Rmariano-mazza-2@",
@@ -2408,6 +2416,11 @@
     "kind": "burial register",
     "what": "Brisbane Catholic Cemeteries register — plot V-1029",
     "href": "/nudgee"
+   },
+   {
+    "kind": "passenger index",
+    "what": "NAA passenger arrivals index — the Sydney, 27 Dec 1953",
+    "href": "/crossings"
    },
    {
     "kind": "naturalisation file",
@@ -8255,7 +8268,7 @@
   "living": false,
   "comp": 1,
   "born": 1892,
-  "died": null,
+  "died": 1975,
   "events": [
    {
     "what": "born",
@@ -8263,10 +8276,17 @@
     "date": "6 July 1892",
     "year": 1892,
     "place": "Scilla, Reggio Calabria"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "26 August 1975",
+    "year": 1975,
+    "place": "Scilla, Reggio Calabria"
    }
   ],
   "birthPlace": "Scilla, Reggio Calabria",
-  "deathPlace": "",
+  "deathPlace": "Scilla, Reggio Calabria",
   "burialPlace": "",
   "sources": [],
   "photos": [
@@ -8278,6 +8298,7 @@
     1600
    ]
   },
+  "treeDied": "—",
   "parents": [
    {
     "id": "@I122@",
@@ -8414,13 +8435,20 @@
   "living": false,
   "comp": 1,
   "born": 1855,
-  "died": null,
+  "died": 1936,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
     "date": "3 October 1855",
     "year": 1855,
+    "place": "Scilla, Reggio Calabria"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "10 May 1936",
+    "year": 1936,
     "place": "Scilla, Reggio Calabria"
    },
    {
@@ -8439,12 +8467,13 @@
    }
   ],
   "birthPlace": "Scilla, Reggio Calabria",
-  "deathPlace": "",
+  "deathPlace": "Scilla, Reggio Calabria",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
   "treeBorn": "1851",
+  "treeDied": "—",
   "parents": [
    {
     "id": "@I355@",
@@ -16321,7 +16350,7 @@
   "living": false,
   "comp": 1,
   "born": 1854,
-  "died": null,
+  "died": 1936,
   "events": [
    {
     "what": "born",
@@ -16329,15 +16358,23 @@
     "date": "30 April 1854",
     "year": 1854,
     "place": "Scilla, Reggio Calabria"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "31 March 1936",
+    "year": 1936,
+    "place": "Scilla, Reggio Calabria"
    }
   ],
   "birthPlace": "Scilla, Reggio Calabria",
-  "deathPlace": "",
+  "deathPlace": "Scilla, Reggio Calabria",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
   "treeBorn": "1870",
+  "treeDied": "—",
   "parents": [
    {
     "id": "@Rfrancesco-antonio-arena@",
@@ -16466,7 +16503,7 @@
   "living": false,
   "comp": 1,
   "born": 1861,
-  "died": null,
+  "died": 1932,
   "events": [
    {
     "what": "born",
@@ -16481,6 +16518,13 @@
     "date": "1900",
     "year": 1900,
     "place": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "8 February 1932",
+    "year": 1932,
+    "place": "Scilla, Reggio Calabria"
    },
    {
     "what": "arrival",
@@ -16505,11 +16549,12 @@
    }
   ],
   "birthPlace": "Scilla, Reggio Calabria",
-  "deathPlace": "",
+  "deathPlace": "Scilla, Reggio Calabria",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeDied": "—",
   "parents": [],
   "children": [
    {
@@ -16544,11 +16589,6 @@
   ],
   "siblings": [],
   "records": [
-   {
-    "kind": "passenger index",
-    "what": "NAA passenger arrivals index — the Sydney, 27 Dec 1953",
-    "href": "/crossings"
-   },
    {
     "kind": "passenger manifest",
     "what": "Scilla, Nati 1861 atto 228 and 1860 atto 45 — his birth, and his brother's",
@@ -16638,7 +16678,7 @@
   "living": false,
   "comp": 1,
   "born": null,
-  "died": null,
+  "died": 1916,
   "events": [
    {
     "what": "born",
@@ -16655,6 +16695,13 @@
     "place": ""
    },
    {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "6 June 1916",
+    "year": 1916,
+    "place": "Scilla, Reggio Calabria"
+   },
+   {
     "what": "arrival",
     "tag": "EVEN",
     "date": "1894",
@@ -16663,11 +16710,12 @@
    }
   ],
   "birthPlace": "Italy",
-  "deathPlace": "",
+  "deathPlace": "Scilla, Reggio Calabria",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeDied": "—",
   "parents": [
    {
     "id": "@Rantonio-costa@",
@@ -23751,15 +23799,24 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": null,
+  "born": 1841,
   "died": null,
-  "events": [],
-  "birthPlace": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "7 January 1841",
+    "year": 1841,
+    "place": "San Giovanni, Giarre, Catania, Sicily"
+   }
+  ],
+  "birthPlace": "San Giovanni, Giarre, Catania, Sicily",
   "deathPlace": "",
   "burialPlace": "",
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "—",
   "parents": [
    {
     "id": "@Rrosario-nicotra@",
@@ -23851,12 +23908,18 @@
     "kind": "documented",
     "what": "Piedimonte Etneo, Matrimoni 1872 atto 20; Mascali, Nati 1873 atto 145",
     "href": "/corrections"
+   },
+   {
+    "kind": "documented",
+    "what": "San Giovanni (Giarre), Nati 1841 atto 3 and its annual index (Antenati an_ua19994298)",
+    "href": "/corrections"
    }
   ],
   "corrections": [
    "MARIA NICOTRA'S FATHER, and the man the Queensland death registration of 1963 calls «John Nicotra» and nothing else. Here he is in his own act: «sono comparsi GIOVANNI NICOTRA, di anni trentuno, di professione bracciante, DOMICILIATO E RESIDENTE A MASCALI, figlio di ROSARIO, di professione bracciante, e di VENERA MURABITO, contadina, domiciliati e residenti PURE IN MASCALI». HE IS NOT A PIEDIMONTE MAN. He married into the town and lived in the next one, which is why fourteen consecutive Piedimonte birth indexes produced no daughter of his. UPDATE 23 NOVEMBER 2026 — HIS BIRTH ACT: BORN AT SAN GIOVANNI, the Giarre of the 1872 certificate. The Nati 1841 Tavola of San Giovanni (a separate Antenati series from Giarre and Macchia, which is why eleven Giarre years and the Macchia register never held him) lists «3. Nicotra Giovanni — Rosario / Murabito Venera — 7 Genn° 1841», and act 3 (image 5) is a Nicotra child of VENERA MURABITO «di anni trenta», the baptism return reading «Giovanni Nicotra». The father's age and trade and the hour are not legible in the image; his first name rests on the Tavola. The mother's age puts her about 1811, against 32 in 1850 at Macchia: the ages of these women do not agree anywhere in this file. WHICH ROSARIO is still open: the act is of San Giovanni, so the Rosario of S. Giovanni (b. c. 1794, wife Paola Previtera) is now a live candidate beside the Simone line; the test is a San Giovanni marriage or Paola's death. SECOND UPDATE 23 NOVEMBER 2026: A SISTER IS FOUND, MARIA, born 3 April 1842 at San Giovanni (Nati 1842 atto 24), of ROSARIO NICOTRA «di anni trenta», BRACCIALE, and VENERA MORABITO. A father of thirty makes him the Milo bracciale of the Macchia acts (b. about 1812) rather than the Rosario of the Simone line or the S. Giovanni Rosario b. about 1794; the household is the one at Macchia in 1850-57. The question of which Rosario is his father is therefore narrowed, not closed: the Rosario of Mascali 1890 is called «about ninety». UPDATE 23 NOVEMBER 2026 (gap years): two further brothers found at San Giovanni, Giuseppe (b. 29 October 1845, act 92) and Sebastiano (b. 21 December 1847, act 119), and none in 1844, 1846, 1848 or 1849. The act headers read «Comune di Giarre»: San Giovanni is the register of the Giarre quartieri S. Giovanni and S. Alfio, which is why «nato a Giarre» in 1872 was right. UPDATE 23 NOVEMBER 2026: HIS PARENTS' MARRIAGE FOUND, San Giovanni Matrimoni 1839 atto 11: Rosario Nicotra (30), son of Simone and Marianna Daidone, married Venera Murabito (22), daughter of the late Salvadore, in September 1839, fifteen months before Giovanni's birth. His paternal grandparents are therefore Simone Nicotra and Marianna Daidone; the Rosario of Paola Previtera and the Rosario of Spina Rosa are not his father.",
    "A father six years younger in three years — TWO DECLARED AGES THAT DO NOT AGREE. «Di anni TRENTUNO» at his marriage on 7 October 1872, which puts his birth about 1841; «di anni VENTOTTO» at his daughter Maria's birth on 10 December 1875, which puts it about 1847. Six years the wrong way in three. KEPT AS A CONFLICT rather than averaged: his own birth act at Mascali, in either 1841 or 1847, would settle it and would carry his parents Rosario Nicotra and Venera Murabito independently. The identification of the two men does NOT rest on the age -- it rests on the wife, VENERA CASSANITI, named in both acts, and on the comune.",
-   "Age — two acts disagree by five years — THE TWO ACTS THAT NAME HIM GIVE AGES THAT CANNOT BOTH BE RIGHT. Piedimonte Matrimoni 1872 atto 20 makes him THIRTY-ONE in October 1872, so born about 1841. Mascali Nati 1873 atto 145 makes him TWENTY-SIX in December 1873, so born about 1847. He should be thirty-two by the second act and is declared six years younger. It is the same man — the wife is VENERA CASSANITI FU GAETANO in both, aged twenty-four in each, and the father is ROSARIO in both — so this is a declared age and not a different household. This archive's own audit says declared ages run one to four years out as a matter of routine; six is past that, and NEITHER YEAR IS ADOPTED. His birth is between about 1841 and about 1847 and the register that would settle it is Giarre, where he says he was born."
+   "Age — two acts disagree by five years — THE TWO ACTS THAT NAME HIM GIVE AGES THAT CANNOT BOTH BE RIGHT. Piedimonte Matrimoni 1872 atto 20 makes him THIRTY-ONE in October 1872, so born about 1841. Mascali Nati 1873 atto 145 makes him TWENTY-SIX in December 1873, so born about 1847. He should be thirty-two by the second act and is declared six years younger. It is the same man — the wife is VENERA CASSANITI FU GAETANO in both, aged twenty-four in each, and the father is ROSARIO in both — so this is a declared age and not a different household. This archive's own audit says declared ages run one to four years out as a matter of routine; six is past that, and NEITHER YEAR IS ADOPTED. His birth is between about 1841 and about 1847 and the register that would settle it is Giarre, where he says he was born.",
+   "Birth -- missing entirely — BORN AT SAN GIOVANNI (GIARRE), 7 January 1841: Nati 1841 atto 3 and the annual index, which names ROSARIO NICOTRA and VENERA MURABITO as the parents. The mother's name and the baptism note are read on the act; the father's first name rests on the index. This settles the two declared ages in favour of the marriage of 1872."
   ],
   "onSpine": true,
   "ancGen": 5

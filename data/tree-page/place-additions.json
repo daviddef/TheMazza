@@ -36,6 +36,15 @@
    "iso": "AU",
    "atlas_id": "murwillumbah-nsw",
    "how": "the string names Murwillumbah, New South Wales; the gazetteer's answer is that town but is marked approx only because of the abbreviation. Point: the Record Atlas place Murwillumbah NSW"
+  },
+  "San Giovanni, Giarre, Catania, Sicily": {
+   "name": "Giarre",
+   "lat": 37.72686,
+   "lon": 15.18769,
+   "country": "Italy",
+   "iso": "IT",
+   "atlas_id": "giarre",
+   "how": "the string names the San Giovanni quarter of Giarre, which kept its own civil registers; no point of its own is held, so it is drawn at Giarre"
   }
  },
  "refused": {

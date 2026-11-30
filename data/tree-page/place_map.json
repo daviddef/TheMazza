@@ -305,6 +305,15 @@
   "atlas_id": null,
   "how": "data/era-ground.tsv has a row; the archive's gazetteer holds this name (exact: Riposto, Catania, Sicilia, 95018, Italia); country by the Atlas's geo.country_of"
  },
+ "San Giovanni, Giarre, Catania, Sicily": {
+  "name": "Giarre",
+  "lat": 37.72686,
+  "lon": 15.18769,
+  "country": "Italy",
+  "iso": "IT",
+  "atlas_id": "giarre",
+  "how": "the string names the San Giovanni quarter of Giarre, which kept its own civil registers; no point of its own is held, so it is drawn at Giarre"
+ },
  "Scilla": {
   "name": "Scilla",
   "lat": 38.25067,

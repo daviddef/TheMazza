@@ -239,7 +239,7 @@
      "name": "Nunnziata Donato",
      "surname": "Donato",
      "born": 1892,
-     "died": null,
+     "died": 1975,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -384,7 +384,7 @@
      "name": "Giovanni Arena",
      "surname": "Arena",
      "born": 1854,
-     "died": null,
+     "died": 1936,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -399,7 +399,7 @@
      "name": "Rocco Arena",
      "surname": "Arena",
      "born": 1861,
-     "died": null,
+     "died": 1932,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -429,7 +429,7 @@
      "name": "Generosa Costa",
      "surname": "Costa",
      "born": null,
-     "died": null,
+     "died": 1916,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -444,7 +444,7 @@
      "name": "Michele Donato",
      "surname": "Donato",
      "born": 1855,
-     "died": null,
+     "died": 1936,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -459,7 +459,7 @@
      "name": "Rosario Mazza",
      "surname": "Mazza",
      "born": 1845,
-     "died": null,
+     "died": 1924,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
@@ -503,14 +503,14 @@
      "slug": "john-nicotra",
      "name": "John Nicotra",
      "surname": "Nicotra",
-     "born": null,
+     "born": 1841,
      "died": null,
      "bornText": "",
      "diedText": "",
      "fromRegister": false,
      "registerSources": [],
      "living": false,
-     "birthPlace": "",
+     "birthPlace": "San Giovanni, Giarre, Catania, Sicily",
      "comp": 1
     },
     {
@@ -604,6 +604,10 @@
     },
     {
      "name": "Piedimonte Etneo, Catania, Sicily",
+     "n": 1
+    },
+    {
+     "name": "San Giovanni, Giarre, Catania, Sicily",
      "n": 1
     }
    ]
