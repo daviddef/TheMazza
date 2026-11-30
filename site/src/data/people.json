@@ -518,6 +518,13 @@
     "slug": "rosario-mazza",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@I24@",
+    "name": "Leonarda",
+    "slug": "leonarda",
+    "living": false,
+    "via": "read"
    }
   ],
   "children": [
@@ -575,6 +582,11 @@
   "siblings": [],
   "records": [
    {
+    "kind": "documented addition",
+    "what": "Piedimonte Etneo, Nati 1873 atto 3",
+    "href": "/corrections"
+   },
+   {
     "kind": "documented",
     "what": "FamilySearch full-text, Piedimonte Etneo Nati 1873 atto 3",
     "href": "/corrections"
@@ -601,6 +613,7 @@
    }
   ],
   "corrections": [
+   "HE IS IN THE FAMILY TREE, which dates him 1879: this entry and the tree's were joined into one page on 30 November 2026, on the owner's word. His marriage act of 24 April 1898 calls him 25, born at Piedimonte, son of Rosario and Leonarda Bonanno, and the 1879 annual birth index, read whole, holds no Salvatore Mazza: see the corrections. ROSARIO'S SECOND KNOWN SON: the first, Mariano, was born 12 February 1872 and died 8 March 1872 (Morti 1872 atto 22), which explains why Salvatore follows him within eleven months (born 5 January 1873). Contrada Terremorte.",
    "Birth date — Born 5 January 1873 at Piedimonte Etneo. Six years out.",
    "Death date — Died 19 September 1929.",
    "Birth year — the tree's 1879 has no act, and 1873 does — BORN 5 JANUARY 1873, Piedimonte Etneo Nati atto 3, in CONTRADA TERREMORTE, to «Rosario Mazza di Mariano», twenty-eight, bracciante, and «Leonarda Bonanno di Gaetano». The 1873 act had been read here before; what is new is that the 1879 ANNUAL INDEX has now been read whole and holds NO Salvatore Mazza at all -- only a Mazza Rosaria and a Mazza Venerio. So the tree's year is not merely unsupported, it is excluded at that comune. Six years out, which is this family's usual margin.",
@@ -2083,6 +2096,13 @@
     "slug": "giovanni-mazza-3",
     "living": false,
     "via": "tree"
+   },
+   {
+    "id": "@I4@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [
@@ -2096,8 +2116,8 @@
   "siblings": [],
   "records": [],
   "corrections": [],
-  "onSpine": false,
-  "ancGen": null
+  "onSpine": true,
+  "ancGen": 5
  },
  {
   "id": "@I25@",
@@ -70824,50 +70844,6 @@
     "via": "read"
    }
   ],
-  "children": [],
-  "spouses": [],
-  "siblings": [],
-  "records": [],
-  "corrections": [],
-  "onSpine": false,
-  "ancGen": null
- },
- {
-  "id": "@Rsalvatore-mazza-6@",
-  "slug": "salvatore-mazza-1873",
-  "name": "Salvatore Mazza",
-  "key": "Salvatore Mazza (b. 1873, of Rosario and Leonarda Bonanno)",
-  "given": "Salvatore",
-  "surname": "Mazza",
-  "sex": "",
-  "living": false,
-  "fromRegister": true,
-  "born": 1873,
-  "died": null,
-  "bornText": "5 January 1873",
-  "diedText": "",
-  "events": [
-   {
-    "what": "born",
-    "tag": "BIRT",
-    "date": "5 January 1873",
-    "year": 1873,
-    "place": "Piedimonte Etneo",
-    "text": "5 January 1873"
-   }
-  ],
-  "birthPlace": "Piedimonte Etneo",
-  "deathPlace": "",
-  "burialPlace": "",
-  "trade": "",
-  "sources": [],
-  "registerSources": [
-   "Piedimonte Etneo, Nati 1873 atto 3"
-  ],
-  "registerNote": "ROSARIO'S SECOND KNOWN SON: the first, Mariano, was born 12 February 1872 and died 8 March 1872 (Morti 1872 atto 22), which explains why Salvatore follows him within eleven months (born 5 January 1873). Contrada Terremorte. His death has not been sought.",
-  "registerGen": "4",
-  "photos": [],
-  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
