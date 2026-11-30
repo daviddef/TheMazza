@@ -1,7 +1,7 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 174,
+  "total": 172,
   "groups": [
    {
     "n": 165,
@@ -2740,68 +2740,6 @@
    },
    {
     "n": 1,
-    "earliest": 1875,
-    "latest": 1875,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "ancestorSlugs": [],
-    "people": [
-     {
-      "id": "@Rgiovanni-mazza@",
-      "slug": "giovanni-mazza-1875",
-      "name": "Giovanni Mazza",
-      "surname": "Mazza",
-      "born": 1875,
-      "died": null,
-      "bornText": "28 April 1875",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1875 atto 64",
-       "the marginal note of the same act (an_ua83488, image 31, read at the image by the session)"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
-    "earliest": 1886,
-    "latest": 1886,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "ancestorSlugs": [],
-    "people": [
-     {
-      "id": "@Rignazio-mazza-2@",
-      "slug": "ignazio-mazza-1886",
-      "name": "Ignazio Mazza",
-      "surname": "Mazza",
-      "born": 1886,
-      "died": null,
-      "bornText": "3 September 1886",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1886 atto 195",
-       "the marginal note of the same act (an_ua83500, image 93, read at the image by the session)"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
     "earliest": null,
     "latest": null,
     "towns": [],
@@ -2856,7 +2794,7 @@
  },
  "Arena": {
   "surname": "Arena",
-  "total": 80,
+  "total": 79,
   "groups": [
    {
     "n": 60,
@@ -4002,34 +3940,6 @@
       ],
       "living": false,
       "birthPlace": "Scilla",
-      "comp": 0
-     }
-    ]
-   },
-   {
-    "n": 1,
-    "earliest": 1896,
-    "latest": 1896,
-    "towns": [],
-    "component": 0,
-    "onSpine": [],
-    "ancestorSlugs": [],
-    "people": [
-     {
-      "id": "@Rantonio-arena@",
-      "slug": "antonio-arena-1896",
-      "name": "Antonio Arena",
-      "surname": "Arena",
-      "born": 1896,
-      "died": null,
-      "bornText": "3 October 1896",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "New York Roman Catholic Parish Baptisms — Our Lady of Loretto, 15 November 1896 (Findmypast US/NY/CATH/PR/BAP/01052845)"
-      ],
-      "living": false,
-      "birthPlace": "",
       "comp": 0
      }
     ]

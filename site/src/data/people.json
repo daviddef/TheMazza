@@ -1933,14 +1933,14 @@
     "name": "Ignazio Mazza",
     "slug": "ignazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I354@",
     "name": "Giovanni Mazza",
     "slug": "giovanni-mazza-3",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@Rmariano-mazza@",
@@ -2088,14 +2088,14 @@
     "name": "Ignazio Mazza",
     "slug": "ignazio-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I354@",
     "name": "Giovanni Mazza",
     "slug": "giovanni-mazza-3",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I4@",
@@ -11563,14 +11563,14 @@
     "name": "Rosario Mazza",
     "slug": "rosario-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I24@",
     "name": "Leonarda",
     "slug": "leonarda",
     "living": false,
-    "via": "tree"
+    "via": "read"
    }
   ],
   "children": [],
@@ -11589,8 +11589,28 @@
     "living": false
    }
   ],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented addition",
+    "what": "Piedimonte Etneo, Nati 1886 atto 195; the marginal note of the same act (an_ua83500, image 93, read at the image by the session)",
+    "href": "/corrections"
+   },
+   {
+    "kind": "probable",
+    "what": "Piedimonte Etneo, Nati 1886 atto 195",
+    "href": "/corrections"
+   },
+   {
+    "kind": "probable",
+    "what": "Piedimonte Etneo, Matrimoni 1910 atto 10",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "HE IS IN THE FAMILY TREE, which dates him 1885 and says he died in America: this entry and the tree's Ignazio were joined into one page on 30 November 2026, on the owner's word. A passenger arrivals index at New York has an «Ignasio Mazza» from Piedimonte, single, 21, on 3 September 1907, and an entry indexed «Ignanio Mazza», married, 26, on 8 October 1912: index entries only, naming no parent. Via S. Basilio Sottano n. 40. Rosario is a contadino domiciled in the comune; the family was at Linguaglossa in 1883 (Rosario Marza's son) and is back at Piedimonte by 1886. MARRIED, by the margin of his own birth act: «Unito in matrimonio con Strano Concetta di fu Leonardo con atto del 21.1.910 [the day reads 21, possibly 31], inscritto in Piedmonte N° 10», the note entered at Catania on 7 July 1910: CONCETTA STRANO, daughter of the late Leonardo, in JANUARY 1910, at Piedimonte (act no. 10 of that year's marriage register). His death record has not been sought. 29 NOV 2026: the marriage act is read (Piedimonte Matrimoni 1910 atto 10, 27 January): Ignazio, 23, son of Rosario and Leonarda Bonanno; Concetta Strano, 21, daughter of the late Leonardo and Maria Cardile; witnesses Rosario Cutrufello and Salvatore Bonaccorso.",
+   "Birth date — Born 3 September 1886 at Piedimonte Etneo, via S. Basilio Sottano 40, son of Rosario Mazza and Leonarda Bonanno.",
+   "Marriage -- missing entirely — Married Concetta Strano, 21, daughter of the late Leonardo Strano and Maria Cardile, at Piedimonte Etneo on 27 January 1910, aged 23."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -19683,10 +19703,22 @@
     "kind": "birth register",
     "what": "New York City Births — born 4 October 1896 at Manhattan",
     "href": "/crossings"
+   },
+   {
+    "kind": "documented addition",
+    "what": "New York Roman Catholic Parish Baptisms — Our Lady of Loretto, 15 November 1896 (Findmypast US/NY/CATH/PR/BAP/01052845)",
+    "href": "/corrections"
+   },
+   {
+    "kind": "documented",
+    "what": "New York, New York City Births, 1846-1909",
+    "href": "/corrections"
    }
   ],
   "corrections": [
-   "The tree says 1895 and the 1900 census says October 1895 with an age of five. The birth register says 4 October 1896."
+   "The tree says 1895 and the 1900 census says October 1895 with an age of five. The birth register says 4 October 1896.",
+   "ROCCO ARENA AND GENEROSA COSTA'S SON, BORN IN NEW YORK. Baptised at OUR LADY OF LORETTO on 15 November 1896, six weeks old, with the family at 141 MULBERRY STREET. HE IS IN THE FAMILY TREE, which dates him 1895: this baptism and the tree's Antonio were joined into one page on 30 November 2026, on the owner's word. The city birth register gives 4 October 1896, and the 1900 census has a son Antonio, five, born October 1895. HIS BIRTH DATES THE EMIGRATION FROM THE INSIDE: his sister Anna was born at Scilla in January 1893 and he was born in Manhattan in October 1896, so the household crossed between those two dates -- which fits the 1892 and 1894 crossings already documented for his father.",
+   "Birth date — The New York City birth register says 4 OCTOBER 1896. The 1900 census says October 1895 and gives his age as five. Day and month agree across all three; the year differs by one and the birth register is primary."
   ],
   "onSpine": false,
   "ancGen": null
@@ -23354,14 +23386,14 @@
     "name": "Rosario Mazza",
     "slug": "rosario-mazza",
     "living": false,
-    "via": "tree"
+    "via": "read"
    },
    {
     "id": "@I24@",
     "name": "Leonarda",
     "slug": "leonarda",
     "living": false,
-    "via": "tree"
+    "via": "read"
    }
   ],
   "children": [],
@@ -23380,8 +23412,28 @@
     "living": false
    }
   ],
-  "records": [],
-  "corrections": [],
+  "records": [
+   {
+    "kind": "documented addition",
+    "what": "Piedimonte Etneo, Nati 1875 atto 64; the marginal note of the same act (an_ua83488, image 31, read at the image by the session)",
+    "href": "/corrections"
+   },
+   {
+    "kind": "candidate",
+    "what": "Piedimonte Etneo, Nati 1875 atto 64",
+    "href": "/corrections"
+   },
+   {
+    "kind": "candidate",
+    "what": "Piedimonte Etneo, Matrimoni 1902 atto 30",
+    "href": "/corrections"
+   }
+  ],
+  "corrections": [
+   "HE IS IN THE FAMILY TREE, which gives him no birth date and a death in 1971: this entry and the tree's Giovanni were joined into one page on 30 November 2026, on the owner's word. What matches is the name and both parents. No record of the death has been read, and a death in 1971 would put him at 95 or 96, so that point is still open. MARRIED, by the margin of his own birth act: «Unito in matrimonio con Costanzo Maria di Vincenzo con atto del 13 luglio 902, inscritto in Piedmonte [Piedimonte], Catania 2-2-903»: MARIA COSTANZO, daughter of a Vincenzo, on 13 JULY 1902, registered at Piedimonte, the note entered at Catania on 2 February 1903 (read at the image). Via Archi n. 15. 29 NOV 2026: the marriage act is read (Piedimonte Matrimoni 1902 atto 30, 13 July): Giovanni, 27, contadino, son of Rosario and Leonarda Bonanno; Maria Costanzo, 20, born at Fiumefreddo di Sicilia, daughter of Vincenzo and Concetta Pagano; witnesses Ignazio Zappala and Angelo Puglisi.",
+   "Birth date -- missing entirely — A Giovanni Mazza was born to Rosario Mazza and Leonarda Bonanno at Piedimonte Etneo on 28 April 1875. The name and parents match; a death in 1971 would put that man at 95 or 96.",
+   "Marriage -- missing entirely — The Giovanni born in 1875 married Maria Costanzo, 20, daughter of Vincenzo Costanzo and Concetta Pagano, at Piedimonte Etneo on 13 July 1902, aged 27."
+  ],
   "onSpine": false,
   "ancGen": null
  },
@@ -44500,50 +44552,6 @@
   "ancGen": null
  },
  {
-  "id": "@Rantonio-arena@",
-  "slug": "antonio-arena-1896",
-  "name": "Antonio Arena",
-  "key": "Antonio Arena (b. New York 1896)",
-  "given": "Antonio",
-  "surname": "Arena",
-  "sex": "",
-  "living": false,
-  "fromRegister": true,
-  "born": 1896,
-  "died": null,
-  "bornText": "3 October 1896",
-  "diedText": "",
-  "events": [
-   {
-    "what": "born",
-    "tag": "BIRT",
-    "date": "3 October 1896",
-    "year": 1896,
-    "place": "",
-    "text": "3 October 1896"
-   }
-  ],
-  "birthPlace": "",
-  "deathPlace": "",
-  "burialPlace": "",
-  "trade": "",
-  "sources": [],
-  "registerSources": [
-   "New York Roman Catholic Parish Baptisms — Our Lady of Loretto, 15 November 1896 (Findmypast US/NY/CATH/PR/BAP/01052845)"
-  ],
-  "registerNote": "ROCCO ARENA AND GENEROSA COSTA'S SON, BORN IN NEW YORK. Baptised at OUR LADY OF LORETTO on 15 November 1896, six weeks old, with the family at 141 MULBERRY STREET. THE TREE HAS AN «Antonio Arena» AMONG ROCCO'S CHILDREN AND NO DATES FOR HIM; this is very probably the same boy, but the export's Antonio carries nothing to test it against, so he is entered here rather than merged. HIS BIRTH DATES THE EMIGRATION FROM THE INSIDE: his sister Anna was born at Scilla in January 1893 and he was born in Manhattan in October 1896, so the household crossed between those two dates -- which fits the 1892 and 1894 crossings already documented for his father.",
-  "registerGen": "4",
-  "photos": [],
-  "parents": [],
-  "children": [],
-  "spouses": [],
-  "siblings": [],
-  "records": [],
-  "corrections": [],
-  "onSpine": false,
-  "ancGen": null
- },
- {
   "id": "@Rantonio-arena-2@",
   "slug": "antonio-arena-1902",
   "name": "Antonio Arena",
@@ -54690,51 +54698,6 @@
   "ancGen": null
  },
  {
-  "id": "@Rgiovanni-mazza@",
-  "slug": "giovanni-mazza-1875",
-  "name": "Giovanni Mazza",
-  "key": "Giovanni Mazza (b. 1875, of Rosario and Leonarda Bonanno)",
-  "given": "Giovanni",
-  "surname": "Mazza",
-  "sex": "",
-  "living": false,
-  "fromRegister": true,
-  "born": 1875,
-  "died": null,
-  "bornText": "28 April 1875",
-  "diedText": "",
-  "events": [
-   {
-    "what": "born",
-    "tag": "BIRT",
-    "date": "28 April 1875",
-    "year": 1875,
-    "place": "Piedimonte Etneo",
-    "text": "28 April 1875"
-   }
-  ],
-  "birthPlace": "Piedimonte Etneo",
-  "deathPlace": "",
-  "burialPlace": "",
-  "trade": "",
-  "sources": [],
-  "registerSources": [
-   "Piedimonte Etneo, Nati 1875 atto 64",
-   "the marginal note of the same act (an_ua83488, image 31, read at the image by the session)"
-  ],
-  "registerNote": "MARRIED, by the margin of his own birth act: «Unito in matrimonio con Costanzo Maria di Vincenzo con atto del 13 luglio 902, inscritto in Piedmonte [Piedimonte], Catania 2-2-903»: MARIA COSTANZO, daughter of a Vincenzo, on 13 JULY 1902, registered at Piedimonte, the note entered at Catania on 2 February 1903 (read at the image). Via Archi n. 15. His death has not been sought. 29 NOV 2026: the marriage act is read (Piedimonte Matrimoni 1902 atto 30, 13 July): Giovanni, 27, contadino, son of Rosario and Leonarda Bonanno; Maria Costanzo, 20, born at Fiumefreddo di Sicilia, daughter of Vincenzo and Concetta Pagano; witnesses Ignazio Zappala and Angelo Puglisi.",
-  "registerGen": "4",
-  "photos": [],
-  "parents": [],
-  "children": [],
-  "spouses": [],
-  "siblings": [],
-  "records": [],
-  "corrections": [],
-  "onSpine": false,
-  "ancGen": null
- },
- {
   "id": "@Rgiovanni-patane@",
   "slug": "giovanni-patane",
   "name": "Giovanni Patane",
@@ -58387,51 +58350,6 @@
     "via": "read"
    }
   ],
-  "spouses": [],
-  "siblings": [],
-  "records": [],
-  "corrections": [],
-  "onSpine": false,
-  "ancGen": null
- },
- {
-  "id": "@Rignazio-mazza-2@",
-  "slug": "ignazio-mazza-1886",
-  "name": "Ignazio Mazza",
-  "key": "Ignazio Mazza (b. 1886, of Rosario and Leonarda Bonanno)",
-  "given": "Ignazio",
-  "surname": "Mazza",
-  "sex": "",
-  "living": false,
-  "fromRegister": true,
-  "born": 1886,
-  "died": null,
-  "bornText": "3 September 1886",
-  "diedText": "",
-  "events": [
-   {
-    "what": "born",
-    "tag": "BIRT",
-    "date": "3 September 1886",
-    "year": 1886,
-    "place": "Piedimonte Etneo",
-    "text": "3 September 1886"
-   }
-  ],
-  "birthPlace": "Piedimonte Etneo",
-  "deathPlace": "",
-  "burialPlace": "",
-  "trade": "",
-  "sources": [],
-  "registerSources": [
-   "Piedimonte Etneo, Nati 1886 atto 195",
-   "the marginal note of the same act (an_ua83500, image 93, read at the image by the session)"
-  ],
-  "registerNote": "Via S. Basilio Sottano n. 40. Rosario is a contadino domiciled in the comune; the family was at Linguaglossa in 1883 (Rosario Marza's son) and is back at Piedimonte by 1886. His death has not been sought.MARRIED, by the margin of his own birth act: «Unito in matrimonio con Strano Concetta di fu Leonardo con atto del 21.1.910 [the day reads 21, possibly 31], inscritto in Piedmonte N° 10», the note entered at Catania on 7 July 1910: CONCETTA STRANO, daughter of the late Leonardo, in JANUARY 1910, at Piedimonte (act no. 10 of that year's marriage register). His death has not been sought. 29 NOV 2026: the marriage act is read (Piedimonte Matrimoni 1910 atto 10, 27 January): Ignazio, 23, son of Rosario and Leonarda Bonanno; Concetta Strano, 21, daughter of the late Leonardo and Maria Cardile; witnesses Rosario Cutrufello and Salvatore Bonaccorso.",
-  "registerGen": "4",
-  "photos": [],
-  "parents": [],
-  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],

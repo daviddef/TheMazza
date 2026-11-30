@@ -54,5 +54,9 @@ export default defineConfig({
     '/people/rosa-curcuruto': '/people/rosa-1-st-wife/',
     /* The same day: the register's Salvatore born 1873 was joined into the tree's Salvatore. */
     '/people/salvatore-mazza-1873': '/people/salvatore-mazza/',
+    /* The same day: the register's Giovanni (b. 1875), Ignazio (b. 1886) and Antonio Arena (b. 1896) were joined into the tree's. */
+    '/people/giovanni-mazza-1875': '/people/giovanni-mazza-3/',
+    '/people/ignazio-mazza-1886': '/people/ignazio-mazza/',
+    '/people/antonio-arena-1896': '/people/antonio-arena/',
     ...whoRedirect },
 });
