@@ -6,7 +6,11 @@ can do for the next person is stop them repeating it. Driven through the site's
 own GraphQL endpoint rather than by clicking: POST /titan/marshal/graphql with
 recordSearch(filters, order, pageNumber) under root { search { ... } }.
 """
-import csv, json, collections
+import csv, json, collections, os
+
+# Run by the site build from site/, so the paths below are taken from the project root.
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+
 rows = list(csv.DictReader(open("data/findmypast.tsv"), delimiter="\t"))
 json.dump(rows, open("site/src/data/findmypast.json", "w"), indent=1, ensure_ascii=False)
 c = collections.Counter(r["kind"] for r in rows)

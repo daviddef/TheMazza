@@ -6,7 +6,11 @@ and death records, which is what makes it powerful here: one search on
 "Salvatore Mazza" returns his children's deaths, and each of those names their
 mother too. That is how three of Sebastiano Mazza's siblings were found.
 """
-import csv, json
+import csv, json, os
+
+# Run by the site build from site/, so the paths below are taken from the project root.
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+
 rows = list(csv.DictReader(open("data/qld-bdm.tsv"), delimiter="\t"))
 json.dump(rows, open("site/src/data/qld-bdm.json", "w"), indent=1, ensure_ascii=False)
 print(f"{len(rows)} Queensland registrations")
