@@ -5863,6 +5863,70 @@
   "born": 1876
  },
  {
+  "name": "Orazio Mazza & Maria Mangano",
+  "head": "orazio-mazza",
+  "headId": "@I159@",
+  "spouse": {
+   "id": "@I531@",
+   "name": "Maria Mangano",
+   "slug": "maria-2nd-wife",
+   "living": false
+  },
+  "children": [
+   {
+    "id": "@I545@",
+    "name": "Grazia Mazza",
+    "slug": "grazia-mazza",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I546@",
+    "name": "Lucia Mazza",
+    "slug": "lucia-mazza",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I490@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I491@",
+    "name": "leonardo Mazza",
+    "slug": "leonardo-mazza-2",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I492@",
+    "name": "leonarda Mazza",
+    "slug": "leonarda-mazza-2",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@I493@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-3",
+    "living": false,
+    "via": "tree"
+   },
+   {
+    "id": "@Regidio-mazza@",
+    "name": "Egidio Mazza",
+    "slug": "egidio-mazza-1923",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo, Catania, Sicily",
+  "born": 1877
+ },
+ {
   "name": "Giovanni Donato & Giovanna Benedetto",
   "head": "giovanni-donato",
   "headId": "@I258@",
@@ -6102,70 +6166,6 @@
    }
   ],
   "place": "Scilla, Reggio Calabria",
-  "born": 1883
- },
- {
-  "name": "Orazio Mazza & Maria Mangano",
-  "head": "orazio-mazza",
-  "headId": "@I159@",
-  "spouse": {
-   "id": "@I531@",
-   "name": "Maria Mangano",
-   "slug": "maria-2nd-wife",
-   "living": false
-  },
-  "children": [
-   {
-    "id": "@I545@",
-    "name": "Grazia Mazza",
-    "slug": "grazia-mazza",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I546@",
-    "name": "Lucia Mazza",
-    "slug": "lucia-mazza",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I490@",
-    "name": "Mariano Mazza",
-    "slug": "mariano-mazza",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I491@",
-    "name": "leonardo Mazza",
-    "slug": "leonardo-mazza-2",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I492@",
-    "name": "leonarda Mazza",
-    "slug": "leonarda-mazza-2",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@I493@",
-    "name": "Rosario Mazza",
-    "slug": "rosario-mazza-3",
-    "living": false,
-    "via": "tree"
-   },
-   {
-    "id": "@Regidio-mazza@",
-    "name": "Egidio Mazza",
-    "slug": "egidio-mazza-1923",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Piedimonte Etneo, Catania, Sicily",
   "born": 1883
  },
  {

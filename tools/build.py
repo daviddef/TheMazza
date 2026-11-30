@@ -50,6 +50,26 @@ if os.path.exists(_dn):
         _n["kids"] = [k for k in _n["kids"] if k["tag"] not in ("GIVN", "SURN")] + [
             {"tag": "GIVN", "val": _r["given"], "kids": []}, {"tag": "SURN", "val": _r["surname"], "kids": []}]
 
+# data/display-births.tsv does the same for a birth date, where a register has
+# settled that the export's is wrong. The person record carries «treeBorn», so
+# the page can say which line is not the tree's. A newer export that changes the
+# date stops the build.
+OWNER_BORN = {}
+_db = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "display-births.tsv")
+if os.path.exists(_db):
+    import csv as _csv
+    _led = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "src", "data", "person-slugs.json")
+    _id_of = {s: i for i, s in json.load(open(_led, encoding="utf-8"))["slugs"].items()}
+    for _r in _csv.DictReader(open(_db, encoding="utf-8"), delimiter="\t"):
+        _x = _id_of.get(_r["slug"])
+        _d = kid(kid(I[_x], "BIRT") or {"kids": []}, "DATE") if _x in I else None
+        if not _d:
+            sys.exit(f"display-births.tsv: {_r['slug']} has no birth date in the export")
+        if _d["val"].strip() != _r["treeBorn"]:
+            sys.exit(f"display-births.tsv: {_r['slug']}: the export now says «{_d['val']}», the row expects «{_r['treeBorn']}»")
+        _d["val"] = _r["born"]
+        OWNER_BORN[_x] = _r["treeBorn"]
+
 # ---------------------------------------------------------------- names, dates
 
 def raw_name(x):
@@ -905,6 +925,8 @@ def record(x):
         "photos": photos.get(x, []),
         "photoSize": {f: photo_size[f] for f in photos.get(x, []) if f in photo_size},
     })
+    if x in OWNER_BORN:
+        rec["treeBorn"] = OWNER_BORN[x]
     return rec
 
 records = [record(x) for x in people_ids if not is_held(x)]
