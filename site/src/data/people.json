@@ -459,9 +459,9 @@
    }
   ],
   "corrections": [
-   "THE CANDIDATE IS WITHDRAWN. The master list holds ONE Mazza, «MAZZA Domenico» no. 476, bound for NARRACAN, VICTORIA and landing at MELBOURNE -- he is absent from the Fremantle debarkation schedule. No Prostamo aboard at all, and no second Mazza, though the list names children individually. Her March 1951 crossing is unknown again.",
+   "THE CANDIDATE IS WITHDRAWN. The master list holds ONE Mazza, «MAZZA Domenico» no. 476, bound for NARRACAN, VICTORIA and landing at MELBOURNE -- he is absent from the Fremantle debarkation schedule. No Prostamo aboard at all, and no second Mazza. Her March 1951 crossing is unknown again.",
    "SHE IS NAMED WITH HER MAIDEN NAME ON HER HUSBAND'S FILE. Now that the Ugolino Vivaldi is disproved this is the best hope of her real crossing: a Queensland immigration file running from 1950 would record how and when she came.",
-   "Crossing — ship named, RETRACTED — RETRACTED. The manifest has been read and it is NOT her. The MASTER LIST of the Ugolino Vivaldi, trip 2/51, carries exactly ONE Mazza -- «MAZZA Domenico», no. 476 -- bound for NARRACAN, VICTORIA, and marked in the port column -M-. That column is unlabelled, but the -F- passengers correspond ONE FOR ONE with the Department of Immigration's separate «Schedule of Alien Passengers for debarkation at Fremantle», so F is Fremantle, M Melbourne, S Sydney. THIS MAN DID NOT LAND AT FREMANTLE -- he is absent from that schedule, which runs MARTINELLI straight to MERENDINO. There is NO Prostamo aboard under any spelling, and NO second Mazza, though the list names children individually. Domenica Prostamo went to her husband in BRISBANE. This is a Victorian arrival and a different man."
+   "Crossing — ship named, RETRACTED — RETRACTED. The manifest has been read and it is NOT her. The MASTER LIST of the Ugolino Vivaldi, trip 2/51, carries exactly ONE Mazza -- «MAZZA Domenico», no. 476 -- bound for NARRACAN, VICTORIA, and marked in the port column -M-. That column is unlabelled, but the -F- passengers correspond ONE FOR ONE with the Department of Immigration's separate «Schedule of Alien Passengers for debarkation at Fremantle», so F is Fremantle, M Melbourne, S Sydney. THIS MAN DID NOT LAND AT FREMANTLE -- he is absent from that schedule, which runs MARTINELLI straight to MERENDINO. There is NO Prostamo aboard under any spelling, and NO second Mazza. Domenica Prostamo went to her husband in BRISBANE. This is a Victorian arrival and a different man."
   ],
   "onSpine": true,
   "ancGen": 3
@@ -475,14 +475,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1879,
+  "born": 1873,
   "died": 1929,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1879",
-    "year": 1879,
+    "date": "5 January 1873",
+    "year": 1873,
     "place": "Piedimonte Etneo, Catania, Sicily"
    },
    {
@@ -511,6 +511,7 @@
     573
    ]
   },
+  "treeBorn": "1879",
   "parents": [
    {
     "id": "@I23@",
@@ -1880,14 +1881,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1850,
+  "born": 1845,
   "died": null,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1850",
-    "year": 1850,
+    "date": "2 June 1845",
+    "year": 1845,
     "place": "Piedimonte Etneo, Catania, Sicily"
    }
   ],
@@ -1897,6 +1898,7 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "1850",
   "parents": [
    {
     "id": "@Rmariano-mazza-2@",
@@ -8411,14 +8413,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1851,
+  "born": 1855,
   "died": null,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1851",
-    "year": 1851,
+    "date": "3 October 1855",
+    "year": 1855,
     "place": "Scilla, Reggio Calabria"
    },
    {
@@ -8442,6 +8444,7 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "1851",
   "parents": [
    {
     "id": "@I355@",
@@ -11533,14 +11536,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1885,
+  "born": 1886,
   "died": null,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1885",
-    "year": 1885,
+    "date": "3 September 1886",
+    "year": 1886,
     "place": "Piedimonte Etneo, Catania, Sicily"
    },
    {
@@ -11557,6 +11560,7 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "1885",
   "parents": [
    {
     "id": "@I23@",
@@ -16316,14 +16320,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1870,
+  "born": 1854,
   "died": null,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1870",
-    "year": 1870,
+    "date": "30 April 1854",
+    "year": 1854,
     "place": "Scilla, Reggio Calabria"
    }
   ],
@@ -16333,6 +16337,7 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "1870",
   "parents": [
    {
     "id": "@Rfrancesco-antonio-arena@",
@@ -19642,14 +19647,14 @@
   "sex": "M",
   "living": false,
   "comp": 1,
-  "born": 1895,
+  "born": 1896,
   "died": null,
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "1895",
-    "year": 1895,
+    "date": "4 October 1896",
+    "year": 1896,
     "place": "New York, New York"
    },
    {
@@ -19666,6 +19671,7 @@
   "sources": [],
   "photos": [],
   "photoSize": {},
+  "treeBorn": "1895",
   "parents": [
    {
     "id": "@I248@",

@@ -405,6 +405,21 @@
       "comp": 0
      },
      {
+      "id": "@I23@",
+      "slug": "rosario-mazza",
+      "name": "Rosario Mazza",
+      "surname": "Mazza",
+      "born": 1845,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": false,
+      "registerSources": [],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo, Catania, Sicily",
+      "comp": 1
+     },
+     {
       "id": "@Rsebastiana-mazza@",
       "slug": "sebastiana-mazza",
       "name": "Sebastiana Mazza",
@@ -421,21 +436,6 @@
       "living": false,
       "birthPlace": "Piedimonte Etneo",
       "comp": 0
-     },
-     {
-      "id": "@I23@",
-      "slug": "rosario-mazza",
-      "name": "Rosario Mazza",
-      "surname": "Mazza",
-      "born": 1850,
-      "died": null,
-      "bornText": "",
-      "diedText": "",
-      "fromRegister": false,
-      "registerSources": [],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo, Catania, Sicily",
-      "comp": 1
      },
      {
       "id": "@Rsenzio-mazza-2@",
@@ -696,6 +696,21 @@
       "comp": 0
      },
      {
+      "id": "@I4@",
+      "slug": "salvatore-mazza",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": 1873,
+      "died": 1929,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": false,
+      "registerSources": [],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo, Catania, Sicily",
+      "comp": 1
+     },
+     {
       "id": "@Rgrazia-mazza@",
       "slug": "grazia-mazza-1876",
       "name": "Grazia Mazza",
@@ -762,21 +777,6 @@
       "living": false,
       "birthPlace": "Piedimonte Etneo",
       "comp": 0
-     },
-     {
-      "id": "@I4@",
-      "slug": "salvatore-mazza",
-      "name": "Salvatore Mazza",
-      "surname": "Mazza",
-      "born": 1879,
-      "died": 1929,
-      "bornText": "",
-      "diedText": "",
-      "fromRegister": false,
-      "registerSources": [],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo, Catania, Sicily",
-      "comp": 1
      },
      {
       "id": "@Rvenerio-mazza@",
@@ -923,7 +923,7 @@
       "slug": "ignazio-mazza",
       "name": "Ignazio Mazza",
       "surname": "Mazza",
-      "born": 1885,
+      "born": 1886,
       "died": null,
       "bornText": "",
       "diedText": "",
@@ -3140,6 +3140,21 @@
       "comp": 0
      },
      {
+      "id": "@I247@",
+      "slug": "giovanni-arena",
+      "name": "Giovanni Arena",
+      "surname": "Arena",
+      "born": 1854,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": false,
+      "registerSources": [],
+      "living": false,
+      "birthPlace": "Scilla, Reggio Calabria",
+      "comp": 1
+     },
+     {
       "id": "@I248@",
       "slug": "rocco-arena",
       "name": "Rocco Arena",
@@ -3171,21 +3186,6 @@
       "living": false,
       "birthPlace": "Scilla",
       "comp": 0
-     },
-     {
-      "id": "@I247@",
-      "slug": "giovanni-arena",
-      "name": "Giovanni Arena",
-      "surname": "Arena",
-      "born": 1870,
-      "died": null,
-      "bornText": "",
-      "diedText": "",
-      "fromRegister": false,
-      "registerSources": [],
-      "living": false,
-      "birthPlace": "Scilla, Reggio Calabria",
-      "comp": 1
      },
      {
       "id": "@Rgiuseppe-angelo-raffaele-arena@",
@@ -3235,21 +3235,6 @@
       "comp": 1
      },
      {
-      "id": "@I290@",
-      "slug": "antonio-arena",
-      "name": "Antonio Arena",
-      "surname": "Arena",
-      "born": 1895,
-      "died": null,
-      "bornText": "",
-      "diedText": "",
-      "fromRegister": false,
-      "registerSources": [],
-      "living": false,
-      "birthPlace": "New York, New York",
-      "comp": 1
-     },
-     {
       "id": "@I289@",
       "slug": "maria-arena",
       "name": "Maria Arena",
@@ -3262,6 +3247,21 @@
       "registerSources": [],
       "living": false,
       "birthPlace": "",
+      "comp": 1
+     },
+     {
+      "id": "@I290@",
+      "slug": "antonio-arena",
+      "name": "Antonio Arena",
+      "surname": "Arena",
+      "born": 1896,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": false,
+      "registerSources": [],
+      "living": false,
+      "birthPlace": "New York, New York",
       "comp": 1
      },
      {

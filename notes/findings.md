@@ -49,7 +49,7 @@ tree holds twice as `@F153@` and `@F157@`), and **58 shared names deliberately l
   (NARA T612, film 1463603) — *not yet confirmed against the manifest date*.
 - **1949–1957, to Australia.** Every single one out of **Genoa**. Angela and Antonino Polistena to
   Brisbane 17 June 1949; Sebastiano Mazza to Fremantle 4 October 1949; Michael Antonio Polistena
-  28 May 1950; Domenica Prostamo March 1951 with an infant son; Mariano Cavallaro May 1951;
+  28 May 1950; Domenica Prostamo March 1951; Mariano Cavallaro May 1951;
   Venera and Luciano Cavallaro 6 October 1953; Rocco Arena December 1953; Francessco Prostamo,
   aged 56, 10 October 1957. Classic chain migration, readable straight off the dates.
 - **A third destination: Buenos Aires.** A Prostamo branch, 23 Argentine events 1903–1962, and not
@@ -168,7 +168,7 @@ Cavallaro.
 ### Not found
 
 **Domenica Prostamo**, March 1951, is not in the index under Prostamo *or* under Mazza. She travelled
-as a married woman with a son under three; the index is transcribed from handwritten manifests and
+as a married woman; the index is transcribed from handwritten manifests and
 she is probably under a misspelling. **Search the voyage, not the person** — find the Genoa sailing
 reaching Fremantle in March 1951 and read the manifest for the family group.
 
@@ -1385,8 +1385,6 @@ It returned "session expired" for a whole day on 10 September. On 13 September i
   is the right month, year, embarkation port and *married* surname, one letter out on the given name
   — an ordinary slip off a handwritten manifest. The only Mazza on the voyage. **Candidate, not a
   documented identification.**
-- **A living child of Domenica** placed on the same voyage (details withheld under the living-people
-  standard). Infants are routinely not indexed.
 - **FRANCESCA PROSTAMO — the open question answered.** She was flagged as "on the *Roma* with
   Francessco and not in the family tree". **She is in the tree**: his daughter, born 1945 at
   Briatico, aged twelve. What was missing was her crossing, not her.

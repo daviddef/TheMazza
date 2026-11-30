@@ -411,6 +411,15 @@
     "birthPlace": "Potenzoni (Briatico), Vibo Valentia, Calabria"
    },
    {
+    "slug": "rosario-mazza",
+    "name": "Rosario Mazza",
+    "surname": "Mazza",
+    "born": 1845,
+    "died": null,
+    "living": false,
+    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
+   },
+   {
     "slug": "saveria-barbuto",
     "name": "Saveria Barbuto",
     "surname": "Barbuto",
@@ -447,24 +456,6 @@
     "birthPlace": "Briatico, Vibo Valentia, Calabria"
    },
    {
-    "slug": "rosario-mazza",
-    "name": "Rosario Mazza",
-    "surname": "Mazza",
-    "born": 1850,
-    "died": null,
-    "living": false,
-    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
-   },
-   {
-    "slug": "michele-donato",
-    "name": "Michele Donato",
-    "surname": "Donato",
-    "born": 1851,
-    "died": null,
-    "living": false,
-    "birthPlace": "Scilla, Reggio Calabria"
-   },
-   {
     "slug": "giuseppe-prostamo",
     "name": "Giuseppe Prostamo",
     "surname": "Prostamo",
@@ -483,6 +474,15 @@
     "birthPlace": "Catanzaro, Calabria"
    },
    {
+    "slug": "giovanni-arena",
+    "name": "Giovanni Arena",
+    "surname": "Arena",
+    "born": 1854,
+    "died": null,
+    "living": false,
+    "birthPlace": "Scilla, Reggio Calabria"
+   },
+   {
     "slug": "fillipo-melluso",
     "name": "Fillipo Melluso",
     "surname": "Melluso",
@@ -490,6 +490,15 @@
     "died": null,
     "living": false,
     "birthPlace": "Briatico, Vibo Valentia, Calabria"
+   },
+   {
+    "slug": "michele-donato",
+    "name": "Michele Donato",
+    "surname": "Donato",
+    "born": 1855,
+    "died": null,
+    "living": false,
+    "birthPlace": "Scilla, Reggio Calabria"
    },
    {
     "slug": "anna-polito",
@@ -654,15 +663,6 @@
     "birthPlace": "Briatico, Vibo Valentia, Calabria"
    },
    {
-    "slug": "giovanni-arena",
-    "name": "Giovanni Arena",
-    "surname": "Arena",
-    "born": 1870,
-    "died": null,
-    "living": false,
-    "birthPlace": "Scilla, Reggio Calabria"
-   },
-   {
     "slug": "antonio-anile-1873",
     "name": "Antonio Anile",
     "surname": "Anile",
@@ -670,6 +670,15 @@
     "died": null,
     "living": false,
     "birthPlace": "Potenzoni (Briatico), Vibo Valentia, Calabria"
+   },
+   {
+    "slug": "salvatore-mazza",
+    "name": "Salvatore Mazza",
+    "surname": "Mazza",
+    "born": 1873,
+    "died": 1929,
+    "living": false,
+    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
    },
    {
     "slug": "giuseppe-joe-minichiello",
@@ -753,15 +762,6 @@
     "birthPlace": "Scilla, Reggio Calabria"
    },
    {
-    "slug": "salvatore-mazza",
-    "name": "Salvatore Mazza",
-    "surname": "Mazza",
-    "born": 1879,
-    "died": 1929,
-    "living": false,
-    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
-   },
-   {
     "slug": "domenica-anile",
     "name": "Domenica Anile",
     "surname": "Anile",
@@ -828,7 +828,7 @@
     "slug": "ignazio-mazza",
     "name": "Ignazio Mazza",
     "surname": "Mazza",
-    "born": 1885,
+    "born": 1886,
     "died": null,
     "living": false,
     "birthPlace": "Piedimonte Etneo, Catania, Sicily"
@@ -933,15 +933,6 @@
     "birthPlace": "Sicily"
    },
    {
-    "slug": "antonio-arena",
-    "name": "Antonio Arena",
-    "surname": "Arena",
-    "born": 1895,
-    "died": null,
-    "living": false,
-    "birthPlace": "New York, New York"
-   },
-   {
     "slug": "maria-arena",
     "name": "Maria Arena",
     "surname": "Arena",
@@ -976,6 +967,15 @@
     "died": null,
     "living": false,
     "birthPlace": "Briatico, Vibo Valentia, Calabria"
+   },
+   {
+    "slug": "antonio-arena",
+    "name": "Antonio Arena",
+    "surname": "Arena",
+    "born": 1896,
+    "died": null,
+    "living": false,
+    "birthPlace": "New York, New York"
    },
    {
     "slug": "rosario-mazza-1899",

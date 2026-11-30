@@ -34,6 +34,8 @@ STRIP = re.compile(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", re.S | re
 # person page because of it. Its children are spans and one link, never a nested note.
 ERA_NOTE = re.compile(r'<span class="era-note"[^>]*>(?:<span[^>]*>.*?</span>|<a[^>]*>.*?</a>|\s)*</span>', re.S | re.I)
 TAGS = re.compile(r"<[^>]+>")
+# The page itself. The header's search box suggests four town names, so indexing the whole document made every page match them.
+MAIN = re.compile(r"<main\b[^>]*>(.*)</main>", re.S | re.I)
 WS = re.compile(r"\s+")
 
 
@@ -77,7 +79,8 @@ for dp, _, fns in os.walk(DIST):
     d = DESC.search(raw)
     sub = html.unescape(WS.sub(" ", d.group(1))).strip()[:120] if d else ""
 
-    body = TAGS.sub(" ", STRIP.sub(" ", ERA_NOTE.sub(" ", raw)))
+    m = MAIN.search(raw)
+    body = TAGS.sub(" ", STRIP.sub(" ", ERA_NOTE.sub(" ", m.group(1) if m else raw)))
     body = WS.sub(" ", html.unescape(body)).strip()[:2600]
 
     rows.append(searchkit.row(kind(path), title, sub, path, body))

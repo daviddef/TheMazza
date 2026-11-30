@@ -168,7 +168,7 @@ Antenati has a "Richieste di certificati" page for exactly this.
       *Roma*, *Palermo*, *Napoli*, *Ravello*, *Sydney*. See findings.
 - [ ] **Domenica Prostamo, March 1951** — not in the index under Prostamo or Mazza. Search the
       **voyage** instead: a Genoa sailing reaching Fremantle in March 1951, then read the manifest for
-      the family group. She had a son under three with her.
+      the family group.
 - [ ] The other eight unnamed crossings, including Michael Antonio Polistena (28 May 1950) and the
       whole American wave.
 - [ ] **Order the manifests.** Item 9243236 (*Toscana*, 4 Oct 1949) and 30133845 (*Surriento*,
