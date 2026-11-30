@@ -34781,5 +34781,95 @@
   "tags": [
    "Mazza"
   ]
+ },
+ {
+  "key": "src/naa-mario-crupi-internment-mp1103-2-d1901-aea834",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "National Archives of Australia, RecordSearch guest search and digitised copies, MP1103/2 Q30124 (item 9913910) and D1901 C594 (item 914731)",
+  "scope": "NameSearch on Crupi, Mario, all categories; all four pages of the first file; the second file of 21 pages looked through, with the particulars sheet, a tribunal report and its transcript read at size. BP242/1 Q25743, A435 1946/4/2800 and J25 1955/16646 show no digital copy.",
+  "result": "FOUND: Mario Crupi, born 28 November 1905 at Piedimonte Etneo, son of Francesco Crupi and Maria Vecchio, taken at Bemerside, Ingham, and interned 26 April 1942; wife Maria, born at Giarre; Italian army 1926 to 1927; entered Australia 13 June 1928 by the Maria Cristina at Brisbane; married in Australia 1939 and naturalised 1940 by his evidence of 22 January 1943. The files also hold camp and tribunal papers whose contents beyond dates and particulars are not copied here.",
+  "outcome": "done",
+  "url": "https://recordsearch.naa.gov.au/",
+  "tags": [
+   "Crupi"
+  ],
+  "for": [
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi"
+   ],
+   [
+    "/people/francesco-crupi/",
+    "Francesco Crupi"
+   ]
+  ],
+  "ev": [
+   [
+    "/brisbane/#mario-crupi-interned",
+    "Brisbane"
+   ],
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi",
+    "Maria, born at Giarre"
+   ]
+  ]
+ },
+ {
+  "key": "src/naa-maria-cristina-passenger-lists-1928-c82aa4",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "National Archives of Australia, passenger arrivals index and digitised lists, K269 20 MAY 1928 MARIA CHRISTINA (item 11553700) and 24 SEP 1928 MARIA CHRISTINA (item 11554303)",
+  "scope": "Index searches for Crupi and Vecchio with the ship Maria Christina, and Mazza with the given name Rosario; the Brisbane pages of the May list and the last pages of the September list read at the image.",
+  "result": "FOUND: May list No. 327 Crupi Mariano, third class, Messina to Brisbane, address Redlynch via Cairns (typed Redlych); No. 341 Vecchio Antonino for Innisfail; No. 376 Vecchio Francesco for Tully. September list No. 91 Mazza Rosario, third class, Messina to Brisbane, address Redlynch via Cairns. That Mariano is Mario Crupi is an inference from the ship, port and year; no kinship of the two Vecchio is shown.",
+  "outcome": "done",
+  "url": "https://recordsearch.naa.gov.au/",
+  "tags": [
+   "Crupi",
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/rosario-mazza-1899/",
+    "Rosario Mazza"
+   ],
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi"
+   ]
+  ],
+  "ev": [
+   [
+    "/queensland/#passenger-lists-1924-1928",
+    "Queensland"
+   ]
+  ]
+ },
+ {
+  "key": "src/naa-regina-d-italia-passenger-list-1924-3c8cf6",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "National Archives of Australia, passenger arrivals index and digitised list, K269 24 SEP 1924 REGINA D ITALIA (item 11613850)",
+  "scope": "Index search for Mazza with the given name Rosario (five lines: 1924, 1928, 1939, 1967, 1968; the 1939 list was not opened and the last two were left alone); in the 67-page item of 1924, the sheet numbered 308 to 329 and its address half.",
+  "result": "FOUND, identity probable: No. 316 Mazza Rosario, third class, Messina to Sydney, address in the care of Vito Funsumaci (surname doubtful), Cairns and Babinda; No. 325 Nicotra Antonino for Mourilyan; Nos. 328 and 329 Nicotra Vincenzo and Nicotra Filippo for Mourilyan. The sheet is headed at Fremantle 14 September 1924 (typed 13, altered), the customs letter in the item is dated 15 September, and the catalogue title says 24 September. It does not agree with his statement of 1 February 1924 and gives no age or birthplace; no kinship of the Nicotra men is shown.",
+  "outcome": "done",
+  "url": "https://recordsearch.naa.gov.au/",
+  "tags": [
+   "Mazza",
+   "Nicotra"
+  ],
+  "for": [
+   [
+    "/people/rosario-mazza-1899/",
+    "Rosario Mazza"
+   ]
+  ],
+  "ev": [
+   [
+    "/queensland/#passenger-lists-1924-1928",
+    "Queensland"
+   ]
+  ]
  }
 ]

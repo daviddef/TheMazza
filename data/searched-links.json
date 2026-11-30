@@ -4285,5 +4285,60 @@
    "/people/anna-maria-accorinti/",
    "/briatico/"
   ]
+ },
+ "src/naa-mario-crupi-internment-mp1103-2-d1901-aea834": {
+  "for": [
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi"
+   ],
+   [
+    "/people/francesco-crupi/",
+    "Francesco Crupi"
+   ]
+  ],
+  "ev": [
+   [
+    "/brisbane/#mario-crupi-interned",
+    "Brisbane"
+   ],
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi",
+    "Maria, born at Giarre"
+   ]
+  ]
+ },
+ "src/naa-maria-cristina-passenger-lists-1928-c82aa4": {
+  "for": [
+   [
+    "/people/rosario-mazza-1899/",
+    "Rosario Mazza"
+   ],
+   [
+    "/people/mario-crupi/",
+    "Mario Crupi"
+   ]
+  ],
+  "ev": [
+   [
+    "/queensland/#passenger-lists-1924-1928",
+    "Queensland"
+   ]
+  ]
+ },
+ "src/naa-regina-d-italia-passenger-list-1924-3c8cf6": {
+  "for": [
+   [
+    "/people/rosario-mazza-1899/",
+    "Rosario Mazza"
+   ]
+  ],
+  "ev": [
+   [
+    "/queensland/#passenger-lists-1924-1928",
+    "Queensland"
+   ]
+  ]
  }
 }

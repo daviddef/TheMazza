@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import P from "../components/P.astro";
+import Rec from "../components/Rec.astro";
 import { u } from "../lib/url.js";
 import { people } from "../lib/people.js";
 import crossings from "../data/crossings.json";
@@ -100,6 +101,12 @@ const au = crossings.filter((c) => /Fremantle|Brisbane/.test(c.arrived));
       Queensland on 22 October 1943. He was a boot repairer at Ingham, five feet four, black eyes, black
       hair, <em>the fourth finger of his right hand deformed</em> — and born at
       <strong>Piedimonte Etneo</strong>, the Mazza's own town.</p>
+      <p id="mario-crupi-interned"><strong>Mario was interned too.</strong>
+      <Rec href="https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=9913910" title="National Archives of Australia: MP1103/2, Q30124">His report of April 1942</Rec> and <Rec href="https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=914731" title="National Archives of Australia: D1901, C594">his Adelaide file</Rec>
+      give his birth at <strong>Piedimonte Etneo on 28 November 1905</strong>, his parents Francesco Crupi and Maria Vecchio,
+      and a wife, Maria, born at <strong>Giarre</strong>. He told a tribunal at Adelaide on 22 January 1943 that they married in
+      Australia in 1939, that he was naturalised in 1940, that he had lived at Ingham, Cairns and Innisfail, and that his mother
+      and father were in Italy. He had served in the Italian army in 1926 and 1927.</p>
       <p class="note"><strong>And one absence turned out to have a reason.</strong> Pietro has no aliens
       registration card, which looked like a gap. <em>NAA: BP4/3, ITALIAN CRUPI P</em> records
       “Alien Registration Certificate <strong>NOT ISSUED</strong>”, the folio noting that he was
