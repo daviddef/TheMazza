@@ -34376,5 +34376,80 @@
    "Greco",
    "Pennisi"
   ]
+ },
+ {
+  "key": "src/antenati-macchia-matrimoni-1860-1862-tavole-giuseppe-nicotra-cc52fb",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Macchia, Matrimoni 1860 (an_ua19993182, image 78) and 1862 (an_ua19993183, images 80 and 81)",
+  "scope": "The annual tables, read for a marriage of a Giuseppe Nicotra born about 1840, to learn whose son the Milo bracciale who married Filippa Cavallaro was.",
+  "result": "NOT THERE: no Nicotra groom in the table of 1860 (letters G, M and P shown, no N) or of 1862 (C to G, L and P shown, no N). Reach: the two tables, terms Nicotra, Lecota; it says nothing about 1861, whose register is not on Antenati, about a wedding in another comune, or about Nicotra as a bride.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua19993182/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua19993182/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua19993183/"
+  ],
+  "tags": [
+   "Nicotra",
+   "Cavallaro"
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1894-act-265-orazio-arena-fe8481",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Morti 1894 (an_ua16601206), image 69",
+  "scope": "Act 265, listed in the annual index as Arena Orazio fu Giuseppe, opened to settle which Giuseppe Arena was the father of the Orazio Arena who married Giovanna Zirilli.",
+  "result": "FOUND. ARENA ORAZIO, seventy-three, marinaio, born and resident at Scilla, died at 9.40 in the evening of 16 December 1894 at via Grotte 36, son of the late Giuseppe, pescatore, and of the late Teresa Polistena, filatrice, and husband of Zirilli Giovanna. Declared on the 17th by two gravediggers. The age agrees with the birth of 14 December 1821 (Nati 1821 atto 156), so the Orazio of the tree, the one born in 1821 and the husband of Giovanna Zirilli are one man.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601206/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601206/"
+  ],
+  "tags": [
+   "Arena",
+   "Zirilli",
+   "Polistena"
+  ],
+  "for": [
+   [
+    "/people/orazio-arena/",
+    "Orazio Arena"
+   ],
+   [
+    "/people/giuseppe-arena-1794/",
+    "Giuseppe Arena"
+   ],
+   [
+    "/people/maria-teresa-polistina/",
+    "Maria Teresa Polistina"
+   ]
+  ],
+  "ev": [
+   "/people/orazio-arena/",
+   "/people/giuseppe-arena-1794/",
+   "/people/maria-teresa-polistina/",
+   "/scilla/"
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-matrimoni-1847-1849-tavole-orazio-zirilli-6d48de",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile della restaurazione, Scilla, Matrimoni 1847 (an_ua2002604), 1848 (an_ua2002607) and 1849 (an_ua2002610): the annual alphabetical tables",
+  "scope": "The A section of each annual table, read for a marriage of Orazio Arena with Giovanna Zirilli.",
+  "result": "NOT THERE: 1847 holds no Arena groom (the A section has only Arbitrio), 1848 holds one, Arena Giosafatte with Longordo Rosaria, and the 1849 table opens at B with no A entry. Reach: grooms under A in these three tables, term Arena; it says nothing about 1844 to 1846, the years after 1849, a wedding in another comune, or Arena as a bride.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua2002604/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002604/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002607/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002610/"
+  ],
+  "tags": [
+   "Arena",
+   "Zirilli"
+  ]
  }
 ]

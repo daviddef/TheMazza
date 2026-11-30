@@ -1,0 +1,22 @@
+---
+import { md } from "@daviddef/archive-kit/lib/md.js";
+import Base from "../../layouts/Base.astro";
+import Searched from "@daviddef/archive-kit/components/Searched.astro";
+import { u } from "../../lib/url.js";
+import { byPart, day } from "../../lib/searched-parts.js";
+export function getStaticPaths() {
+  return byPart.map((p) => ({ params: { part: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+---
+<Base title={`What Has Been Read: ${p.name}`} eyebrow="The search log"
+      dek={`Every search recorded for ${p.name}, the ones that found nothing included.`}>
+  <section class="blk" id="everything" style="border-bottom:0">
+    <p class="note"><a href={u("/searched/#everything")}>← The other parts of the log, and what the archives hold</a></p>
+    <Searched u={u} nil={["not-yet", "outstanding"]}
+      rows={p.rows.map((r) => ({
+        when: day(r.when), src: r.source, what: md(r.scope), got: md(r.result), outcome: r.status,
+      }))} />
+    <p style="margin-top:24px"><a href={u("/open-questions/")}>The questions each of these would answer →</a></p>
+  </section>
+</Base>

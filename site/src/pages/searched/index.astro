@@ -1,19 +1,13 @@
 ---
 import { md } from "@daviddef/archive-kit/lib/md.js";
-import Base from "../layouts/Base.astro";
-import AtlasNote from "../components/AtlasNote.astro";
-import Searched from "@daviddef/archive-kit/components/Searched.astro";
-import { u } from "../lib/url.js";
-import searched from "../data/searched.json";
-// searched.json carries `when` as ISO for the Record Atlas tracker; the page shows the day as it was always written
-const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const day = (iso) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || ""); return m ? `${+m[3]} ${MON[+m[2] - 1]} ${m[1]}` : (iso || ""); };
-const done = searched.filter((r) => r.status === "done").map((r) => [day(r.when), r.source, r.scope, r.result]);
-const notyet = searched.filter((r) => r.status !== "done").map((r) => [r.source, r.scope, r.result]);
-import fmp from "../data/findmypast.json";
-import coverage from "../data/coverage.json";
-import holdings from "../data/holdings.json";
-import P from "../components/P.astro";
+import Base from "../../layouts/Base.astro";
+import AtlasNote from "../../components/AtlasNote.astro";
+import { u } from "../../lib/url.js";
+import fmp from "../../data/findmypast.json";
+import coverage from "../../data/coverage.json";
+import holdings from "../../data/holdings.json";
+import P from "../../components/P.astro";
+import { byPart } from "../../lib/searched-parts.js";
 
 /* What the archives HOLD, against what this repository has listed. A search
    that found nothing is only half an answer; the other half is whether the
@@ -180,10 +174,23 @@ const LABEL = { open: "reachable", partial: "listing incomplete",
     register has been opened for this family”</em>, and that was the honest headline on the day the
     archive was built. It stopped being true a long time before it was taken down. What follows is
     every search, negatives included.</p>
-    <Searched u={u} nil={["not-yet", "outstanding"]}
-      rows={searched.map((r) => ({
-        when: day(r.when), src: r.source, what: md(r.scope), got: md(r.result), outcome: r.status,
-      }))} />
+    <p class="dek" style="margin:.7rem 0 0">The log is long, so it is kept a page to each place. Each page has its
+    own search box.</p>
+    <div class="scroll" style="margin-top:18px">
+      <table>
+        <thead><tr><th>Where</th><th class="m">Searches</th><th class="m">Marked done</th><th class="m">Part done, open or other</th></tr></thead>
+        <tbody>
+          {byPart.map((p) => (
+            <tr>
+              <td><a href={u(`/searched/${p.slug}/`)}><strong>{p.name}</strong></a></td>
+              <td class="m">{p.rows.length}</td>
+              <td class="m">{p.done}</td>
+              <td class="m">{p.rows.length - p.done}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
     <p style="margin-top:24px"><a href={u("/open-questions/")}>The questions each of these would answer →</a></p>
   </section>
 </Base>

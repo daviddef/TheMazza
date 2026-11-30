@@ -126,7 +126,8 @@
   "inherit": {
     "/people/": "/people/",
     "/who/": "/who/",
-    "/places/": "/places/"
+    "/places/": "/places/",
+    "/searched/": "/searched/"
   },
   "outside": [
     "/search/", "/privacy/", "/whats-new/",
