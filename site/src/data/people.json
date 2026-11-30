@@ -11459,13 +11459,13 @@
   "spouses": [
    {
     "id": "@I531@",
-    "name": "Maria 2nd Wife",
+    "name": "Maria Mangano",
     "slug": "maria-2nd-wife",
     "living": false
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false
    }
@@ -31074,7 +31074,7 @@
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false,
     "via": "tree"
@@ -31151,7 +31151,7 @@
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false,
     "via": "tree"
@@ -31257,7 +31257,7 @@
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false,
     "via": "tree"
@@ -31369,7 +31369,7 @@
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false,
     "via": "tree"
@@ -33969,9 +33969,9 @@
  {
   "id": "@I530@",
   "slug": "rosa-1-st-wife",
-  "name": "Rosa 1 st wife",
-  "given": "Rosa 1 st wife",
-  "surname": "",
+  "name": "Rosa Curcuruto",
+  "given": "Rosa",
+  "surname": "Curcuruto",
   "sex": "F",
   "living": false,
   "comp": 1,
@@ -34044,8 +34044,8 @@
    }
   ],
   "corrections": [
-   "SHE IS IN THE FAMILY TREE, which calls her only «Rosa 1 st wife»: this entry and the tree's were joined into one page on 30 November 2026, on the owner's word. MARRIED ORAZIO MAZZA (b. 1877) at LINGUAGLOSSA on 26 January 1905: Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The banns of March 1926 list a copy of her death act from Linguaglossa among his papers; the act itself has not been seen. She was dead by 1 August 1924, when the death act of her son Egidio calls her so.",
-   "The first wife, named — Rosa Curcuruto, 21 at her marriage at Linguaglossa on 26 January 1905, born there to Leonardo Curcuruto and the late Natala Vecchio. She was dead by 1 August 1924: the death act of her son Egidio, born at Linguaglossa about 1923, calls her the late Rosa Curcuruto."
+   "SHE IS IN THE FAMILY TREE, whose export calls her only «Rosa 1 st wife»: this entry and the tree's were joined into one page on 30 November 2026, and the page given her register name the same day, on the owner's word. MARRIED ORAZIO MAZZA (b. 1877) at LINGUAGLOSSA on 26 January 1905: Rosa Curcuruto, 21, born at Linguaglossa, daughter of Leonardo and the late Natala Vecchio. The banns of March 1926 list a copy of her death act from Linguaglossa among his papers; the act itself has not been seen. She was dead by 1 August 1924, when the death act of her son Egidio calls her so.",
+   "The first wife, named — Rosa Curcuruto, 21 at her marriage at Linguaglossa on 26 January 1905, born there to Leonardo Curcuruto and the late Natala Vecchio. She was dead by 1 August 1924: the death act of her son Egidio, born at Linguaglossa about 1923, calls her the late Rosa Curcuruto. The family tree's export calls her «Rosa 1 st wife»; this page was given her register name on 30 November 2026, on the owner's word."
   ],
   "onSpine": false,
   "ancGen": null
@@ -34053,9 +34053,9 @@
  {
   "id": "@I531@",
   "slug": "maria-2nd-wife",
-  "name": "Maria 2nd Wife",
-  "given": "Maria 2nd Wife",
-  "surname": "",
+  "name": "Maria Mangano",
+  "given": "Maria",
+  "surname": "Mangano",
   "sex": "F",
   "living": false,
   "comp": 1,
@@ -34102,7 +34102,7 @@
    }
   ],
   "corrections": [
-   "The second wife, named — Maria Mangano, unmarried, aged 25 on 22 February 1927 when she married Orazio at Fiumefreddo, born at Giarre in San Giovanni, living at Fiumefreddo, daughter of Rosario Mangano and Lucia Caniolo? (the third letter may be m). Her own birth has not been sought."
+   "The second wife, named — Maria Mangano, unmarried, aged 25 on 22 February 1927 when she married Orazio at Fiumefreddo, born at Giarre in San Giovanni, living at Fiumefreddo, daughter of Rosario Mangano and Lucia Caniolo? (the third letter may be m). Her own birth has not been sought. The family tree's export calls her «Maria 2nd Wife»; this page was given her register name on 30 November 2026, on the owner's word."
   ],
   "onSpine": false,
   "ancGen": null
@@ -35326,7 +35326,7 @@
    },
    {
     "id": "@I531@",
-    "name": "Maria 2nd Wife",
+    "name": "Maria Mangano",
     "slug": "maria-2nd-wife",
     "living": false,
     "via": "tree"
@@ -35397,7 +35397,7 @@
    },
    {
     "id": "@I531@",
-    "name": "Maria 2nd Wife",
+    "name": "Maria Mangano",
     "slug": "maria-2nd-wife",
     "living": false,
     "via": "tree"
@@ -50220,7 +50220,7 @@
    },
    {
     "id": "@I530@",
-    "name": "Rosa 1 st wife",
+    "name": "Rosa Curcuruto",
     "slug": "rosa-1-st-wife",
     "living": false,
     "via": "read"

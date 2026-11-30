@@ -25,6 +25,31 @@ I = {x: v for x, v in R.items() if v["tag"] == "INDI"}
 F = {x: v for x, v in R.items() if v["tag"] == "FAM"}
 S = {x: v for x, v in R.items() if v["tag"] == "SOUR"}
 
+# ------------------------------------------------------ names the owner changed
+#
+# data/display-names.tsv gives a person in the export the name a register gives
+# them, in place of a placeholder the export holds («Rosa 1 st wife»). It is the
+# owner's decision, one row a person, and the page keeps its address: the slug
+# comes from the ledger below and is never recomputed. «treeName» is what the
+# export said when the row was written; if a newer export says something else the
+# build stops, so a correction made in the tree is looked at and not written over.
+_dn = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "display-names.tsv")
+if os.path.exists(_dn):
+    import csv as _csv
+    _led = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "src", "data", "person-slugs.json")
+    _id_of = {s: i for i, s in json.load(open(_led, encoding="utf-8"))["slugs"].items()}
+    for _r in _csv.DictReader(open(_dn, encoding="utf-8"), delimiter="\t"):
+        _x = _id_of.get(_r["slug"])
+        _n = kid(I[_x], "NAME") if _x in I else None
+        if not _n:
+            sys.exit(f"display-names.tsv: {_r['slug']} is not a person in the export")
+        _was = " ".join(_n["val"].replace("/", " ").split())
+        if _was != _r["treeName"]:
+            sys.exit(f"display-names.tsv: {_r['slug']}: the export now says «{_was}», the row expects «{_r['treeName']}»")
+        _n["val"] = f"{_r['given']} /{_r['surname']}/"
+        _n["kids"] = [k for k in _n["kids"] if k["tag"] not in ("GIVN", "SURN")] + [
+            {"tag": "GIVN", "val": _r["given"], "kids": []}, {"tag": "SURN", "val": _r["surname"], "kids": []}]
+
 # ---------------------------------------------------------------- names, dates
 
 def raw_name(x):

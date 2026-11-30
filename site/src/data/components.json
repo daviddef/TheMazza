@@ -3723,15 +3723,6 @@
     "birthPlace": ""
    },
    {
-    "slug": "maria-2nd-wife",
-    "name": "Maria 2nd Wife",
-    "surname": "",
-    "born": null,
-    "died": null,
-    "living": false,
-    "birthPlace": ""
-   },
-   {
     "slug": "maria-arena-2",
     "name": "Maria Arena",
     "surname": "Arena",
@@ -3775,6 +3766,15 @@
     "died": null,
     "living": false,
     "birthPlace": "Scilla, Reggio Calabria"
+   },
+   {
+    "slug": "maria-2nd-wife",
+    "name": "Maria Mangano",
+    "surname": "Mangano",
+    "born": null,
+    "died": null,
+    "living": false,
+    "birthPlace": ""
    },
    {
     "slug": "maria-mazza-2",
@@ -4435,8 +4435,8 @@
    },
    {
     "slug": "rosa-1-st-wife",
-    "name": "Rosa 1 st wife",
-    "surname": "",
+    "name": "Rosa Curcuruto",
+    "surname": "Curcuruto",
     "born": null,
     "died": null,
     "living": false,

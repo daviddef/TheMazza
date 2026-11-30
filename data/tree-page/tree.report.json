@@ -1,13 +1,13 @@
 {
  "individuals": 1000,
- "kept": 753,
+ "kept": 756,
  "living": 217,
  "living_policy": "omit",
  "undated_dropped": 50,
  "birth_year_estimated": 325,
  "death_year_estimated": 545,
- "placed_from_relative": 51,
- "dropped_unplaced": 17,
+ "placed_from_relative": 54,
+ "dropped_unplaced": 14,
  "unresolved_places": {
   "Italy": 7,
   "Sicily": 2,
@@ -51,15 +51,15 @@
   "not_living_read": 1000
  },
  "canvas_extras": {
-  "undrawn_detailed": 26,
+  "undrawn_detailed": 23,
   "undrawn_without_dates_conflict": 8,
   "name_only_cards": 354,
   "living": 132,
   "no_death_recent_or_undated": 222,
-  "placeholders": 33
+  "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 324,
+  "people_coloured_by_a_catalogued_family": 325,
   "catalogue_families_present": [
    "barbuto",
    "bonanno",
@@ -68,6 +68,7 @@
    "cassaniti",
    "casuscelli",
    "collia",
+   "curcuruto",
    "d-agostino",
    "faro",
    "fasone",
@@ -99,7 +100,7 @@
    {
     "name": "Arena",
     "from_catalogue": false,
-    "people": 50
+    "people": 53
    },
    {
     "name": "Prostamo",
