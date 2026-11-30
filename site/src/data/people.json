@@ -42807,7 +42807,7 @@
   "key": "Anna Maria Accorinti",
   "given": "Anna",
   "surname": "Accorinti",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": 1823,
@@ -42833,11 +42833,19 @@
    "Briatico, Matrimoni 1845, atto 6 (an_ua87659, image 7",
    "the promise of marriage of 8 November 1845, read at the image by the session)"
   ],
-  "registerNote": "Wife of Domenico Ventrice (b. c. 1818). Daughter of the late Silvestro Accorinti, a bracciale, and of Maria Giacco, living at Briatico. The children of this marriage have not been sought.",
+  "registerNote": "Wife of Domenico Ventrice (b. c. 1818). Daughter of the late Silvestro Accorinti, a bracciale, and of Maria Giacco, living at Briatico. The children of this marriage have not been sought. UPDATE 1 DECEMBER 2026: a son is found, Domenico, born at Briatico on 11 November 1857 (Nati 1857 atto 37), when she is given thirty-six.",
   "registerGen": "6",
   "photos": [],
   "parents": [],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rdomenico-ventrice-3@",
+    "name": "Domenico Ventrice",
+    "slug": "domenico-ventrice-1857",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -50303,13 +50311,72 @@
   "ancGen": null
  },
  {
+  "id": "@Rdomenico-ventrice-3@",
+  "slug": "domenico-ventrice-1857",
+  "name": "Domenico Ventrice",
+  "key": "Domenico Ventrice (b. 11 November 1857, of Domenico Ventrice and Anna Maria Accorinti)",
+  "given": "Domenico",
+  "surname": "Ventrice",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1857,
+  "died": null,
+  "bornText": "11 November 1857",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "11 November 1857",
+    "year": 1857,
+    "place": "Briatico",
+    "text": "11 November 1857"
+   }
+  ],
+  "birthPlace": "Briatico",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Briatico, Nati 1857 atto 37"
+  ],
+  "registerNote": "THE FIRST CHILD FOUND OF DOMENICO VENTRICE AND ANNA MARIA ACCORINTI (Briatico Nati 1857 atto 37, an_ua37922795, image 54, right page, read at the image; the annual table has him at entry 37). The father, a day labourer, son of Giuseppe, is given thirty and the mother thirty-six; the promise of marriage of 1845 would make them about thirty-nine and thirty-four. The couple and the father's father match, the father's age does not.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rdomenico-ventrice-2@",
+    "name": "Domenico Ventrice",
+    "slug": "domenico-ventrice-1818",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-maria-accorinti@",
+    "name": "Anna Maria Accorinti",
+    "slug": "anna-maria-accorinti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rdomenico-ventrice-2@",
   "slug": "domenico-ventrice-1818",
   "name": "Domenico Ventrice",
   "key": "Domenico Ventrice (b. c. 1818, of Giuseppe Ventrice and Domenica Valeri)",
   "given": "Domenico",
   "surname": "Ventrice",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": 1818,
@@ -50335,7 +50402,7 @@
    "Briatico, Matrimoni 1845, atto 6 (an_ua87659, image 7",
    "the promise of marriage of 8 November 1845, read at the image by the session)"
   ],
-  "registerNote": "A SON OF GIUSEPPE VENTRICE BY ANOTHER WIFE THAN CATERINA CICHELLO, AND THE FIRST CHILD OF THAT FIRST MARRIAGE FOUND. The act calls his father «Giuseppe Ventrice, di professione bracciale, defonto» and his mother «Domenica Valeri, defonta», both dead in November 1845, and the promise is with Anna Maria Accorinti, 22, born at Parghelia, daughter of the late Silvestro Accorinti and of Maria Giacco. Giuseppe married Caterina Cichello on 2 March 1824, at about thirty-four; a son born about 1818 of a Domenica Valeri fits a first marriage before that, but nothing read says the two women were Giuseppe's wives in that order, and Domenica's death date is not known. He is half-brother, on this reading, to Giovanna Ventrice, who married Domenico Prostamo in 1849. The celebration of the marriage and his own birth act (Zambrone Nati, which has a gap 1813-21) are not read.",
+  "registerNote": "A SON OF GIUSEPPE VENTRICE BY ANOTHER WIFE THAN CATERINA CICHELLO, AND THE FIRST CHILD OF THAT FIRST MARRIAGE FOUND. The act calls his father «Giuseppe Ventrice, di professione bracciale, defonto» and his mother «Domenica Valeri, defonta», both dead in November 1845, and the promise is with Anna Maria Accorinti, 22, born at Parghelia, daughter of the late Silvestro Accorinti and of Maria Giacco. Giuseppe married Caterina Cichello on 2 March 1824, at about thirty-four; a son born about 1818 of a Domenica Valeri fits a first marriage before that, but nothing read says the two women were Giuseppe's wives in that order, and Domenica's death date is not known. He is half-brother, on this reading, to Giovanna Ventrice, who married Domenico Prostamo in 1849. The celebration of the marriage and his own birth act (Zambrone Nati, which has a gap 1813-21) are not read. UPDATE 1 DECEMBER 2026: a son by Anna Maria Accorinti is found, Domenico, born at Briatico on 11 November 1857 (Nati 1857 atto 37). He declared the boy himself and is there called son of Giuseppe and given thirty, which is about nine years short of the age of 1845.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -50354,7 +50421,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rdomenico-ventrice-3@",
+    "name": "Domenico Ventrice",
+    "slug": "domenico-ventrice-1857",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -57012,6 +57087,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiuseppe-morabito@",
+  "slug": "giuseppe-morabito",
+  "name": "Giuseppe Morabito",
+  "key": "Giuseppe Morabito (father of Litteria)",
+  "given": "Giuseppe",
+  "surname": "Morabito",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 21 September 1844",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Scilla",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 21 September 1844"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Morti 1844 atto 94"
+  ],
+  "registerNote": "LITTERIA MORABITO'S FATHER, a generation not known before 1 December 2026. Named as dead in his daughter's death act of September 1844. Nothing else about him has been read.",
+  "registerGen": "9",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rlitteria-morabito@",
+    "name": "Litteria Morabito",
+    "slug": "litteria-morabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": true,
+  "ancGen": 9
+ },
+ {
   "id": "@Rgiuseppe-nicotra-7@",
   "slug": "giuseppe-nicotra-1840",
   "name": "Giuseppe Nicotra",
@@ -59681,12 +59816,21 @@
   "sources": [],
   "registerSources": [
    "Scilla, Matrimoni 1815 atto 29",
-   "processetti 1815 n. 29, estratto di battesimo"
+   "processetti 1815 n. 29, estratto di battesimo",
+   "Scilla, Morti 1844 atto 94"
   ],
-  "registerNote": "FILIPPO ARENA'S MOTHER, wife of Orazio Arena (b. c. 1751). Present in person at her son's marriage on 12 November 1815 and giving her consent with her husband. THE NAME IS LITTERIA, AND THIS ARCHIVE READ IT WRONG FOR AN AFTERNOON: the civil act's hand gives something like «Setteria», but her son's BAPTISM EXTRACT, copied into the marriage bundle in Latin by the parish economo on 26 May 1815, writes «ex Horatio Arena et LITTERIA MORABITO coniugibus». Litteria is a real and common name on this coast -- from the Madonna della Lettera, patroness of Messina, across the strait -- and «Setteria» is not. The clearer document wins. Not in the family tree. SHE OUTLIVED HIM: Orazio died 12 July 1830 and she is named without «fu» in the 1838 marriage Tavola, so she was still alive on 4 September 1838, a widow of eight years. UPDATE 30 NOVEMBER 2026: she was dead by 26 December 1862, when the death act of her son Filippo calls her the late Letteria Morabito (Scilla Morti 1862 atto 187). Her own act is not read: it falls between 4 September 1838 and that day.",
+  "registerNote": "FILIPPO ARENA'S MOTHER, wife of Orazio Arena (b. c. 1751). Present in person at her son's marriage on 12 November 1815 and giving her consent with her husband. THE NAME IS LITTERIA, AND THIS ARCHIVE READ IT WRONG FOR AN AFTERNOON: the civil act's hand gives something like «Setteria», but her son's BAPTISM EXTRACT, copied into the marriage bundle in Latin by the parish economo on 26 May 1815, writes «ex Horatio Arena et LITTERIA MORABITO coniugibus». Litteria is a real and common name on this coast -- from the Madonna della Lettera, patroness of Messina, across the strait -- and «Setteria» is not. The clearer document wins. Not in the family tree. SHE OUTLIVED HIM: Orazio died 12 July 1830 and she is named without «fu» in the 1838 marriage Tavola, so she was still alive on 4 September 1838, a widow of eight years. UPDATE 30 NOVEMBER 2026: she was dead by 26 December 1862, when the death act of her son Filippo calls her the late Letteria Morabito (Scilla Morti 1862 atto 187). Her own act is not read: it falls between 4 September 1838 and that day. UPDATE 1 DECEMBER 2026: HER DEATH ACT IS FOUND (Scilla Morti 1844 atto 94, an_ua2002732, image 52, left page, read at the image; entry 83 of the annual table, «Morabito Letteria, filatrice, vedova Arena Orazio», agrees). Letteria Morabito, widow of Orazio Arena, born at Scilla, died at her own home on 21 September 1844, a woman of seventy or more (the second part of the age is not read), daughter of the late Giuseppe Morabito. Her mother is named too, but the ink has faded and the name is not relied on. So she outlived Orazio by fourteen years, and she died six years after the marriage table that last showed her alive.",
   "registerGen": "8",
   "photos": [],
-  "parents": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-morabito@",
+    "name": "Giuseppe Morabito",
+    "slug": "giuseppe-morabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "children": [
    {
     "id": "@Rfilippo-arena@",

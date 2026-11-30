@@ -4248,5 +4248,42 @@
  },
  "src/naa-andrea-mazza-naturalisation-1934-5548c4": {
   "nobody": true
+ },
+ "src/antenati-scilla-morti-1843-1844-litteria-morabito-d37ecd": {
+  "for": [
+   [
+    "/people/litteria-morabito/",
+    "Litteria Morabito"
+   ],
+   [
+    "/people/giuseppe-morabito/",
+    "Giuseppe Morabito (father of Litteria)"
+   ]
+  ],
+  "ev": [
+   "/people/litteria-morabito/",
+   "/scilla/"
+  ]
+ },
+ "src/antenati-briatico-nati-1855-1858-tables-reread-74b492": {
+  "for": [
+   [
+    "/people/domenico-ventrice-1857/",
+    "Domenico Ventrice (b. 11 November 1857, of Domenico Ventrice and Anna Maria Accorinti)"
+   ],
+   [
+    "/people/domenico-ventrice-1818/",
+    "Domenico Ventrice (b. c. 1818, of Giuseppe Ventrice and Domenica Valeri)"
+   ],
+   [
+    "/people/anna-maria-accorinti/",
+    "Anna Maria Accorinti"
+   ]
+  ],
+  "ev": [
+   "/people/domenico-ventrice-1857/",
+   "/people/anna-maria-accorinti/",
+   "/briatico/"
+  ]
  }
 }

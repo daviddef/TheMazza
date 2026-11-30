@@ -3134,6 +3134,23 @@
   "born": 1814
  },
  {
+  "name": "Domenico Ventrice",
+  "head": "domenico-ventrice-1818",
+  "headId": "@Rdomenico-ventrice-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rdomenico-ventrice-3@",
+    "name": "Domenico Ventrice",
+    "slug": "domenico-ventrice-1857",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Zambrone",
+  "born": 1818
+ },
+ {
   "name": "Venera Morabito",
   "head": "venera-morabito",
   "headId": "@Rvenera-morabito@",
@@ -3458,6 +3475,23 @@
   ],
   "place": "Giarre",
   "born": 1822
+ },
+ {
+  "name": "Anna Maria Accorinti",
+  "head": "anna-maria-accorinti",
+  "headId": "@Ranna-maria-accorinti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rdomenico-ventrice-3@",
+    "name": "Domenico Ventrice",
+    "slug": "domenico-ventrice-1857",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Briatico",
+  "born": 1823
  },
  {
   "name": "Agata Toscano",
@@ -14308,6 +14342,23 @@
    }
   ],
   "place": "Riposto",
+  "born": null
+ },
+ {
+  "name": "Giuseppe Morabito",
+  "head": "giuseppe-morabito",
+  "headId": "@Rgiuseppe-morabito@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rlitteria-morabito@",
+    "name": "Litteria Morabito",
+    "slug": "litteria-morabito",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": null
  },
  {

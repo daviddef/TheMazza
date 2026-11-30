@@ -2004,7 +2004,7 @@
   {
    "gen": 9,
    "possible": 512,
-   "found": 11,
+   "found": 12,
    "people": [
     {
      "id": "@Rarlotta-antonio@",
@@ -2109,6 +2109,23 @@
      "comp": 0
     },
     {
+     "id": "@Rgiuseppe-morabito@",
+     "slug": "giuseppe-morabito",
+     "name": "Giuseppe Morabito",
+     "surname": "Morabito",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "before 21 September 1844",
+     "fromRegister": true,
+     "registerSources": [
+      "Scilla, Morti 1844 atto 94"
+     ],
+     "living": false,
+     "birthPlace": "Scilla",
+     "comp": 0
+    },
+    {
      "id": "@I223@",
      "slug": "antonino-prostamo",
      "name": "Antonino Prostamo",
@@ -2193,7 +2210,7 @@
    "towns": [
     {
      "name": "Scilla",
-     "n": 7
+     "n": 8
     },
     {
      "name": "Briatico",
@@ -2249,6 +2266,6 @@
    ]
   }
  ],
- "total": 123,
+ "total": 124,
  "deepest": 10
 }

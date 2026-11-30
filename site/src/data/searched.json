@@ -34682,5 +34682,91 @@
   "tags": [
    "Mazza"
   ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1843-1844-litteria-morabito-d37ecd",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "Antenati, Scilla Stato civile della restaurazione, Morti 1843 (an_ua2002730) and 1844 (an_ua2002732)",
+  "scope": "Row 170: the death of Litteria Morabito after 4 September 1838; the A and M sections of the 1843 death table, the M section of the 1844 table, and the act it points to (terms read for: Morabito, Marabito)",
+  "result": "1844 entry 83 is Morabito Letteria, widow of Arena Orazio; act 94 (image 52) read at the image: she died at home on 21 September 1844, seventy or more, born at Scilla, daughter of the late Giuseppe Morabito; the name of the mother is faint and not relied on. The 1843 M section (entries 76 to 98) has no Letteria, and the 1843 A section (Arena Santa, Mariantonia and Rosaria) has no Filippo, Domenico or Giuseppe Arena. The A section of 1844 was not read.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua2002730/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002730/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002732/"
+  ],
+  "tags": [
+   "Morabito",
+   "Arena"
+  ],
+  "for": [
+   [
+    "/people/litteria-morabito/",
+    "Litteria Morabito"
+   ],
+   [
+    "/people/giuseppe-morabito/",
+    "Giuseppe Morabito (father of Litteria)"
+   ]
+  ],
+  "ev": [
+   "/people/litteria-morabito/",
+   "/scilla/"
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1895-1896-arena-brothers-123c0e",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "Antenati, Scilla Stato civile italiano, Morti 1895 (an_ua16601207) and 1896 (an_ua16601208)",
+  "scope": "Row 146: whether Filippo, Domenico or Giuseppe Arena is in the A section of the annual death index of 1895 (image 59) or 1896 (image 49), term Arena",
+  "result": "Neither A section lists a Filippo, Domenico or Giuseppe Arena. The 1895 section has Arena Orazio fu Antonio (133) and Arena Domenica di Santo (140); the 1896 section has Arena Eugenia fu Carlo (4, Parte II) and Arena Rocco di Giuseppe (17). This says nothing about other years, about a death abroad entered later, or about parish burials.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16601207/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601207/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16601208/"
+  ],
+  "tags": [
+   "Arena",
+   "Domenica"
+  ]
+ },
+ {
+  "key": "src/antenati-briatico-nati-1855-1858-tables-reread-74b492",
+  "status": "done",
+  "when": "2026-12-01",
+  "source": "Antenati, Briatico Stato civile della restaurazione, Nati 1855 (an_ua87756) and 1856 to 1858 (an_ua37922795)",
+  "scope": "Rows 44 and 5: the four annual birth tables read again at the image by the name of the child for Melluso, Vitrale, Ventrice and look-alikes (43, 51, 41 and 26 entries), and the acts they pointed to",
+  "result": "Corrects the row of 24 November, which says no Melluso or Vitrale child is entered: 1855 atto 5 is Rosa Melluso, born 24 January 1855, and 1856 atto 31 is Maria Rosa Melluso, born 27 July 1856, both daughters of Giuseppe Melluso and Caterina Tavella. 1857 atto 37 is Domenico Ventrice, born 11 November 1857 to Domenico Ventrice and Anna Maria Accorinti. 1858 atto 19 is Concetta Veterale, born 27 September 1858 to Antonino Veterale, son of Nicola, and Marianna Condoleo; whether Veterale is the name the tree writes Vitrale is not established. No Fillipo Melluso is entered as a child in any of the four tables; the 1858 table closes the year at 26. The parents columns were not searched through for mothers of these names.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua37922795/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua37922795/"
+  ],
+  "tags": [
+   "Melluso",
+   "Ventrice"
+  ],
+  "for": [
+   [
+    "/people/domenico-ventrice-1857/",
+    "Domenico Ventrice (b. 11 November 1857, of Domenico Ventrice and Anna Maria Accorinti)"
+   ],
+   [
+    "/people/domenico-ventrice-1818/",
+    "Domenico Ventrice (b. c. 1818, of Giuseppe Ventrice and Domenica Valeri)"
+   ],
+   [
+    "/people/anna-maria-accorinti/",
+    "Anna Maria Accorinti"
+   ]
+  ],
+  "ev": [
+   "/people/domenico-ventrice-1857/",
+   "/people/anna-maria-accorinti/",
+   "/briatico/"
+  ]
  }
 ]

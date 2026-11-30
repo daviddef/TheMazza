@@ -1,11 +1,11 @@
 {
- "individuals": 999,
- "kept": 755,
+ "individuals": 1001,
+ "kept": 757,
  "living": 218,
  "living_policy": "omit",
  "undated_dropped": 51,
- "birth_year_estimated": 325,
- "death_year_estimated": 536,
+ "birth_year_estimated": 326,
+ "death_year_estimated": 538,
  "placed_from_relative": 53,
  "dropped_unplaced": 13,
  "unresolved_places": {
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1131,
+  "in_file": 1133,
   "living_not_read": 132,
-  "not_living_read": 999
+  "not_living_read": 1001
  },
  "canvas_extras": {
   "undrawn_detailed": 22,
@@ -59,7 +59,7 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 472,
+  "people_coloured_by_a_catalogued_family": 475,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -91,7 +91,8 @@
    "suderi",
    "varbaro",
    "vasta",
-   "ventrice"
+   "ventrice",
+   "vitrale"
   ],
   "colours": [
    {
