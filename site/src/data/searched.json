@@ -34286,5 +34286,95 @@
   "tags": [
    "Mazza"
   ]
+ },
+ {
+  "key": "src/antenati-piedimonte-morti-1885-act-69-reread-0341cb",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati — Piedimonte Etneo (Catania), Stato civile italiano, Morti 1885 (an_ua83458)",
+  "scope": "Image 36, act 69, read again at the image for the age, the declarants and the parents of Maria Catena Mazza.",
+  "result": "A second reading of an act already held; no new person. Age written in words, anni centoquattro. Declarants Concetto Pagano and Alfio Stiro, both becchino (gravedigger). Born Zafferana Etnea, daughter of the late Orazio and the late Giuseppa Pulvirenti, unmarried. Reach: the one act; it says nothing about how the declarants knew the age, and no baptism was read.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua83458/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua83458/"
+  ],
+  "tags": [
+   "Mazza",
+   "Pagano",
+   "Pulvirenti"
+  ]
+ },
+ {
+  "key": "src/antenati-piedimonte-nati-1848-act-45-venera-cassaniti-0936b0",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati — Piedimonte Etneo (Catania), Stato civile della restaurazione, Nati 1848 (an_ua72390)",
+  "scope": "Images 47 and 48, act 45, the birth act itself, previously held from the closing table only.",
+  "result": "FOUND: Venera Cassaniti, born 14 April 1848 at the twenty-fourth hour, declared and baptised 16 April; father Gaetano Cassaniti, 40, shepherd; mother Maria Currenti, 36; witnesses Alfio Cardile, 65, sacristan, and Ignazio Ciofalo (doubtful), 53, labourer. Reach: this one act; it names no grandparents.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua72390/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua72390/"
+  ],
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/venera-cassaneti/",
+    "Venera Cassaneti"
+   ],
+   [
+    "/people/gaetano-cassaniti/",
+    "Gaetano Cassaniti"
+   ],
+   [
+    "/people/maria-currenti/",
+    "Maria Currenti"
+   ]
+  ],
+  "ev": [
+   "/people/venera-cassaneti/",
+   "/people/gaetano-cassaniti/",
+   "/people/maria-currenti/"
+  ]
+ },
+ {
+  "key": "src/antenati-sangiovanni-nati-1841-supplement-nicotra-11f192",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati — San Giovanni (Giarre), Stato civile della restaurazione, Nati 1841, second volume (an_ua19994299)",
+  "scope": "Image 54: the N block of the closing table of the second 1841 birth volume, read whole at the image for a child of Rosario Nicotra and Venera Murabito. Terms typed: Nicotra, Lecota, Murabito, Morabito, Marabito.",
+  "result": "Not found: no child of Rosario Nicotra and Venera Murabito. Three Nicotra births listed, of other couples: Antonio (act 84), Leonardo (act 94) and Mariano (act 95), pairings read line by line from the table. Nucifora is a near-name, not counted. Reach: the N block of this one table; the acts were not opened, so it says nothing about a mother entered under another letter.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua19994299/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua19994299/"
+  ],
+  "tags": [
+   "Nicotra",
+   "Murabito",
+   "Morabito"
+  ]
+ },
+ {
+  "key": "src/antenati-piedimonte-matrimoni-1846-1850-two-doubtful-names-b03146",
+  "status": "done",
+  "when": "2026-11-30",
+  "source": "Antenati — Piedimonte Etneo (Catania), Stato civile della restaurazione, Matrimoni 1846 (an_ua72266) and 1850 (an_ua72270)",
+  "scope": "Two readings left open on 17 November, re-zoomed at the closing tables: 1846 act 16 (image 82), the surname of the groom's mother; 1850 act 11 (image 78), the groom's surname.",
+  "result": "A second reading, no new person of the family. 1846 act 16: the mother of the groom Zappala reads Coco, the same capital as the Coco of act 20 on the same page; Greco is excluded, Loco is not likely. 1850 act 11: the groom reads Turrisi (Torrisi), ending as Pennisi does on the line below; Termini is excluded. Reach: the two table lines; the acts and bundles were not reread, and the lines say nothing about kinship to anyone here.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua72266/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua72266/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua72270/"
+  ],
+  "tags": [
+   "Coco",
+   "Greco",
+   "Pennisi"
+  ]
  }
 ]

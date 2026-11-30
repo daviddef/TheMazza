@@ -77,18 +77,18 @@
     "cards": [
       {
         "name": "Mariano Mazza",
-        "years": "c. 1809 – after 1871",
+        "years": "c. 1809 – 1887",
         "origin": "Piedimonte Etneo",
         "originGrade": "inf",
         "spouse": "Maria Catalano",
-        "spouseOrigin": "place not known",
+        "spouseOrigin": "Giarre or Macchia",
         "atPlace": "",
         "atYear": "",
         "living": false,
         "chapter": "mariano",
         "person": "mariano-mazza-1809",
         "spousePerson": "maria-catalano",
-        "title": "A bracciale at Piedimonte Etneo in 1845 and still living there in 1871; born there if he is the groom of 1836"
+        "title": "A bracciale at Piedimonte Etneo in 1845, living there in 1871, dead there in 1887 by an act read as his; born there if he is the groom of 1836"
       },
       {
         "name": "Rosario Mazza",
@@ -175,7 +175,7 @@
       "numeral": "I",
       "title": "The day-labourer of 1845",
       "place": "Piedimonte Etneo",
-      "years": "about 1809 – after 1871",
+      "years": "about 1809 – 1887",
       "generation": 1,
       "paragraphs": [
         {
@@ -249,14 +249,14 @@
         {
           "id": "mariano-4",
           "grade": "inf",
-          "text": "He may have married in the same town in September 1836. The marriage indexes of Piedimonte, read for every year from 1820, when its civil registers begin, to 1845, hold one groom called Mazza in twenty-six years, and he is a Mariano: a *bracciale* of thirty, born at Piedimonte, son of an Ignazio and of Giuseppa Pulvirenti. His bride was twenty-eight, born at Macchia, and the act calls her Agata Catalano. Her age fits the mother of 1845, and so do the surname, his trade and his town. Her first name does not, and his age is three years out. The archive calls it probable, not proven, and so does this book.",
+          "text": "He may have married in the same town in September 1836. The marriage indexes of Piedimonte, read for every year from 1820, when its civil registers begin, to 1845, hold one groom called Mazza in twenty-six years, and he is a Mariano: a *bracciale* of thirty, born at Piedimonte, son of an Ignazio and of Giuseppa Pulvirenti. His bride was twenty-eight, born at Macchia, and the act calls her Agata Catalano. Her age fits the mother of 1845, and so do the surname, his trade and his town. Her first name does not, and his age is three years out. Her own death act, of 1891, calls this woman Agata Catalano, daughter of Carlo Catalano and Maria Cardillo and widow of Mariano, and its margin writes her Maria Agata: the two names look to be one woman's. The archive still calls the match probable, not proven, and so does this book.",
           "evidence": [
             {
               "href": "/mazza/#scan-pe-matr1836-atto17",
               "why": "Piedimonte Etneo, Matrimoni 1836, atto 17: the act and what it settles"
             }
           ],
-          "tbc": "The groom of 1836 is Rosario's father by inference only: the bride is Agata, not Maria, and his age is three years out."
+          "tbc": "The groom of 1836 is Rosario's father by inference: no single act says so, and his age is three years out."
         },
         {
           "id": "mariano-5",
@@ -317,9 +317,17 @@
         },
         {
           "id": "mariano-7",
-          "grade": "doc",
-          "text": "After that, silence. No death act has been found for either of them. By 1924 both were dead: their son's death act calls them «fu Mariano gia contadino» and «fu Catalano Maria gia casalinga», the late Mariano, once a farmer, and the late Maria Catalano, once a housewife.",
+          "grade": "inf",
+          "text": "Both were still living on 20 August 1881, when the death act of a daughter, Venera, named them without the *fu* that marks the dead. On 9 February 1887 a Mariano Mazza died at Piedimonte, aged eighty, son of the late Orazio and the late Giuseppa Polvirenti and husband of Agata Catalano. In December 1891 the comune registered the death of Agata Catalano, eighty-three, widow of Mariano. The archive reads these two acts as theirs; no single paper says in so many words that this is Rosario's father and mother. By 1924 both were dead: their son's death act calls them «fu Mariano gia contadino» and «fu Catalano Maria gia casalinga», the late Mariano, once a farmer, and the late Maria Catalano, once a housewife.",
           "evidence": [
+            {
+              "href": "person:mariano-mazza-1809",
+              "why": "Morti 1887 atto 10, as his page gives it"
+            },
+            {
+              "href": "person:maria-catalano",
+              "why": "Morti 1891 atto 118, read at the image"
+            },
             {
               "href": "/the-name-line/",
               "why": "Rosario's death act of 1924, as the name-line page gives it"
@@ -370,7 +378,7 @@
         "title": "Still living, and still working",
         "text": "«figlio del vivente Mariano, professione bracciante, residente anche ivi»",
         "source": "Publication certificate for Rosario Mazza's marriage, 16 April 1871 (Piedimonte Etneo, Matrimoni allegati 1871, fascicolo 14)",
-        "hardLimit": "It is the last paper that shows him alive. No death act for him has been found."
+        "hardLimit": "A death act of August 1881 still shows him alive. The act of 1887 read as his death is matched to him by inference."
       },
       "plates": [],
       "papers": [
@@ -1782,8 +1790,8 @@
           "href": "/mazza/#scan-pe-matr1836-atto17"
         },
         {
-          "text": "**When Mariano, Maria Catalano and Leonarda Bonanno died.** The Piedimonte death registers after 1871, and after March 1926.",
-          "href": "/people/mariano-mazza-1809/"
+          "text": "**When Leonarda Bonanno died.** The Piedimonte death registers after March 1926.",
+          "href": "/people/leonarda/"
         },
         {
           "text": "**Whether Orazio married a third time.** Banns of 1926 name one woman and a note on his birth act, dated 1927, another; no act of either marriage has been seen.",
