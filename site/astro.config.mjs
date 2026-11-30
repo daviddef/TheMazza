@@ -52,5 +52,7 @@ export default defineConfig({
     '/people/orazio-mazza-1877': '/people/orazio-mazza/',
     /* The same day: Rosa Curcuruto, his first wife, was joined into the tree's «Rosa 1 st wife». */
     '/people/rosa-curcuruto': '/people/rosa-1-st-wife/',
+    /* The same day: the register's Salvatore born 1873 was joined into the tree's Salvatore. */
+    '/people/salvatore-mazza-1873': '/people/salvatore-mazza/',
     ...whoRedirect },
 });

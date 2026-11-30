@@ -346,8 +346,23 @@
   {
    "gen": 5,
    "possible": 32,
-   "found": 15,
+   "found": 16,
    "people": [
+    {
+     "id": "@I24@",
+     "slug": "leonarda",
+     "name": "Leonarda",
+     "surname": "",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": false,
+     "registerSources": [],
+     "living": false,
+     "birthPlace": "",
+     "comp": 1
+    },
     {
      "id": "@I8@",
      "slug": "domenica-anile",
@@ -2193,6 +2208,6 @@
    ]
   }
  ],
- "total": 120,
+ "total": 121,
  "deepest": 10
 }

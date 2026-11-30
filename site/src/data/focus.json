@@ -1,7 +1,7 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 175,
+  "total": 174,
   "groups": [
    {
     "n": 165,
@@ -2849,36 +2849,6 @@
       "living": false,
       "birthPlace": "",
       "comp": 6
-     }
-    ]
-   },
-   {
-    "n": 1,
-    "earliest": 1873,
-    "latest": 1873,
-    "towns": [
-     "Piedimonte Etneo"
-    ],
-    "component": 0,
-    "onSpine": [],
-    "ancestorSlugs": [],
-    "people": [
-     {
-      "id": "@Rsalvatore-mazza-6@",
-      "slug": "salvatore-mazza-1873",
-      "name": "Salvatore Mazza",
-      "surname": "Mazza",
-      "born": 1873,
-      "died": null,
-      "bornText": "5 January 1873",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Piedimonte Etneo, Nati 1873 atto 3"
-      ],
-      "living": false,
-      "birthPlace": "Piedimonte Etneo",
-      "comp": 0
      }
     ]
    }
