@@ -4,7 +4,7 @@
   "n": 555,
   "earliest": 1697,
   "latest": 1970,
-  "dated": 202,
+  "dated": 203,
   "towns": [
    {
     "name": "Briatico, Vibo Valentia, Calabria",
@@ -715,6 +715,15 @@
     "died": 1919,
     "living": false,
     "birthPlace": "Briatico, Vibo Valentia, Calabria"
+   },
+   {
+    "slug": "giovanni-mazza-3",
+    "name": "Giovanni Mazza",
+    "surname": "Mazza",
+    "born": 1875,
+    "died": 1971,
+    "living": false,
+    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
    },
    {
     "slug": "giuseppi-polistena",
@@ -3136,15 +3145,6 @@
     "died": null,
     "living": false,
     "birthPlace": ""
-   },
-   {
-    "slug": "giovanni-mazza-3",
-    "name": "Giovanni Mazza",
-    "surname": "Mazza",
-    "born": null,
-    "died": 1971,
-    "living": false,
-    "birthPlace": "Piedimonte Etneo, Catania, Sicily"
    },
    {
     "slug": "giovanni-mazza-4",
