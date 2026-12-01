@@ -14,8 +14,14 @@ The non-living people are turned into a small GEDCOM (data/tree-page/people.ged,
 tools/tree-page/ so CI and other sessions do not depend on ~/.claude. The converter then adds its own, stricter floor: nobody with no death recorded and a birth
 year in the last 110 years is drawn.
 
-DATES. `born` / `died` are years where the tree gives one. A birth the register or the tree writes "c. 1809" or "about 1772" is drawn with the year and marked
-estimated ("c. 1809"). A death written "before ..." is a death with no year (drawn "1809-?"); "after ..." and "alive at ..." are NOT deaths and are not read as one.
+DATES. `born` / `died` are years where the tree gives one. A death written "before ..." is a death with no year (drawn "1809-?"); "after ..." and "alive at ..." are NOT deaths
+and are not read as one.
+
+A PLACE OF DEATH AND AN EXACT YEAR ARE STATED ONLY WHERE THE RECORD HAS THEM (family-tree-page 1.7.5). A place of death is people.json `deathPlace` (the death event's own
+place), never a burial place, a residence or the birth place. With none, tree.json says `dpu` (and `dpt`, the record's words, where it names a place the map cannot show).
+A year the record gives as approximate, doubted, bounded, one of two, from a christening or a burial, or that the archive's own correction disputes (BIRTH_YEAR_UNSURE,
+DEATH_YEAR_UNSURE) is written to the GEDCOM as "ABT", so the converter marks it `bye` / `dya` ("c."). `dye` ("?") means only that no year of death is recorded. The same
+reading (birth_approx, death_approx) marks the `undrawn` rows.
 
 COLOUR is the Record Atlas surname catalogue's family (scripts/surname_variants.py lookup, read only), and where the catalogue does not hold a surname, the surname
 as the archive writes it with typography only folded. This archive keeps no list of spellings: which spellings are one name is the Atlas's to say.
@@ -26,8 +32,8 @@ SAME name with an `exact` match, and (3) the Atlas's geo.country_of agrees with 
 one that is several places, or one whose gazetteer answer is a different place is listed in data/tree-page/place-additions.json under `refused`, with the reason, and
 the person is drawn at a relative's birth place (said on the page) or not at all. The few decided by hand are in the same file under `places`, each with its reason.
 
-A ROUTE (three or more places) is carried whole where the archive records dated arrivals or residences: birth place, each dated arrival/residence in year order, death
-place. A stop with no year is never guessed into the order, so a person with an undated arrival has no route.
+A ROUTE of three or more places is carried whole where the archive records dated arrivals or residences: birth place, each dated arrival/residence in year order, then the
+place of death where one is recorded. A stop with no year is never guessed into the order. Otherwise the route is the converter's own (birth, one dated residence, death).
 """
 import argparse, datetime, collections, hashlib, io, json, math, os, re, subprocess, sys, unicodedata
 
@@ -52,7 +58,7 @@ def inputs_hash():
     h = hashlib.sha1()
     for n in INPUTS: h.update(io.open(os.path.join(DATA, n), "rb").read())
     for f in INPUT_FILES: h.update(io.open(f, "rb").read())
-    for n in ("tree-views.template.html", "painted-lines.ext.html", "gedcom_to_tree.py"): h.update(io.open(os.path.join(TP, n), "rb").read())
+    for n in ("tree-views.template.html", "painted-lines.ext.html", "gedcom_to_tree.py", "build_page.py", "build_atlas_data.py", "svg_path_check.py"): h.update(io.open(os.path.join(TP, n), "rb").read())
     h.update(io.open(os.path.abspath(__file__), "rb").read())
     pa = os.path.join(OUT, "place-additions.json")
     if os.path.exists(pa): h.update(io.open(pa, "rb").read())
@@ -72,6 +78,66 @@ def km(a, b, c, d):
 # gets the field: no "c.", "about", "before", no parenthesis or note after it, no month-only or year-only. The string is carried byte for byte.
 FULLDATE = re.compile(r"^\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$")
 def est_text(t): return bool(re.match(r"^\s*(c\.|ca\.?|circa|about|abt)\b", t or "", re.I))
+
+# ---------------------------------------------------------------- what a date does NOT support (family-tree-page 1.7.4)
+# Is the date, as the record prints it, anything but an exact year: qualified, doubted, bounded or one of two years? Only the words before the first comma or bracket are read
+# (what follows is place, hour and citation: «di anni cinquanta» about ...). "12 or 17 August 1839" doubts the day only; "early February 1845" the day only.
+APPROX = re.compile(r"\?|\bc\.|\b(ca|circa|about|abt|est|bef|before|aft|after|bet|between|probably|possibly)\b|\b(1[5-9]\d\d|20\d\d)\s*(or|[-–])\s*(1[5-9]\d\d|20\d\d)\b", re.I)
+def approx(text): return bool(APPROX.search(re.split(r"[,(]", str(text or ""))[0]))
+BAPTISM = re.compile(r"\bbapti[sz]ed\b", re.I)
+# A year printed bare that the archive's own text does not support as exact. slug: (the year decided on, words the person's record must still hold, why). A changed record stops the build.
+BIRTH_YEAR_UNSURE = {
+    "guiseppe-arena":         (1847, "Born 5 March 1860", "the register makes him born 1860; the tree's 1847 is still shown"),
+    "antonino-prostamo-1785": (1785, "c. 1781", "the ages in his death and his son's birth act give about 1781"),
+    "maria-fragala":          (1789, "so born about 1787", "her age in her son's birth act gives about 1787"),
+    "michele-mazza":          (1909, "The age puts his birth about 1906", "the cemetery card gives an age that puts his birth about 1906"),
+}
+DEATH_YEAR_UNSURE = {
+    "teressa-polistena":  (1934, "DIED 5 JANUARY 1933, not 1934", "the death index gives 1933; the tree's 1934 is still shown"),
+    "giovanni-mazza-3":   (1971, "a death in 1971 would put that man at 95 or 96", "no death record has been read and the point is open"),
+    "francesco-ventrice": (1825, "February 1825 (or 1826)", "one of two years"),
+    "antonio-arena-1902":    (1903, "(probable: a death index entry only", "a probable death index entry, certificate not seen"),
+    "clementina-arena":   (1903, "(probable: a death index entry only", "a probable death index entry, certificate not seen"),
+    "mariano-mazza-1809":    (1887, "(aged eighty; inferred", "that this death act is his is inferred"),
+    "antonino-sciacca":   (1867, "the year reads 1867 with some doubt", "the year is doubtfully read"),
+    "domenica":           (1872, "HER DEATH IS FOUND, WITH TWO DOUBTS", "the age and the mother's surname disagree"),
+}
+def record_text(p, rows):
+    """Everything the archive says about one dead person that a table entry may rest on: the date texts, the register note, the corrections on the page, and the rows of
+    corrections.tsv and documented-additions.tsv that name their slug."""
+    return "\n".join([str(p.get(k) or "") for k in ("bornText", "diedText", "registerNote")] + [str(c) for c in p.get("corrections") or []] + rows.get(p.get("slug"), []))
+def check_tables(people):
+    rows = collections.defaultdict(list)
+    for name in ("corrections.tsv", "documented-additions.tsv"):
+        for line in io.open(os.path.join(ROOT, "data", name), encoding="utf-8").read().splitlines()[1:]:
+            for cell in set(line.split("\t")): rows[cell].append(line)
+    by = {p["slug"]: p for p in people}
+    for name, table, key in (("BIRTH_YEAR_UNSURE", BIRTH_YEAR_UNSURE, "born"), ("DEATH_YEAR_UNSURE", DEATH_YEAR_UNSURE, "died")):
+        for slug, (year, words, _why) in table.items():
+            p = by.get(slug)
+            if not p or p.get(key) != year or words not in record_text(p, rows):
+                sys.exit("%s[%r]: the record no longer reads %s %s with %r; decide the entry again" % (name, slug, key, year, words))
+def events_of(p, *whats): return [e for e in p.get("events") or [] if e.get("what") in whats]
+def birth_year(p):
+    """The year drawn as the birth: people.json `born`, else the year of a text that opens "c." / "about" (as before)."""
+    y = p.get("born") if isinstance(p.get("born"), int) else None
+    if y is None and est_text(p.get("bornText")):
+        m = re.search(r"(1[5-9]\d\d)", p.get("bornText") or ""); y = int(m.group(1)) if m else None
+    return y
+def birth_approx(p):
+    if birth_year(p) is None: return False
+    born = events_of(p, "born")
+    texts = [p.get("bornText")] + [e.get("date") for e in born]
+    if p.get("slug") in BIRTH_YEAR_UNSURE or any(approx(t) or BAPTISM.search(str(t or "")) for t in texts): return True
+    if len({e["year"] for e in born if e.get("year")}) > 1: return True          # the tree gives two years of birth
+    return not any(e.get("year") for e in born) and any(e.get("year") for e in events_of(p, "christened", "baptised"))   # the year is a christening's
+def death_approx(p):
+    if not isinstance(p.get("died"), int): return False
+    died = events_of(p, "died")
+    if p.get("slug") in DEATH_YEAR_UNSURE or any(approx(t) for t in [p.get("diedText")] + [e.get("date") for e in died]): return True
+    if len({e["year"] for e in died if e.get("year")}) > 1: return True
+    return not any(e.get("year") for e in died) and any(e.get("year") for e in events_of(p, "buried"))                   # the year is a burial's
+def after_only(p): return str(p.get("diedText") or "").strip().lower().startswith(("after", "alive"))                  # a year the person outlived: no year of death
 def write_ged(people, path):
     ids = {p["id"] for p in people}
     by_id = {p["id"]: p for p in people}
@@ -99,24 +165,22 @@ def write_ged(people, path):
     for p in people:
         out += ["0 %s INDI" % p["id"], "1 NAME %s /%s/" % (p.get("given") or "", p.get("surname") or "")]
         if p.get("sex") in ("M", "F"): out.append("1 SEX %s" % p["sex"])
-        yb = p.get("born") if isinstance(p.get("born"), int) else None
-        if yb is None and est_text(p.get("bornText")):
-            m_ = re.search(r"(1[5-9]\d\d)", p.get("bornText") or ""); yb = int(m_.group(1)) if m_ else None
+        yb = birth_year(p)
         if yb or p.get("birthPlace"):
             out.append("1 BIRT")
-            if yb: out.append("2 DATE %s" % yb)
+            if yb: out.append("2 DATE %s%s" % ("ABT " if birth_approx(p) else "", yb))   # a bare year looks exact to the converter
             if p.get("birthPlace"): out.append("2 PLAC %s" % p["birthPlace"])
         yd = p.get("died") if isinstance(p.get("died"), int) else None
         before = (p.get("diedText") or "").lower().startswith("before")
         if yd or p.get("deathPlace") or before:
             out.append("1 DEAT")
-            if yd: out.append("2 DATE %s" % yd)
+            if yd: out.append("2 DATE %s%s" % ("ABT " if death_approx(p) else "", yd))
             if p.get("deathPlace"): out.append("2 PLAC %s" % p["deathPlace"])
         elif p.get("burialPlace"):
-            out += ["1 BURI", "2 PLAC %s" % p["burialPlace"]]
+            out += ["1 BURI", "2 PLAC %s" % p["burialPlace"]]                    # the converter never reads a burial place as a place of death
         for e in p.get("events") or []:
             if e.get("what") in ("lived", "arrival") and e.get("place"):
-                out += ["1 RESI"] + (["2 DATE %s" % e["year"]] if e.get("year") else []) + ["2 PLAC %s" % e["place"]]
+                out += ["1 RESI"] + (["2 DATE %s%s" % ("ABT " if approx(e.get("date")) else "", e["year"])] if e.get("year") else []) + ["2 PLAC %s" % e["place"]]
         if p["id"] in fam_of_child: out.append("1 FAMC %s" % fam_of_child[p["id"]])
         for fx in fam_of_spouse.get(p["id"], []): out.append("1 FAMS %s" % fx)
     for (h, w), fx in fams.items():
@@ -190,6 +254,7 @@ def build(a):
     people = [p for p in allp if p.get("living") is False]          # living people are never looked at
     held = len(allp) - len(people) - sum(1 for p in allp if p.get("living") is True)
     assert held == 0, "people.json carries a person who is neither living nor not living"
+    check_tables(people)
     ged = os.path.join(OUT, "people.ged"); write_ged(people, ged)
     slugs = {p["id"].strip("@"): p["slug"] for p in people}
     io.open(os.path.join(OUT, "slugs.json"), "w", encoding="utf-8").write(json.dumps(slugs, ensure_ascii=False))
@@ -225,18 +290,17 @@ def build(a):
         p["page"] = "/people/%s/" % slugs[p["id"]] if p["id"] in slugs else None
         if p["page"] is None: p.pop("page")
         s = src.get(p["id"]) or {}
-        if est_text(s.get("bornText")): p["bye"] = True
+        # `bye` / `dya` / `dye`, `dp`, `dpu` and `dpt` are the converter's, from the dates and places write_ged gave it: nothing here changes them
         # `src` is built from `people` (living is False only), and the converter has already dropped anyone it would not draw, so a living person never reaches here.
         if s.get("living") is False:
-            if FULLDATE.match(s.get("bornText") or ""): p["bd"] = s["bornText"]
-            if FULLDATE.match(s.get("diedText") or ""): p["dd"] = s["diedText"]
+            if FULLDATE.match(s.get("bornText") or "") and not birth_approx(s): p["bd"] = s["bornText"]
+            if FULLDATE.match(s.get("diedText") or "") and not death_approx(s): p["dd"] = s["diedText"]
             # CORRECTIONS COUNT (cx): how many register readings the person page says disagree with the tree ("N readings", the block under «A register contradicts what is
             # written above»). people.json `corrections` is that list, so the number cannot drift from the page. A count only, never the text. Absent when 0; never for a living person.
             if s.get("corrections"): p["cx"] = len(s["corrections"])
     t["lines"] = [{"sur": label[k], "host": HOST} for k in order] + [{"sur": "Other", "host": HOST}]
     t["meta"].update({"rowLabel": "Family line", "lineLabel": "Family line"})
     drop_conflicts(t, tree)
-    keep_death_place(t, people)
     add_routes(t, people)
     extras = canvas_extras(t, allp, people, slugs)
     io.open(tree, "w", encoding="utf-8").write(json.dumps(t, ensure_ascii=False, separators=(",", ":")))
@@ -257,7 +321,7 @@ def build(a):
 #       source. David's 15 Nov decision, unchanged: /roots/ is indexed and embeds tree.json, so a name that reached it would become searchable; the Tree Canvas reads this file from
 #       a local clone (scripts/fetch_corpus.py LIVING_FILES), never over the network. What the file buys is NON-INDEXABILITY, not secrecy: every name in it is already on that
 #       person's own page. A person the archive does not name anywhere (the held-out possible minors) is not in people.json and so is in neither.
-LIVING_BANNED = ("by", "dy", "bye", "dye", "bp", "dp", "route", "occ", "born", "died", "place", "birthPlace", "deathPlace", "srcs", "sources", "grade")
+LIVING_BANNED = ("by", "dy", "bye", "dya", "dye", "bp", "dp", "dpu", "dpt", "route", "occ", "born", "died", "place", "birthPlace", "deathPlace", "srcs", "sources", "grade")
 def canvas_extras(t, allp, people, slugs):
     drawn = {p["id"] for p in t["people"]}
     conflict = {c["id"] for c in jl(os.path.join(OUT, "tree.report.json")).get("conflicts", [])}
@@ -288,11 +352,12 @@ def canvas_extras(t, allp, people, slugs):
         bad = i in conflict                      # a death before the birth, or over 110 years after it: not one life, so no dates are carried
         by = None if bad else yr(p.get("born")); dy = None if bad else yr(p.get("died"))
         e = {"id": i, "name": ((p.get("given") or "") + " " + (p.get("surname") or "")).strip(), "href": "/people/%s/" % p["slug"],
-             "b": by, "place": p.get("birthPlace") or p.get("deathPlace") or None, "why": "year" if by is None else "place",
+             "b": by, "place": p.get("birthPlace") or None, "why": "year" if by is None else "place",          # `b` and `place` are of the BIRTH only
              "given": p.get("given") or "", "sur": p.get("surname") or "", "sex": sx.get(p.get("sex"), "u"), "by": by, "dy": dy,
              "father": f, "mother": m, "spouse": sp, "kids": kids}
-        if by is not None and est_text(p.get("bornText")): e["bye"] = True
-        if dy is not None and (est_text(p.get("diedText")) or (p.get("diedText") or "").lower().startswith(("before", "after"))): e["dye"] = True
+        if by is not None and birth_approx(p): e["bye"] = True
+        if dy is not None and after_only(p): e["dye"] = True
+        elif dy is not None and death_approx(p): e["dya"] = True
         und.append(e)
     t["undrawn"] = und
     ok_all = public | bid
@@ -339,18 +404,9 @@ def drop_conflicts(t, tree):
     if t.get("focus") in bad: t["focus"] = t["people"][0]["id"]
     print("conflicts: %d people whose death is before their birth are not one life (died before born, or over 110 years) and are not drawn" % len(bad))
 
-def keep_death_place(t, people):
-    """The converter takes a later residence as the place of death (a move). A death place the record states and the place map resolves is the place of death."""
-    by = {p["id"].strip("@"): p for p in people}
-    pm = jl(os.path.join(OUT, "place_map.json"))
-    n = 0
-    for p in t["people"]:
-        src = by.get(p["id"]); r = pm.get((src or {}).get("deathPlace") or "")
-        if r and r.get("lat") is not None and r.get("name") and r["name"] != p["dp"]: p["dp"] = r["name"]; n += 1
-    print("death places: %d put back to the recorded place of death" % n)
-
 def add_routes(t, people):
-    """A route of three or more places, where every stop between birth and death is a dated arrival or residence the archive records, in year order."""
+    """A route of three or more places, where every stop between birth and death is a dated arrival or residence the archive records, in year order. It ends at the place of
+    death only where one is drawn. A stop is [place, year, year is approximate, 1 = recorded there that year (a residence: «arrived by»; an arrival is the arrival itself)]."""
     by = {p["id"].strip("@"): p for p in people}
     pm = jl(os.path.join(OUT, "place_map.json"))
     ok = lambda k: pm.get(k) and pm[k].get("lat") is not None and pm[k].get("name")
@@ -363,9 +419,9 @@ def add_routes(t, people):
         mid.sort(key=lambda e: e["year"])
         stops = [[p["bp"], None, 0]]
         for e in mid:
-            nm = pm[e["place"]]["name"]
-            if nm != stops[-1][0]: stops.append([nm, int(e["year"]), 1 if re.search(r"before|after|about|circa|\bc\.", e.get("date") or "", re.I) else 0])   # 1 = the year is only an estimate
-        if p["dp"] != stops[-1][0]: stops.append([p["dp"], None, 0])
+            nm = pm[e["place"]]["name"]; c = 1 if approx(e.get("date")) else 0
+            if nm != stops[-1][0]: stops.append([nm, int(e["year"]), c, 1 if e["what"] == "lived" and not c else 0])
+        if p["dp"] and p["dp"] != stops[-1][0]: stops.append([p["dp"], None, 0, 0])
         if len({s[0] for s in stops}) < 3: continue
         if any(b[1] is not None and a[1] is not None and b[1] < a[1] for a, b in zip(stops, stops[1:])): continue
         p["route"] = stops; n += 1
