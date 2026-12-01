@@ -22,8 +22,11 @@ python3 tools/build-tree-page.py --check   # exit 1 if the page is older than th
 ```
 
 Needs the Record Atlas checkout (`RECORD_ATLAS`, default `~/Projects/Family Projects/Record Atlas`), read only, and `npm ci` in `site/` (it reads the kit's gazetteer, as
-`tools/build_era.py` does). The skill's scripts are vendored in `tools/tree-page/` (the family-tree-page skill, template 1.7.0), so CI and other sessions do not depend
-on `~/.claude`.
+`tools/build_era.py` does). The skill's scripts are vendored in `tools/tree-page/` (the family-tree-page skill 1.7.5), so CI and other sessions do not depend
+on `~/.claude`. One file carries local changes, to be kept when the skill is next brought over (three-way merge from the skill commit it came from, then parse every `<script>` of the
+built page and open it): `tree-views.template.html`, whose "Not drawn yet" list treats a name-and-family row (`NAMEONLY`: living, or no death recorded and possibly living) as a name
+and nothing more (no panel, never listed as anyone's relative; a link to their own page only if not living), words a missing year as "no year drawn", and links a dead person's panel
+to their page. It also skips the records link for a birthplace the map does not hold (1.7.5 throws there; not yet fixed in the skill).
 
 ## What is and is not on the page
 
@@ -33,7 +36,7 @@ on `~/.claude`.
   that not even a relative's dates can place). The page's own check fails the build on a living person's name.
 - **Full dates, `bd` and `dd` (added 16 November 2026).** Optional per-person strings in `tree.json`, for the DEAD people the page draws only (a living person is never read). The value is
   `people.json`'s own `bornText` / `diedText`, byte for byte, which is the string the person page prints after "Born" / "died": `"14 January 1838"` (`D Month YYYY`, English month name in full,
-  day not zero-padded). It is present only when the whole string is a bare full date: «c. 1830», «about 1772», «before 7 January 1834», a year alone, a month and year, and a date followed by
+  day not zero-padded). It is present only when the whole string is a bare full date whose year is not doubted: «c. 1830», «about 1772», «before 7 January 1834», a year alone, a month and year, and a date followed by
   a note in brackets («2 May 1867 (2 p.m., ...)») get no field; `by` / `dy` with `bye` / `dye` carry those. Regex: `^\d{1,2} <Month> \d{4}$`.
 - **Corrections count, `cx` (added 16 November 2026).** Optional integer >= 1 per person in `tree.json`: the number of register readings that disagree with the family tree's account, which is
   the "N readings" the person page prints (`people.json` `corrections`, so the two cannot differ). A count only, never what a correction says; absent when 0; never a living person. The Atlas
@@ -47,13 +50,19 @@ on `~/.claude`.
   `place-additions.json` (Nudgee, Lismore twice, Murwillumbah: each with its reason). Seven strings are refused on purpose (a country, a state, an island, or
   several places) and three have no answer (see `tree.report.json`, `places`). A person with no placed birth place is drawn at a relative's birth place, which the page
   says, or not drawn.
-- **Dates**: "c. 1809" is a birth the register or tree writes as circa/about, or one estimated from a parent, child or spouse; "1809-?" is a death not recorded. "before ..."
+- **Dates**: "c. 1809" is a birth that is not exact (above) or one estimated from a parent, child or spouse; "1809-?" is a year of death not recorded. "before ..."
   on a death is a death with no year; "after ..." and "alive at ..." are not deaths.
 - **Two lives that cannot be one** (died more than 110 years after birth) are not drawn and are listed in `tree.report.json` under `conflicts`.
-- **The death place is the place the record states.** The converter takes a later residence as the death place; `keep_death_place` puts the recorded one back. A person with
-  a burial place and no death place is placed at the burial place.
-- **A route** (three or more places) is carried whole only where every stop between birth and death is a dated arrival or residence in the archive: four people (Fremantle,
-  then Brisbane). A stop with no year is never guessed into the order.
+- **A place of death only where the record has one (1 December 2026, family-tree-page 1.7.5).** `dp` is the death event's place (`people.json` `deathPlace`) where the place map
+  resolves it. Never the birth place, a burial place or a residence. With none the person carries `dpu`, and `dpt` (the record's words) where the death event names a place the map
+  cannot show (a country, a state, an ambiguous or unplaced town). The register people's death places are written inside their `diedText` ("at Briatico"), not in `deathPlace`, so
+  the page draws none for them.
+- **An exact year only where the record has one.** `bye` / `dya` ("c.") mark a birth or death year that is approximate, doubted, bounded, one of two, from a christening, or
+  disputed by the archive's own correction (`BIRTH_YEAR_UNSURE`, `DEATH_YEAR_UNSURE` in `tools/build-tree-page.py`, each keyed to words the record must still hold; the build stops
+  if they change). `dye` ("?") is only for no recorded year of death, "before ..." included. The same reading marks the `undrawn` rows, whose `b` / `place` are of the birth only.
+  Nobody born after 1920 may lose `dye` without a decision: the Record Atlas Canvas reads it.
+- **A route** (three or more places) is the archive's dated arrivals and residences in year order, ending at the place of death only where one is drawn; otherwise it is the
+  converter's own (birth, one dated residence, death place if any). A stop with no year is never guessed into the order.
 - **Unrecorded sex.** 106 of the 448 people drawn have no sex recorded in the archive (170 men, 172 women). They are drawn as `u`: the page says parent, child, spouse,
   sibling, "uncle or aunt" for them, and no sex is inferred from a given name. The GEDCOM written from `people.json` carries a `SEX` line only where the archive has one.
 - **Everyone this archive publishes is on the Atlas Tree Canvas (17 November 2026; David: «split by evidence»).** The maps cannot draw a person with no year or no place, so the rest reach the
