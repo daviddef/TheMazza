@@ -97,7 +97,7 @@
     "check:familyribbon": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkfamilyribbon.py --families src/data/family-lines.json --direct src/data/direct-line.json --story src/data/story.json --dist ${ARCHIVE_OUT:-dist} --lines src/data/lines.json && python3 node_modules/@daviddef/archive-kit/kit/tools/checkfamilyribbon.py --selftest"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#203ff5cc7be57096d74460adfba982ae49e3afdb",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#a0c65073fafd5a857b2fedeafb34f6939ab7f53c",
     "astro": "^5.18.2"
   },
   "devDependencies": {
