@@ -35183,5 +35183,22 @@
     "Salvadore Nicotra"
    ]
   ]
+ },
+ {
+  "key": "src/antenati-scilla-morti-1850-tavola-donato-pasquale-dab5ae",
+  "status": "part",
+  "when": "2026-12-02",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile della restaurazione, Scilla, Morti 1850 (an_ua2002752, container LqArz9X, 83 images): the annual Tavola at image 78, and the acts of images 50 to 58, 61, 72 and 73",
+  "scope": "Row 4. The D block of the 1850 death index read at the image for the children of Domenico Donato and Nunziata Sofi; then the acts around the month the line seemed to give, read by the name line. Terms typed: Donato, Sofi. The 12 other containers of the Scilla death registers 1849 to 1860 were also fetched and banked in data/scilla-arks.tsv, and their indexes not yet read.",
+  "result": "A line in the 1850 index reads Donato Pasquale, of Scilla, parents written Candeloro and Sofi Nunziata, died on the 24th of the month given as ditto after a 19 August line, so probably 24 August 1850 and probably the first Pasquale, born 5 October 1849 to Domenico Donato and Nunziata Sofi (the father's name looks miswritten as his own father's). The act itself was not found: the names on acts 93 to 111 (late August to November) and 130 to 133 include no Donato, and the month of the line is not certain, so this is a lead and no death is claimed. The line above it, Donato Candeloro, parents Michelangelo and Angela d'Amico, 15 May, is another man and is not counted. This says nothing about the death indexes of 1849 and 1851 to 1860, which are not yet read, or about the acts not looked at.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua2002752/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua2002752/"
+  ],
+  "tags": [
+   "Donato",
+   "Sofi"
+  ]
  }
 ]
