@@ -65530,9 +65530,9 @@
   "living": false,
   "fromRegister": true,
   "born": 1849,
-  "died": null,
+  "died": 1850,
   "bornText": "5 October 1849",
-  "diedText": "",
+  "diedText": "August 1850, at Scilla (Morti 1850 atto 90; the day is not securely read)",
   "events": [
    {
     "what": "born",
@@ -65541,6 +65541,14 @@
     "year": 1849,
     "place": "Scilla",
     "text": "5 October 1849"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "August 1850, at Scilla (Morti 1850 atto 90; the day is not securely read)",
+    "year": 1850,
+    "place": "",
+    "text": "August 1850, at Scilla (Morti 1850 atto 90; the day is not securely read)"
    }
   ],
   "birthPlace": "Scilla",
@@ -65550,9 +65558,10 @@
   "sources": [],
   "registerSources": [
    "Scilla, Nati 1849 atto 186 (an_ua2002893, image 96)",
-   "annual index of 1849 (an_ua2002896, image 28)"
+   "annual index of 1849 (an_ua2002896, image 28)",
+   "Scilla, Morti 1850 atto 90 (an_ua2002752, image 49)"
   ],
-  "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI AND AN EARLIER PASQUALE THAN THE ONE OF 1860, TWO DIFFERENT PEOPLE WITH ONE NAME in one family: the name Pasquale (for the maternal grandfather Pasquale Sofi) was given in 1849 and again in 1860, which is the usual sign that the first child had died. The act: father Domenico Donato, 35, marinaro, who declared the birth; mother Nun?iata Sofi, 28 (the fourth letter is a looped z or d, so Nunziata), his lawful wife; witnesses a barber and a shoemaker named Martello or Maltella (the first surname doubtful). The index line read the mother as Sofi Lucia or Lunziata and the day as 3; both were misreadings of this hand. No death for him has been looked for, and his burial is not claimed.",
+  "registerNote": "A SON OF DOMENICO DONATO AND NUNZIATA SOFI AND AN EARLIER PASQUALE THAN THE ONE OF 1860, TWO DIFFERENT PEOPLE WITH ONE NAME in one family: the name Pasquale (for the maternal grandfather Pasquale Sofi) was given in 1849 and again in 1860, which is the usual sign that the first child had died. The act: father Domenico Donato, 35, marinaro, who declared the birth; mother Nun?iata Sofi, 28 (the fourth letter is a looped z or d, so Nunziata), his lawful wife; witnesses a barber and a shoemaker named Martello or Maltella (the first surname doubtful). The index line read the mother as Sofi Lucia or Lunziata and the day as 3; both were misreadings of this hand. UPDATE 7 DECEMBER 2026: A DEATH FOUND, MATCHED ON THREE POINTS AND ONE DISCORD. Scilla, Morti 1850 atto 90 (image 49, left page), read at the image: a Pasquale Donato, a child of Scilla, died in his parents' house in August 1850 (the month read; the day is cursive and is only consistent with the death index's 24th), the age a year or less, the parents written as Candeloro, marinaro, and Nunziata Sofi. The mother, the first name and the age agree with this child, born 5 October 1849 and so about ten months old; the father is written Candeloro where this archive has Domenico, so either the clerk wrote the wrong name or this is another Donato married to a woman of the same name, which is not settled. That a second Pasquale was named in 1860 fits the first having died. The declarants' names were not read.",
   "registerGen": "5",
   "photos": [],
   "parents": [
