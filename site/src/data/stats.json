@@ -1,15 +1,15 @@
 {
  "exported": 614,
- "people": 1134,
+ "people": 1138,
  "duplicates": 14,
  "unresolvedNames": 50,
  "livingRule": "80 or younger by year, no death or burial recorded",
  "living": 132,
  "heldOut": 25,
- "written": 1002,
- "withDeath": 241,
+ "written": 1006,
+ "withDeath": 245,
  "ageThreshold": 80,
- "deceased": 1002,
+ "deceased": 1006,
  "families": 212,
  "sources": 39,
  "components": [
@@ -32,6 +32,6 @@
  "surnames": 233,
  "crossings": 20,
  "burials": 20,
- "households": 513,
+ "households": 515,
  "nudgee": 13
 }

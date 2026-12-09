@@ -5217,6 +5217,23 @@
   "born": 1845
  },
  {
+  "name": "Candeloro Donato",
+  "head": "candeloro-donato-1847",
+  "headId": "@Rcandeloro-donato-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsanta-donato-3@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1880",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1847
+ },
+ {
   "name": "Giuseppe Arena",
   "head": "giuseppe-arena-1848",
   "headId": "@Rgiuseppe-arena-3@",
@@ -5239,6 +5256,23 @@
   ],
   "place": "Scilla",
   "born": 1848
+ },
+ {
+  "name": "Domenica Romano",
+  "head": "domenica-romano",
+  "headId": "@Rdomenica-romano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsanta-donato-3@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1880",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1853
  },
  {
   "name": "Giovanni Arena & Concetta Russo",
@@ -13728,6 +13762,20 @@
     "slug": "antonio-donato",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rgiacomo-donato@",
+    "name": "Giacomo Donato",
+    "slug": "giacomo-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsanta-donato-4@",
+    "name": "Santa Donato",
+    "slug": "santa-donato-1803",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -15002,6 +15050,13 @@
     "slug": "clemente-donato",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rfrancesco-donato@",
+    "name": "Francesco Donato",
+    "slug": "francesco-donato",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -15723,6 +15778,13 @@
     "id": "@Rclemente-donato@",
     "name": "Clemente Donato",
     "slug": "clemente-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfrancesco-donato@",
+    "name": "Francesco Donato",
+    "slug": "francesco-donato",
     "living": false,
     "via": "read"
    }
