@@ -13355,6 +13355,23 @@
   "born": null
  },
  {
+  "name": "Angela Zirilli",
+  "head": "angela-zirilli",
+  "headId": "@Rangela-zirilli@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rconcetta-romano@",
+    "name": "Concetta Romano",
+    "slug": "concetta-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Angelo Lo Faro",
   "head": "angelo-lo-faro",
   "headId": "@Rangelo-lo-faro@",
@@ -13554,6 +13571,23 @@
    }
   ],
   "place": "Zambrone",
+  "born": null
+ },
+ {
+  "name": "Annunziato Romano",
+  "head": "annunziato-romano",
+  "headId": "@Rannunziato-romano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rconcetta-romano@",
+    "name": "Concetta Romano",
+    "slug": "concetta-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {

@@ -1,9 +1,9 @@
 {
- "individuals": 1001,
+ "individuals": 1002,
  "kept": 757,
  "living": 218,
  "living_policy": "omit",
- "undated_dropped": 51,
+ "undated_dropped": 52,
  "birth_year_estimated": 325,
  "death_year_estimated": 536,
  "placed_from_relative": 53,
@@ -46,12 +46,12 @@
   }
  },
  "people_json": {
-  "in_file": 1133,
+  "in_file": 1134,
   "living_not_read": 132,
-  "not_living_read": 1001
+  "not_living_read": 1002
  },
  "canvas_extras": {
-  "undrawn_detailed": 22,
+  "undrawn_detailed": 23,
   "undrawn_without_dates_conflict": 8,
   "name_only_cards": 355,
   "living": 132,
