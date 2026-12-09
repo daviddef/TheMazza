@@ -35393,5 +35393,41 @@
    "Donato",
    "Sofi"
   ]
+ },
+ {
+  "key": "src/antenati-scilla-matrimoni-decennial-index-1866-1875-d-block-edbb7d",
+  "status": "done",
+  "when": "2026-12-09",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Matrimoni, indici decennali 1866-1875 (an_ua16601223, 14 images; the cover carries an archivist's note that the volume is water-damaged), image 6",
+  "scope": "Row 4. The D block of the ten-year index (one opening, left and right pages down to the E entries) read at the image for a Donato as groom or bride, to close the years 1866 to 1875 for a marriage of Santa (b. 1845), Maria or Rocco (b. 22 November 1852), children of Domenico Donato and Nunziata Sofi. Terms typed: Donato, Donati, Di Donato, Sofi.",
+  "result": "One Donato line only: Donato Candeloro with Romano Domenica, act 62 (1874), the marriage already read (11 December 1874). No Donato bride, no Rocco, no Santa and no Maria. Near-names seen and not counted: D'Ascoli, D'Amico, De Giovanni, Defranco, Delorenzo, Demarco, Delia. This says nothing about a marriage of these children at another comune, about 1861 to 1865, or about the E to Z entries of the index.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Donato",
+   "Sofi",
+   "Romano",
+   "Domenica"
+  ]
+ },
+ {
+  "key": "src/antenati-scilla-matrimoni-indexes-1885-1887-donato-0e2a1b",
+  "status": "done",
+  "when": "2026-12-09",
+  "source": "Antenati, Archivio di Stato di Reggio Calabria, Stato civile italiano, Scilla, Matrimoni (series an_ua16594786), the annual index of 1885 (an_ua16595004, image 65), 1886 (an_ua16595006, images 51 and 52) and 1887 (an_ua16595008, images 40 and 41)",
+  "scope": "Row 4, looking for Rocco Donato (b. 22 November 1852), whose wife Concetta Romano died in 1926. 1887: the whole index, every page, read at the image. 1886: image 51 whole (the D to L entries) and the first third of image 52. 1885: the D block of image 65 only. Terms typed: Donato, Donati, Di Donato, Sofi.",
+  "result": "No Rocco Donato as groom, and no Donato bride, in any of the three. The only Donato in 1887 is Donato Michele with Sofi Maria, indexed under a number that reads 5; the act is number 56 (17 December 1887, image 29), Michele's marriage already recorded, so it was seen again and not counted as new. Near-names not counted: Defranco, Delorenzo, D'Amico, Di Biasi and a Sofi Annunziata (1886 act 48, a bride). This says nothing about the Rocco Donato who married Concetta Romano if that was at another comune or in 1888 or later, about the remainder of the 1886 and 1885 indexes, or about whether he is Domenico's son or the son of Michele Donato and Cosima Perina.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16595004/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16595004/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16595006/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua16595008/"
+  ],
+  "tags": [
+   "Donato",
+   "Romano",
+   "Sofi"
+  ]
  }
 ]
