@@ -45650,9 +45650,9 @@
   "living": false,
   "fromRegister": true,
   "born": 1847,
-  "died": null,
+  "died": 1926,
   "bornText": "c. 1847",
-  "diedText": "",
+  "diedText": "4 September 1926, at Manhattan, New York, aged 79 (index of New York City Municipal Deaths, certificate 22914)",
   "events": [
    {
     "what": "born",
@@ -45661,6 +45661,14 @@
     "year": 1847,
     "place": "Scilla",
     "text": "c. 1847"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "4 September 1926, at Manhattan, New York, aged 79 (index of New York City Municipal Deaths, certificate 22914)",
+    "year": 1926,
+    "place": "",
+    "text": "4 September 1926, at Manhattan, New York, aged 79 (index of New York City Municipal Deaths, certificate 22914)"
    }
   ],
   "birthPlace": "Scilla",
@@ -45671,7 +45679,7 @@
   "registerSources": [
    "Scilla, Matrimoni 1874, atto 62"
   ],
-  "registerNote": "MICHELE DONATO'S ELDER BROTHER, and named for the grandfather who has his own row above, and new to this archive. Married DOMENICA ROMANO, 21, a spinner, at Scilla on 11 December 1874. He was a sailor like his father, and unmarried before it. His existence is what the naming custom predicted: Domenico Donato was «figlio di Candeloro», so his first son should be a Candeloro, and here he is. UPDATE 10 DECEMBER 2026, ANOTHER CHILD: a son, Annunziato, born on 1 August 1881 (Scilla, Nati 1881, atto 180, an_ua16601246, image 64, read at the image): Candeloro Donato, thirty-six, a seaman living at Scilla, declared that that morning (the hour is not read) at Via Grotte his wife Domenica Romano, a spinner living with him, had borne a boy, and named him Annunziato. The witnesses were Giuseppe Santafemia and Natale Paladino. Two other Candeloro Donato acts of the same years name other wives and are not placed here: atto 30 of 1880 (Candeloro, thirty-five, wife «Russa? Rosa», a girl Angela born 1 February 1880 at via Acquagrande no. 53) and atto 270 of 1893 (Candeloro, forty, wife Anna Maria Bova, a boy Antonio born 1 May 1893, declared late on a court order).",
+  "registerNote": "MICHELE DONATO'S ELDER BROTHER, and named for the grandfather who has his own row above, and new to this archive. Married DOMENICA ROMANO, 21, a spinner, at Scilla on 11 December 1874. He was a sailor like his father, and unmarried before it. His existence is what the naming custom predicted: Domenico Donato was «figlio di Candeloro», so his first son should be a Candeloro, and here he is. UPDATE 10 DECEMBER 2026, ANOTHER CHILD: a son, Annunziato, born on 1 August 1881 (Scilla, Nati 1881, atto 180, an_ua16601246, image 64, read at the image): Candeloro Donato, thirty-six, a seaman living at Scilla, declared that that morning (the hour is not read) at Via Grotte his wife Domenica Romano, a spinner living with him, had borne a boy, and named him Annunziato. The witnesses were Giuseppe Santafemia and Natale Paladino. Two other Candeloro Donato acts of the same years name other wives and are not placed here: atto 30 of 1880 (Candeloro, thirty-five, wife «Russa? Rosa», a girl Angela born 1 February 1880 at via Acquagrande no. 53) and atto 270 of 1893 (Candeloro, forty, wife Anna Maria Bova, a boy Antonio born 1 May 1893, declared late on a court order). UPDATE 10 DECEMBER 2026, FROM FAMILYSEARCH (an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act): HE DIED IN NEW YORK. The index of New York City Municipal Deaths (record 2W1X-QFK) has Candiloro Donato, seventy-nine, dead at Manhattan on 4 September 1926 (certificate 22914), with father Domenico Donato and mother Anucenriata Sofi and a wife written Domenica Donato (taken from the image, which FamilySearch does not show). The parents and the age (born about 1847) agree with this man, so he left Scilla for New York at some time after 1899 (his youngest child is dated 1899 at Scilla in the indexes, and his daughter Maria died at Scilla in 1911). His children found in the New York and Reggio Calabria indexes are Maria (b. 1876), Domenico (b. about 1882), Giovanna (b. about 1885), Michele (b. 1 February 1895) and Grazia (b. about 1899), each on their own row; with Annunziato (b. 1881) and the Santa and Concetta who died young, that is eight children of the marriage of 1874. The father's name is written Candelaro, Cantaloro and Candelora in the New York marriage indexes.",
   "registerGen": "5",
   "photos": [],
   "parents": [
@@ -45709,6 +45717,41 @@
     "id": "@Rannunziato-donato@",
     "name": "Annunziato Donato",
     "slug": "annunziato-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-donato-4@",
+    "name": "Maria Donato",
+    "slug": "maria-donato-1876",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenico-donato-2@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-1882",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-donato@",
+    "name": "Giovanna Donato",
+    "slug": "giovanna-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmichele-donato-3@",
+    "name": "Michele Donato",
+    "slug": "michele-donato-1895",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgrazia-donato@",
+    "name": "Grazia Donato",
+    "slug": "grazia-donato",
     "living": false,
     "via": "read"
    }
@@ -46725,6 +46768,20 @@
     "id": "@Rmariangela-donato@",
     "name": "Mariangela Donato",
     "slug": "mariangela-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-donato@",
+    "name": "Giuseppe Donato",
+    "slug": "giuseppe-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvittoria-donato-2@",
+    "name": "Vittoria Donato",
+    "slug": "vittoria-donato-1838",
     "living": false,
     "via": "read"
    }
@@ -49767,6 +49824,41 @@
     "slug": "annunziato-donato",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rmaria-donato-4@",
+    "name": "Maria Donato",
+    "slug": "maria-donato-1876",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenico-donato-2@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-1882",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-donato@",
+    "name": "Giovanna Donato",
+    "slug": "giovanna-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmichele-donato-3@",
+    "name": "Michele Donato",
+    "slug": "michele-donato-1895",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgrazia-donato@",
+    "name": "Grazia Donato",
+    "slug": "grazia-donato",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -50502,6 +50594,66 @@
     "id": "@Rconcetta-romano@",
     "name": "Concetta Romano",
     "slug": "concetta-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rdomenico-donato-2@",
+  "slug": "domenico-donato-1882",
+  "name": "Domenico Donato",
+  "key": "Domenico Donato (b. about 1882, of Candeloro Donato and Domenica Romano)",
+  "given": "Domenico",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1882,
+  "died": null,
+  "bornText": "c. 1882",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1882",
+    "year": 1882,
+    "place": "Scilla",
+    "text": "c. 1882"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, New York, New York City Marriage Records, 1829-1938, record 24Z4-T2F (Domenik Donato and Caterina Paladino, 6 August 1910, Manhattan, certificate 17543)",
+   "an index reading, no image shown"
+  ],
+  "registerNote": "A SON OF CANDELORO DONATO AND DOMENICA ROMANO, found only in New York. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The index has Domenik Donato, twenty-eight, single, born in Italy, marrying Caterina Paladino (twenty-two, born in Italy, daughter of Giovanni Paladino and Domenica Famali) at Manhattan on 6 August 1910, with parents Candeloro Donato and Domenica Romano. His age fits the gap between Annunziato (1 August 1881) and Giovanna (about 1885) only roughly, and the New York ages are the couple's own statements, so his birth year is not relied on; the Nati of 1882 and 1883 are the place to look. TWO DIFFERENT PEOPLE from the tree's Domenico Donato (domenico-donato, domenico-donato-2, domenico-donato-1892). NOT IN THE FAMILY TREE.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
     "living": false,
     "via": "read"
    }
@@ -55034,6 +55186,66 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiovanna-donato@",
+  "slug": "giovanna-donato",
+  "name": "Giovanna Donato",
+  "key": "Giovanna Donato (b. about 1885, of Candeloro Donato and Domenica Romano)",
+  "given": "Giovanna",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1885,
+  "died": null,
+  "bornText": "c. 1885",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1885",
+    "year": 1885,
+    "place": "Scilla",
+    "text": "c. 1885"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, New York, New York City Marriage Records, 1829-1938, records 24Z4-RMK and 24Z4-RMG (Guiseppe Polistina and Giovanna Donato, 20 August 1910, Manhattan, certificate 18131)",
+   "an index reading, no image shown"
+  ],
+  "registerNote": "A DAUGHTER OF CANDELORO DONATO AND DOMENICA ROMANO, married in New York two weeks after her brother Domenico. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The index has Guiseppe Polistina, twenty-five, single, born in Italy, son of Salvatore Polistina and Anna Pontillo, marrying Giovanna Donato, twenty-five, single, born in Italy, at Manhattan on 20 August 1910; her parents are written Cantaloro Donato and Domenica Romano. Pontillo is one of the Scilla names the archive follows, and a Giuseppe Polistina is also her sister Maria's husband, who is recorded at Scilla as the son of Camillo Antonio and Maria Pantillo: whether these are one man or two is not settled and nothing here assumes it. NOT IN THE FAMILY TREE.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiovanna-nicotra@",
   "slug": "giovanna-nicotra",
   "name": "Giovanna Nicotra",
@@ -57613,6 +57825,67 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiuseppe-donato@",
+  "slug": "giuseppe-donato",
+  "name": "Giuseppe Donato",
+  "key": "Giuseppe Donato (b. about 1836, d. 1911, of Carmine Donato and Annunziata Sofi)",
+  "given": "Giuseppe",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1836,
+  "died": 1911,
+  "bornText": "c. 1836",
+  "diedText": "4 December 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q53N; act number 140 on that page)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1836",
+    "year": 1836,
+    "place": "Scilla",
+    "text": "c. 1836"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "4 December 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q53N; act number 140 on that page)",
+    "year": 1911,
+    "place": "",
+    "text": "4 December 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q53N; act number 140 on that page)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, Italia, Reggio Calabria, Stato Civile (Archivio di Stato), 1784-1943, record QKB1-Q53N (Giuseppe Donato, death 4 December 1911, Scilla)",
+   "the act is on Antenati (Scilla, Morti 1911) and was not opened"
+  ],
+  "registerNote": "A SON OF CARMINE DONATO AND ANNUNZIATA SOFI, the brother of the Mariangela who died in 1907 (her row). Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The index gives his age as seventy-five, so born about 1836, and names his parents Carmine Donato and Annunziata Sofi: the couple who married at Scilla in November 1827. Mariangela's age at her death in 1907 also reads about seventy-one, so the two were born within a few years of each other and the ages are not relied on. NOT IN THE FAMILY TREE.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcarmine-donato@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiuseppe-mazza@",
   "slug": "giuseppe-mazza",
   "name": "Giuseppe Mazza",
@@ -59074,6 +59347,66 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgrazia-donato@",
+  "slug": "grazia-donato",
+  "name": "Grazia Donato",
+  "key": "Grazia Donato (b. about 1899, of Candeloro Donato and Domenica Romano)",
+  "given": "Grazia",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1899,
+  "died": null,
+  "bornText": "c. 1899",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1899",
+    "year": 1899,
+    "place": "Scilla",
+    "text": "c. 1899"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, New York, New York City Marriage Records, 1829-1938, record 24Q2-DXZ (Antonio Andreacchi and Giazia Donato, 1 March 1917, New York City, certificate 11737)",
+   "an index reading, no image shown"
+  ],
+  "registerNote": "THE YOUNGEST CHILD FOUND OF CANDELORO DONATO AND DOMENICA ROMANO, married in New York at eighteen. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The index writes her Giazia Donato, single, born at Seilla, Italy, about 1899, marrying Antonio Andreacchi (twenty-four, single, born at Sembario, Italy, son of Salvatore and Camilla Coda) on 1 March 1917; her father is written Candelora and her mother Domenica Romano. Domenica was about forty-six in 1899 if she was twenty-one in 1874, so this is her last child, and the Nati of 1899 should hold the act. NOT IN THE FAMILY TREE.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -61839,6 +62172,74 @@
     "id": "@Rmarta-paladino@",
     "name": "Marta Paladino",
     "slug": "marta-paladino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-donato-4@",
+  "slug": "maria-donato-1876",
+  "name": "Maria Donato",
+  "key": "Maria Donato (b. 1876, d. 1911, wife of Giuseppe Polistina, of Candeloro Donato and Domenica Romano)",
+  "given": "Maria",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1876,
+  "died": 1911,
+  "bornText": "1876",
+  "diedText": "3 April 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q5F6; the act number is not shown on that page)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "1876",
+    "year": 1876,
+    "place": "Scilla",
+    "text": "1876"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "3 April 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q5F6; the act number is not shown on that page)",
+    "year": 1911,
+    "place": "",
+    "text": "3 April 1911, at Scilla (index of the Reggio Calabria civil registration, record QKB1-Q5F6; the act number is not shown on that page)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, Italia, Reggio Calabria, Stato Civile (Archivio di Stato), 1784-1943, index records QKB1-Q5F6 and QKB1-Q5N3 (Maria Donato, death 3 April 1911, Scilla) and XWTG-YLJ8 (Giuseppe Poristina, born 1874 at Scilla, with a wife Maria Donato)",
+   "the act itself is on Antenati (Scilla, Morti 1911) and was not opened"
+  ],
+  "registerNote": "THE ELDEST CHILD FOUND OF CANDELORO DONATO AND DOMENICA ROMANO, married at Scilla in December 1874, and a granddaughter of Domenico Donato and Nunziata Sofi. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The death index names her parents as Candeloro Donato and Domenica Romano and her husband as Giuseppe Polistina; a second index entry names Giuseppe Poristina (born 1874 at Scilla, son of Camillo Antonio and Maria Pantillo) with the wife Maria Donato. This joins a Donato to the Polistina and Polistena families of Scilla, which the archive follows. Her sister Giovanna married a different Giuseppe Polistina, a son of Salvatore Polistina and Anna Pontillo, at New York in 1910 (see her row); the two husbands are not assumed to be one man. TWO DIFFERENT PEOPLE from the tree's Maria Donato (maria-donato, b. 1888, d. 1891; maria-donato-1823; maria-donato-1887). NOT IN THE FAMILY TREE. To do: open the Scilla Morti 1911 act, which names her age, her husband and the informants.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
     "living": false,
     "via": "read"
    }
@@ -64988,6 +65389,75 @@
     "id": "@Rrosa-russo@",
     "name": "Rosa Russo",
     "slug": "rosa-russo",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmichele-donato-3@",
+  "slug": "michele-donato-1895",
+  "name": "Michele Donato",
+  "key": "Michele Donato (b. 1895, d. 1932, of Candeloro Donato and Domenica Romano)",
+  "given": "Michele",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1895,
+  "died": 1932,
+  "bornText": "1 February 1895",
+  "diedText": "20 February 1932, at Brooklyn, New York, buried 23 February (index of New York City Municipal Deaths, record 2WKW-Z86)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "1 February 1895",
+    "year": 1895,
+    "place": "Scilla",
+    "text": "1 February 1895"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "20 February 1932, at Brooklyn, New York, buried 23 February (index of New York City Municipal Deaths, record 2WKW-Z86)",
+    "year": 1932,
+    "place": "",
+    "text": "20 February 1932, at Brooklyn, New York, buried 23 February (index of New York City Municipal Deaths, record 2WKW-Z86)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "candy store-keeper (his death record)",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, New York, New York City Marriage Records, 1829-1938, record 24W9-WMF (Michele Donato and Carmela Brunetti, 12 September 1920, Manhattan, certificate 27175)",
+   "FamilySearch, New York, New York City Municipal Deaths, 1795-1949, record 2WKW-Z86 (Micheal Donato, died 20 February 1932, Brooklyn)",
+   "an index reading, no image shown"
+  ],
+  "registerNote": "A SON OF CANDELORO DONATO AND DOMENICA ROMANO, born at Scilla and dead in Brooklyn at thirty-six. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. The marriage index has Michele Donato, twenty-five, single, born at Scilla, son of Candelaro Donato and Domenica Romans, marrying Carmela Brunetti (twenty, born in New York City, daughter of Domenico and Margherita Santa Lucia) at Manhattan on 12 September 1920. The death index has Micheal Donato, married, a candy store-keeper, born in Italy in 1895, dead at Brooklyn on 20 February 1932, with father Candiloro Donato, mother Domenica Romano and a wife Carmela Donato. A 1917-18 draft registration index gives his birth as 1 February 1895 at Scilla. His widow Carmela and any children are not followed here. TWO DIFFERENT PEOPLE from the tree's Michele Donato (michele-donato, b. 1855, d. 1936; michele-donato-1900; michele-donato-1814; michele-donato-1864). NOT IN THE FAMILY TREE.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
     "living": false,
     "via": "read"
    }
@@ -76885,6 +77355,67 @@
     "id": "@Rconcetta-pappalardo@",
     "name": "Concetta Pappalardo",
     "slug": "concetta-pappalardo",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rvittoria-donato-2@",
+  "slug": "vittoria-donato-1838",
+  "name": "Vittoria Donato",
+  "key": "Vittoria Donato (b. about 1838, d. 1918, of Carmine Donato and Annunziata Sofi)",
+  "given": "Vittoria",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1838,
+  "died": 1918,
+  "bornText": "c. 1838",
+  "diedText": "10 February 1918, at Scilla (index of the Reggio Calabria civil registration, record QKB1-QKBC)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1838",
+    "year": 1838,
+    "place": "Scilla",
+    "text": "c. 1838"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "10 February 1918, at Scilla (index of the Reggio Calabria civil registration, record QKB1-QKBC)",
+    "year": 1918,
+    "place": "",
+    "text": "10 February 1918, at Scilla (index of the Reggio Calabria civil registration, record QKB1-QKBC)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, Italia, Reggio Calabria, Stato Civile (Archivio di Stato), 1784-1943, record QKB1-QKBC (Vittoria Donato, death 10 February 1918, Scilla)",
+   "the act is on Antenati (Scilla, Morti 1918) and was not opened"
+  ],
+  "registerNote": "A DAUGHTER OF CARMINE DONATO AND ANNUNZIATA SOFI, dead at about eighty in 1918, the last of that family found at Scilla. Source standard: an index reading, not an image: FamilySearch shows no image for the New York records, and the Scilla index entries were not opened at the act. TWO DIFFERENT PEOPLE from the tree's Vittoria Donato (vittoria-donato, b. 1818, a daughter of Candeloro Donato and Marta Paladino). NOT IN THE FAMILY TREE.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcarmine-donato@",
+    "name": "Carmine Donato",
+    "slug": "carmine-donato",
     "living": false,
     "via": "read"
    }

@@ -1,11 +1,11 @@
 {
- "individuals": 1016,
- "kept": 774,
+ "individuals": 1023,
+ "kept": 781,
  "living": 216,
  "living_policy": "omit",
  "undated_dropped": 49,
  "birth_year_estimated": 328,
- "death_year_estimated": 539,
+ "death_year_estimated": 541,
  "placed_from_relative": 55,
  "dropped_unplaced": 13,
  "unresolved_places": {
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1148,
+  "in_file": 1155,
   "living_not_read": 132,
-  "not_living_read": 1016
+  "not_living_read": 1023
  },
  "canvas_extras": {
   "undrawn_detailed": 22,
@@ -59,7 +59,7 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 492,
+  "people_coloured_by_a_catalogued_family": 499,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -107,14 +107,14 @@
     "people": 79
    },
    {
+    "name": "Donato",
+    "from_catalogue": true,
+    "people": 57
+   },
+   {
     "name": "Arena",
     "from_catalogue": true,
     "people": 53
-   },
-   {
-    "name": "Donato",
-    "from_catalogue": true,
-    "people": 50
    },
    {
     "name": "Prostamo",
