@@ -23601,12 +23601,12 @@
   "records": [
    {
     "kind": "documented addition",
-    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1817 atto 129); Matrimoni 1844 atto 20; Nati 1855 atto 163",
+    "what": "Scilla, Matrimoni processetti 1842-1845, fascicolo 20 (Nati 1816 atto 207; Nati 1817 atto 129); Matrimoni 1844 atto 20; Nati 1855 atto 163; Morti 1897 atto 44 (an_ua16601209, image 13, right page, bottom; the 1897 index, image 65, lists him as Donato Domenico fu Candeloro 44)",
     "href": "/corrections"
    }
   ],
   "corrections": [
-   "MICHELE DONATO'S FATHER, and a great-great-grandfather of the two children. A sailor, like the Arena men. HE IS IN THE FAMILY TREE as Michele's father and nothing more -- no dates, no trade, no parents. This archive claimed for a time that he was absent; that was wrong. What is new is everything else about him: born in December 1816, MARINARO, and son of CANDELORO DONATO and his wife PALADINO, who are absent from the tree. UPDATE 18 NOVEMBER 2026, A CONFLICT BETWEEN TWO COPIES OF ONE ACT: the register itself (Scilla Nati 1816 atto 207, an_ua2002801, image 108, right page, re-zoomed by the session) reads «è comparso DOMENICO Donato d'anni trentatre, Marinaro» as the declarant, the child a boy born at eleven o'clock the same day and named Domenico, and the mother SANTA Paladino, thirty, his lawful wife; the day word was left unsettled at that reading (see the update of 29 November). The copy in the 1844 marriage bundle, as this row was first written, gave the father as CANDELORO. The act is a faded, ink-blotted page and the declarant's name may be the clerk's slip for the child's own name; Candeloro is the father in the acts of 1818 and 1823 and in the 1844 papers, so the line to Candeloro is KEPT, but the 1816 act alone does not support it and must not be quoted as naming him. UPDATE 29 NOVEMBER 2026, THE DAY AND THE MOTHER: act 207 and its 1844 copy were enlarged again. Both write a day ending «-sette», read as SEVENTEEN, and say the boy was born that same day at eleven o'clock; the note of the baptism in the margin of the register, partly lost to ink, ends «-tto» and may be the 18th. Both write the mother SANTA Paladino, thirty; in the 1844 copy the name is broken over a line, «San-ta», which is where the withdrawn reading «Mar-ta» came from."
+   "MICHELE DONATO'S FATHER, and a great-great-grandfather of the two children. A sailor, like the Arena men. HE IS IN THE FAMILY TREE as Michele's father and nothing more -- no dates, no trade, no parents. This archive claimed for a time that he was absent; that was wrong. What is new is everything else about him: born in December 1816, MARINARO, and son of CANDELORO DONATO and his wife PALADINO, who are absent from the tree. UPDATE 18 NOVEMBER 2026, A CONFLICT BETWEEN TWO COPIES OF ONE ACT: the register itself (Scilla Nati 1816 atto 207, an_ua2002801, image 108, right page, re-zoomed by the session) reads «è comparso DOMENICO Donato d'anni trentatre, Marinaro» as the declarant, the child a boy born at eleven o'clock the same day and named Domenico, and the mother SANTA Paladino, thirty, his lawful wife; the day word was left unsettled at that reading (see the update of 29 November). The copy in the 1844 marriage bundle, as this row was first written, gave the father as CANDELORO. The act is a faded, ink-blotted page and the declarant's name may be the clerk's slip for the child's own name; Candeloro is the father in the acts of 1818 and 1823 and in the 1844 papers, so the line to Candeloro is KEPT, but the 1816 act alone does not support it and must not be quoted as naming him. UPDATE 29 NOVEMBER 2026, THE DAY AND THE MOTHER: act 207 and its 1844 copy were enlarged again. Both write a day ending «-sette», read as SEVENTEEN, and say the boy was born that same day at eleven o'clock; the note of the baptism in the margin of the register, partly lost to ink, ends «-tto» and may be the 18th. Both write the mother SANTA Paladino, thirty; in the 1844 copy the name is broken over a line, «San-ta», which is where the withdrawn reading «Mar-ta» came from. UPDATE 10 DECEMBER 2026, HIS DEATH ACT IS FOUND: Scilla, Morti 1897, atto 44 (an_ua16601209, image 13), read at the image. «Donato Domenico», of years «ottantuno» as the act is read (his birth act of 1816 makes him eighty; the clerk was a year out, or the word is not what it seems), a fisherman (pescatore), born at Scilla, son of the late Candeloro, a fisherman, and the late Santa Paladino, a spinner (the act writes SANTA, as his birth act does), and «marito di Sofi Annunziata», so his wife was alive at his death: she died on 8 June 1901. He died on 20 March 1897 at via Grotte. Declared by Antonio Sorace and Antonio Campolla (both about 55 and gravediggers, as read); the witnesses were Raffaele Perina (67) and Santo Perina (37), both fishermen. All four are illiterate and signed nothing, as the act says."
   ],
   "onSpine": true,
   "ancGen": 6
@@ -45577,6 +45577,13 @@
     "slug": "santa-donato-1880",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rconcetta-donato@",
+    "name": "Concetta Donato",
+    "slug": "concetta-donato-1891",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -45659,6 +45666,13 @@
     "slug": "santa-donato-1803",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rcandida-donato@",
+    "name": "Candida Donato",
+    "slug": "candida-donato",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -45715,6 +45729,67 @@
     "id": "@Rpasqualina-idone@",
     "name": "Pasqualina Idone",
     "slug": "pasqualina-idone",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rcandida-donato@",
+  "slug": "candida-donato",
+  "name": "Candida Donato",
+  "key": "Candida Donato (d. 1890, widow of Vita Domenico, of Candeloro Donato and Giovanna Vita)",
+  "given": "Candida",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1814,
+  "died": 1890,
+  "bornText": "c. 1814",
+  "diedText": "22 January 1890, at 10.50 a.m., Scilla (Morti 1890, atto 12, made the same day at 11.30)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1814",
+    "year": 1814,
+    "place": "Scilla",
+    "text": "c. 1814"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "22 January 1890, at 10.50 a.m., Scilla (Morti 1890, atto 12, made the same day at 11.30)",
+    "year": 1890,
+    "place": "",
+    "text": "22 January 1890, at 10.50 a.m., Scilla (Morti 1890, atto 12, made the same day at 11.30)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "filatrice (spinner)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Morti 1890 (an_ua16601202), atto 12, image 4, right page, bottom, read at the image",
+   "the 1890 index (image 62) lists her as Donato Candida fu Candelaro 12"
+  ],
+  "registerNote": "A DAUGHTER OF THE CANDELORO DONATO AND GIOVANNA VITA, a sister of Carmine, Giacomo, Antonio and the Santa who died in 1881. She is the Candida who married Domenico Vita on 15 September 1834 (the marriage is noted in Carmine's row): the act calls her «vedova di Vita Domenico» and writes both her parents as dead (the father a marinaro; the mother's surname is written with a flourish that reads Vita or Vitillo). Declared by Antonio Caroleo and Giovanni Sgarlata, as read; the witnesses were Gaetano Briganti and Vincenzo Repetto, as read. Not a child of Domenico Donato and Nunziata Sofi. NOT IN THE FAMILY TREE.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-3@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1827",
     "living": false,
     "via": "read"
    }
@@ -46399,9 +46474,9 @@
   "living": false,
   "fromRegister": true,
   "born": 1805,
-  "died": null,
+  "died": 1889,
   "bornText": "c. 1805",
-  "diedText": "",
+  "diedText": "12 July 1889, at 2.30 p.m., at via Acquagrande, Scilla (Morti 1889, atto 112, made on the 13th at 8.15 a.m.)",
   "events": [
    {
     "what": "born",
@@ -46410,6 +46485,14 @@
     "year": 1805,
     "place": "Scilla",
     "text": "c. 1805"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "12 July 1889, at 2.30 p.m., at via Acquagrande, Scilla (Morti 1889, atto 112, made on the 13th at 8.15 a.m.)",
+    "year": 1889,
+    "place": "",
+    "text": "12 July 1889, at 2.30 p.m., at via Acquagrande, Scilla (Morti 1889, atto 112, made on the 13th at 8.15 a.m.)"
    }
   ],
   "birthPlace": "Scilla",
@@ -46418,9 +46501,11 @@
   "trade": "marinaro (sailor)",
   "sources": [],
   "registerSources": [
-   "Scilla, Matrimoni 1827, atto 22 (an_ua2002542, images 25-26, read at the image)"
+   "Scilla, Matrimoni 1827, atto 22 (an_ua2002542, images 25-26, read at the image)",
+   "Morti 1889 atto 112 (an_ua16601201, image 29, right page, bottom",
+   "the 1889 index, image 57, lists him as Donato Carmine fu Candeloro 112)"
   ],
-  "registerNote": "A DONATO WHO IS NOT MICHELE'S LINE, so far as anything shows: son of the LATE Candeloro Donato and Giovanna Vita, whereas Michele Donato's grandfather Candeloro (b. c. 1783, wife Marta Paladino) was alive in 1844-45. Married Nunziata Sofi (26, born at Scilla, daughter of the late Domenico Sofi and Angela Longordo) on 30 November 1827; the celebration witnesses were D. Rocco Chilinge? and Gennaro Sofi. His sister Candida (daughter of the late Candeloro Donato and Giovanna Vita) married Domenico Vita on 15 September 1834 (Matrimoni 1834 atto 28, not read here). Not in the family tree.",
+  "registerNote": "A DONATO WHO IS NOT MICHELE'S LINE, so far as anything shows: son of the LATE Candeloro Donato and Giovanna Vita, whereas Michele Donato's grandfather Candeloro (b. c. 1783, wife Marta Paladino) was alive in 1844-45. Married Nunziata Sofi (26, born at Scilla, daughter of the late Domenico Sofi and Angela Longordo) on 30 November 1827; the celebration witnesses were D. Rocco Chilinge? and Gennaro Sofi. His sister Candida (daughter of the late Candeloro Donato and Giovanna Vita) married Domenico Vita on 15 September 1834 (Matrimoni 1834 atto 28, not read here). UPDATE 10 DECEMBER 2026, HIS DEATH ACT IS FOUND: Scilla, Morti 1889, atto 112 (an_ua16601201, image 29), read at the image. «Donato Carmine», of years «ottanta circa» (about eighty, which puts his birth near 1809, against the twenty-two of his marriage promise in 1827), born at Scilla, son of the late Candeloro, a marinaro, and the late Giovanna Vita, a spinner, and «VEDOVO di Sofi Annunziata»: so the Annunziata Sofi he married in 1827 had died before July 1889 (her death is not yet found). He died on 12 July 1889 at via Acquagrande. The first witness was Raffaele Perina, a fisherman, who also witnessed Domenico Donato's death in 1897. Not in the family tree.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -47525,6 +47610,74 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rconcetta-donato@",
+  "slug": "concetta-donato-1891",
+  "name": "Concetta Donato",
+  "key": "Concetta Donato (b. c. 1891, d. 1892, of Candeloro Donato and Domenica Romano)",
+  "given": "Concetta",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1891,
+  "died": 1892,
+  "bornText": "c. January 1891",
+  "diedText": "5 September 1892, at 2.30 p.m., Scilla (Morti 1892, atto 221, made on the 6th at 8.15 a.m.)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. January 1891",
+    "year": 1891,
+    "place": "Scilla",
+    "text": "c. January 1891"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "5 September 1892, at 2.30 p.m., Scilla (Morti 1892, atto 221, made on the 6th at 8.15 a.m.)",
+    "year": 1892,
+    "place": "",
+    "text": "5 September 1892, at 2.30 p.m., Scilla (Morti 1892, atto 221, made on the 6th at 8.15 a.m.)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Morti 1892 (an_ua16601204), atto 221, image 57, left page, top, read at the image",
+   "the 1892 index (image 84) lists her as Donato Concetta di Candeloro 221"
+  ],
+  "registerNote": "A GRANDDAUGHTER OF DOMENICO DONATO AND NUNZIATA SOFI, and the second child of Candeloro and Domenica Romano to die young: the Santa of 1887 was about seven. The act names her father Candeloro, a fisherman (pescatore), and her mother Domenica Romano, a spinner, both living. TWO DIFFERENT PEOPLE from the tree's Concetta Donato (concetta-donato, b. 1902): this Concetta died ten years before that one was born. Declared by Giovanni Caroleo and Filippo Orena? (about 30), as read. NOT IN THE FAMILY TREE.",
+  "registerGen": "4",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rcandeloro-donato-2@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica-romano@",
+    "name": "Domenica Romano",
+    "slug": "domenica-romano",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -49366,6 +49519,13 @@
     "id": "@Rsanta-donato-3@",
     "name": "Santa Donato",
     "slug": "santa-donato-1880",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rconcetta-donato@",
+    "name": "Concetta Donato",
+    "slug": "concetta-donato-1891",
     "living": false,
     "via": "read"
    }
@@ -71980,9 +72140,9 @@
   "living": false,
   "fromRegister": true,
   "born": 1895,
-  "died": null,
+  "died": 1895,
   "bornText": "16 March 1895",
-  "diedText": "",
+  "diedText": "23 September 1895, at 6.15 a.m., at via Grotte, Scilla (Morti 1895, atto 147, made the same day at 9.30; the day word reads ventitre)",
   "events": [
    {
     "what": "born",
@@ -71991,6 +72151,14 @@
     "year": 1895,
     "place": "Scilla",
     "text": "16 March 1895"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "23 September 1895, at 6.15 a.m., at via Grotte, Scilla (Morti 1895, atto 147, made the same day at 9.30; the day word reads ventitre)",
+    "year": 1895,
+    "place": "",
+    "text": "23 September 1895, at 6.15 a.m., at via Grotte, Scilla (Morti 1895, atto 147, made the same day at 9.30; the day word reads ventitre)"
    }
   ],
   "birthPlace": "Scilla",
@@ -72000,9 +72168,11 @@
   "sources": [],
   "registerSources": [
    "Scilla, Nati 1895 atto 70 (an_ua16601260, image 25)",
-   "the year has no annual index and the act was found by reading the act headings of acts 1 to 84"
+   "the year has no annual index and the act was found by reading the act headings of acts 1 to 84",
+   "Morti 1895 atto 147 (an_ua16601207, image 39, right page, top",
+   "the 1895 index, image 59, lists her as Donato Santa di Michele 147)"
   ],
-  "registerNote": "A DAUGHTER OF MICHELE DONATO AND MARIA SOFI, THE FIRST SANTA, AND TWO DIFFERENT PEOPLE with her sister of 1900 who has the same name: the name was given again in March 1900, which is the usual sign that this child had died, and she must have died before then (her death is not in the registers read, and nobody has looked for it). Michele declared her, a pescatore; the witnesses were Raffaele Perina? (65, pescatore) and a man written Sofi Nunzio or Remigio (50, pescatore), who bears the mother's surname and may be a relative. NOT IN THE FAMILY TREE.",
+  "registerNote": "A DAUGHTER OF MICHELE DONATO AND MARIA SOFI, THE FIRST SANTA, AND TWO DIFFERENT PEOPLE with her sister of 1900 who has the same name: the name was given again in March 1900, which is the usual sign that this child had died, and she did die before then: her death act is Scilla, Morti 1895, atto 147 (found 10 December 2026), «Donato Santa», of «mesi sei circa», daughter of Michele, a fisherman, and Maria Sofi, a spinner, so the second Santa of March 1900 took the name of a daughter who had died. Michele declared her, a pescatore; the witnesses were Raffaele Perina? (65, pescatore) and a man written Sofi Nunzio or Remigio (50, pescatore), who bears the mother's surname and may be a relative. NOT IN THE FAMILY TREE.",
   "registerGen": "4",
   "photos": [],
   "parents": [
@@ -72143,6 +72313,59 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsanta-donato-5@",
+  "slug": "santa-donato-1851",
+  "name": "Santa Donato",
+  "key": "Santa Donato (d. 1895, wife of Briganti Giuseppe, of Antonio Donato and Angela Defranco)",
+  "given": "Santa",
+  "surname": "Donato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1851,
+  "died": 1895,
+  "bornText": "c. 1851",
+  "diedText": "16 May 1895, at 7.30 p.m., Scilla (Morti 1895, atto 79, made the same day at 10.50 a.m.)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1851",
+    "year": 1851,
+    "place": "Scilla",
+    "text": "c. 1851"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "16 May 1895, at 7.30 p.m., Scilla (Morti 1895, atto 79, made the same day at 10.50 a.m.)",
+    "year": 1895,
+    "place": "",
+    "text": "16 May 1895, at 7.30 p.m., Scilla (Morti 1895, atto 79, made the same day at 10.50 a.m.)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "filatrice (spinner)",
+  "sources": [],
+  "registerSources": [
+   "Scilla, Morti 1895 (an_ua16601207), atto 79, image 22, right page, top, read at the image",
+   "the 1895 index (image 59) lists her as Donato Santa fu Antonio 79"
+  ],
+  "registerNote": "A DAUGHTER OF A DIFFERENT DONATO FAMILY: the act names her father, the late Antonio, a marinaro, and her mother Angela Defranco, a spinner, and calls her the wife of Giuseppe Briganti. The mother's name is the Angela De Franco who is named as the mother of the groom in Matrimoni 1877 atto 43 (Candeloro Donato x Anna Maria Bova, son of Antonino Donato), a family this archive has already recorded as not Michele Donato's, so she is probably that groom's sister; that is not proven. TWO DIFFERENT PEOPLE from the tree's Santa Donato of 1845 (santa-donato-1845, daughter of Domenico Donato and Nunziata Sofi) and from the other Santa Donato of the tree: this Santa's father is not Domenico. Witnesses Ferdinando Nestro (62) and Michelangelo Sofi (63), fishermen, as read. NOT IN THE FAMILY TREE.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
