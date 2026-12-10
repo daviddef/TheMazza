@@ -2639,6 +2639,13 @@
     "slug": "carmela-donato",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rmariangela-donato@",
+    "name": "Mariangela Donato",
+    "slug": "mariangela-donato",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -5235,6 +5242,13 @@
     "slug": "concetta-donato-1891",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rannunziato-donato@",
+    "name": "Annunziato Donato",
+    "slug": "annunziato-donato",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Scilla",
@@ -5265,6 +5279,44 @@
   "born": 1848
  },
  {
+  "name": "Rocco Donato",
+  "head": "rocco-donato-1852",
+  "headId": "@Rrocco-donato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcandeloro-donato-4@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1889",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rangela-donato@",
+    "name": "Angela Donato",
+    "slug": "angela-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-donato-3@",
+    "name": "Maria Donato",
+    "slug": "maria-donato-1887",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenico-donato@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-1892",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1852
+ },
+ {
   "name": "Domenica Romano",
   "head": "domenica-romano",
   "headId": "@Rdomenica-romano@",
@@ -5281,6 +5333,13 @@
     "id": "@Rconcetta-donato@",
     "name": "Concetta Donato",
     "slug": "concetta-donato-1891",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rannunziato-donato@",
+    "name": "Annunziato Donato",
+    "slug": "annunziato-donato",
     "living": false,
     "via": "read"
    }
@@ -5667,6 +5726,23 @@
    }
   ],
   "place": "Piedimonte Etneo",
+  "born": 1860
+ },
+ {
+  "name": "Pasquale Donato",
+  "head": "pasquale-donato",
+  "headId": "@Rpasquale-donato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rlorenzo-donato@",
+    "name": "Lorenzo Donato",
+    "slug": "lorenzo-donato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": 1860
  },
  {
@@ -13916,6 +13992,44 @@
    }
   ],
   "place": "Linguaglossa",
+  "born": null
+ },
+ {
+  "name": "Concetta Romano",
+  "head": "concetta-romano",
+  "headId": "@Rconcetta-romano@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rcandeloro-donato-4@",
+    "name": "Candeloro Donato",
+    "slug": "candeloro-donato-1889",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rangela-donato@",
+    "name": "Angela Donato",
+    "slug": "angela-donato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-donato-3@",
+    "name": "Maria Donato",
+    "slug": "maria-donato-1887",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenico-donato@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-1892",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
   "born": null
  },
  {

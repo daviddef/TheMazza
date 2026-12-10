@@ -1,12 +1,12 @@
 {
- "individuals": 1009,
- "kept": 764,
- "living": 218,
+ "individuals": 1016,
+ "kept": 774,
+ "living": 216,
  "living_policy": "omit",
- "undated_dropped": 52,
- "birth_year_estimated": 325,
- "death_year_estimated": 534,
- "placed_from_relative": 53,
+ "undated_dropped": 49,
+ "birth_year_estimated": 328,
+ "death_year_estimated": 539,
+ "placed_from_relative": 55,
  "dropped_unplaced": 13,
  "unresolved_places": {
   "Italy": 7,
@@ -46,20 +46,20 @@
   }
  },
  "people_json": {
-  "in_file": 1141,
+  "in_file": 1148,
   "living_not_read": 132,
-  "not_living_read": 1009
+  "not_living_read": 1016
  },
  "canvas_extras": {
-  "undrawn_detailed": 23,
+  "undrawn_detailed": 22,
   "undrawn_without_dates_conflict": 8,
-  "name_only_cards": 355,
+  "name_only_cards": 353,
   "living": 132,
-  "no_death_recent_or_undated": 223,
+  "no_death_recent_or_undated": 221,
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 485,
+  "people_coloured_by_a_catalogued_family": 492,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -114,7 +114,7 @@
    {
     "name": "Donato",
     "from_catalogue": true,
-    "people": 43
+    "people": 50
    },
    {
     "name": "Prostamo",
