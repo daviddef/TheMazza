@@ -1,6 +1,6 @@
 {
- "individuals": 1023,
- "kept": 781,
+ "individuals": 1024,
+ "kept": 782,
  "living": 216,
  "living_policy": "omit",
  "undated_dropped": 49,
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1155,
+  "in_file": 1156,
   "living_not_read": 132,
-  "not_living_read": 1023
+  "not_living_read": 1024
  },
  "canvas_extras": {
   "undrawn_detailed": 22,
@@ -59,7 +59,7 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 499,
+  "people_coloured_by_a_catalogued_family": 500,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -129,7 +129,7 @@
    {
     "name": "Polistena",
     "from_catalogue": true,
-    "people": 33
+    "people": 34
    }
   ]
  }

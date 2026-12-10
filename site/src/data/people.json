@@ -73495,6 +73495,67 @@
   "ancGen": null
  },
  {
+  "id": "@Rsanta-polistena@",
+  "slug": "santa-polistena-1853",
+  "name": "Santa Polistena",
+  "key": "Santa Polistena (b. 1853, d. 1926, wife of Rocco Catalano, of Raffaele Polistena and Teresa Donato)",
+  "given": "Santa",
+  "surname": "Polistena",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1853,
+  "died": 1926,
+  "bornText": "1853",
+  "diedText": "12 July 1926, at Reggio di Calabria (index of the Reggio Calabria civil registration, record Q2HZ-L3VS)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "1853",
+    "year": 1853,
+    "place": "Scilla",
+    "text": "1853"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "12 July 1926, at Reggio di Calabria (index of the Reggio Calabria civil registration, record Q2HZ-L3VS)",
+    "year": 1926,
+    "place": "",
+    "text": "12 July 1926, at Reggio di Calabria (index of the Reggio Calabria civil registration, record Q2HZ-L3VS)"
+   }
+  ],
+  "birthPlace": "Scilla",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "FamilySearch, Italia, Reggio Calabria, Stato Civile (Archivio di Stato), 1784-1943, index record Q2HZ-L3VS (Santa Polistena, death 12 July 1926, Reggio di Calabria)",
+   "an index reading, the act itself (on Antenati) was not opened"
+  ],
+  "registerNote": "A DAUGHTER OF TERESA DONATO (b. 1824) AND RAFFAELE POLISTENA, and so a granddaughter of Candeloro Donato and a niece of Domenico Donato. Source standard: an index reading, not an image. The death index names her parents Raffaele and Teresa Donato and her husband Rocco Catalano, and gives her birth as 1853 at Scilla; Teresa was twenty-eight or so then, and the Nati of 1863 already shows her as Raffaele Polistina's wife. A search of the same index by those parents found no other child. TWO DIFFERENT PEOPLE from the tree's two Santa Polistena (santa-polistena, b. 1920, d. 2008, and santa-polistena-2, the daughter of Antonio Polistena and Giovanna Pontillo): neither is this woman. NOT IN THE FAMILY TREE. To do: open the Reggio Calabria Morti 1926 act, which names her age, her husband and the informant.",
+  "registerGen": "5",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rteresa-donato@",
+    "name": "Teresa Donato",
+    "slug": "teresa-donato-1824",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsanta-romano@",
   "slug": "santa-romano",
   "name": "Santa Romano",
@@ -75594,7 +75655,7 @@
   "key": "Teresa Donato (b. 1824)",
   "given": "Teresa",
   "surname": "Donato",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": 1824,
@@ -75648,7 +75709,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rsanta-polistena@",
+    "name": "Santa Polistena",
+    "slug": "santa-polistena-1853",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],

@@ -3553,6 +3553,23 @@
   "born": 1824
  },
  {
+  "name": "Teresa Donato",
+  "head": "teresa-donato-1824",
+  "headId": "@Rteresa-donato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsanta-polistena@",
+    "name": "Santa Polistena",
+    "slug": "santa-polistena-1853",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1824
+ },
+ {
   "name": "Giovanna Ventrice & Domenico Prostamo",
   "head": "giovanna-ventrice",
   "headId": "@I218@",
