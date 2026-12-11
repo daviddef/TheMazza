@@ -6000,6 +6000,23 @@
   "born": 1866
  },
  {
+  "name": "Giuseppe Donato",
+  "head": "giuseppe-donato-1868",
+  "headId": "@Rgiuseppe-donato-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rdomenico-donato-4@",
+    "name": "Domenico Donato",
+    "slug": "domenico-donato-1898",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Scilla",
+  "born": 1868
+ },
+ {
   "name": "Salvatore Mazza & Maria Nicotra",
   "head": "salvatore-mazza",
   "headId": "@I4@",
