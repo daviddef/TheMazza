@@ -1,6 +1,6 @@
 {
- "individuals": 1032,
- "kept": 790,
+ "individuals": 1034,
+ "kept": 792,
  "living": 216,
  "living_policy": "omit",
  "undated_dropped": 49,
@@ -46,9 +46,9 @@
   }
  },
  "people_json": {
-  "in_file": 1164,
+  "in_file": 1166,
   "living_not_read": 132,
-  "not_living_read": 1032
+  "not_living_read": 1034
  },
  "canvas_extras": {
   "undrawn_detailed": 22,
@@ -59,7 +59,7 @@
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 508,
+  "people_coloured_by_a_catalogued_family": 510,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -109,7 +109,7 @@
    {
     "name": "Donato",
     "from_catalogue": true,
-    "people": 65
+    "people": 67
    },
    {
     "name": "Arena",
