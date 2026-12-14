@@ -36052,5 +36052,55 @@
     "Giuseppa Patane"
    ]
   ]
+ },
+ {
+  "key": "src/antenati-macchia-nati-tavola-1840-1847-trovato-index-sweep-e56e37",
+  "status": "part",
+  "when": "2026-12-14",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Macchia (Giarre), Nati 1840 to 1847, the printed alphabetical Tavola at the back of each volume, the T names",
+  "scope": "A Trovato birth in Macchia before 1848, looking for children of Antonino Trovato and Giuseppa Patane older than Maria (b. 1852). The T names of each year's Tavola were read, term Trovato (the Atlas catalogue lists only Trovato for the family). 1840, 1841, 1843, 1845, 1846 and 1847 were read at the size of the hand; 1842 and 1844 at a smaller size, enough to read each surname but not to settle a doubtful one. Not read: the supplement volumes of these years if any, the Macchia baptism books, and the Nati of Giarre, Milo and San Giovanni for the same years.",
+  "result": "Nil in the Tavolas only: no Trovato among the T names of Macchia Nati 1840 to 1847 (the T names are Tomarchio, Torrisi, Tornabene, Tropea and the like). Reach: this says only that no Trovato child was registered at Macchia in those eight years; a couple living then at Milo, Giarre or San Giovanni, or a child baptised and never registered, would not appear here, so it does not show that Antonino and Giuseppa had no earlier child.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Trovato",
+   "Patane"
+  ]
+ },
+ {
+  "key": "src/antenati-macchia-nati-1850-supplement-acts-150-172-trovato-56f60c",
+  "status": "part",
+  "when": "2026-12-14",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Macchia (Giarre), Nati, Supplementi 1850 (container LqzqnKX, 23 images), images 2 to 22 read act by act",
+  "scope": "The supplement volume of 1850 for a Trovato child, in case a birth of November or December 1850 to Antonino Trovato and Giuseppa Patane sits here and not in the main volume. The right-hand page of each of images 2 to 22 (twenty-one acts, 26 November to 24 December 1850) was read at the head of the act for the father's name; image 23 is a blank form and image 1 the cover. The father's name was read at a size where the surname is legible, the mother's name only where it fell inside the crop.",
+  "result": "Nil for Trovato in this volume: the fathers named are Barbagallo, Lizzio, Cavallaro, Leonardi, Connavo, Torrisi (two), Nicotra, Pulvirenti, Russo (four), Fichera, Strano, Sorbello, Liciardello and a few others, none Trovato. Act 159 (10 December 1850, Milo, Giovanna, of Rosario Nicotra and Venera Morabito) is already in this archive (Macchia Nati 1850 atto 159). Reach: the supplement holds only the acts of the last four weeks of 1850, so this closes nothing for 1851 to 1853.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Trovato",
+   "Patane",
+   "Barbagallo",
+   "Cavallaro",
+   "Nicotra",
+   "Pulvirenti",
+   "Russo",
+   "Fichera",
+   "Sorbello",
+   "Morabito"
+  ]
+ },
+ {
+  "key": "src/familysearch-familysearch-record-index-giuseppa-patane-death-after-1878-8e78a7",
+  "status": "part",
+  "when": "2026-12-14",
+  "source": "FamilySearch, Italy, Catania, Civil Registration (Tribunale), 1866-1929 and the record index search (personas), queried from a signed-in browser",
+  "scope": "A death record of Giuseppa Patane (wife and widow of Antonino Trovato, living on 4 February 1878) after that date. The index was queried by given name Giuseppa, surname Patane (exact) with a death place of Milo, Giarre, Macchia, Mascali, Sant Alfio and Riposto in turn, the first 200 hits of each read for a spouse or relative named Trovato or Antonino, or a birth year between 1808 and 1824. The place filter did not narrow the results (Acireale and Catania records came back), so each query was a general Giuseppa Patane list and not a place search.",
+  "result": "No hit: no index entry among those read names a Trovato or an Antonino as spouse or relative of a Giuseppa Patane, and none gives a birth about 1816 at Dagala or Macchia. Reach: this is NOT a nil. The index holds 45 thousand Giuseppa Patane entries, the place filter did not work and only the first 200 of each query were read, so her death may be indexed and unseen, or filed under Patane misread. The route that would settle it is the death registers of Milo and Giarre from 1878, read by their annual indexes.",
+  "outcome": "part",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Patane",
+   "Trovato"
+  ]
  }
 ]
