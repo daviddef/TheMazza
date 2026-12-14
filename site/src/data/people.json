@@ -44857,9 +44857,9 @@
   "living": false,
   "fromRegister": true,
   "born": 1822,
-  "died": null,
+  "died": 1853,
   "bornText": "c. 1822",
-  "diedText": "before 4 February 1878",
+  "diedText": "17 May 1853",
   "events": [
    {
     "what": "born",
@@ -44872,10 +44872,10 @@
    {
     "what": "died",
     "tag": "DEAT",
-    "date": "",
-    "year": null,
+    "date": "17 May 1853",
+    "year": 1853,
     "place": "",
-    "text": "before 4 February 1878"
+    "text": "17 May 1853"
    }
   ],
   "birthPlace": "Giarre",
@@ -44885,9 +44885,10 @@
   "sources": [],
   "registerSources": [
    "Macchia, Nati 1852 atto 109, read in the original",
+   "Macchia, Morti 1853 atto 45, read in the original",
    "Milo, Matrimoni 1878 atto 2, read in the original"
   ],
-  "registerNote": "Domiciled at Dagalà in 1852. The Milo marriage act of 4 February 1878 calls him «the late», so he died before that day; no death act of his has been found. He is named in the act of his daughter's birth and of her marriage only.",
+  "registerNote": "BORN AT DAGALÀ, a quarter of Macchia, and the death act gives his parents as unknown («parenti ignoti»). Macchia, Morti 1853 atto 45 (image 25 of 53), read in the original on 14 December 2026: he died on 17 May 1853 at eight, in his house at Dagalà, a bracciale, HUSBAND OF GIUSEPPA PATANE; the declarants are two other men of Macchia and are not kin as far as the act says. His daughter Maria was ten months old. The Milo marriage act of 4 February 1878 calls him «the late», which this act explains. Found through the Tavola at the back of the Morti 1853 volume (row 45, the T names).",
   "registerGen": "—",
   "photos": [],
   "parents": [],
@@ -57294,7 +57295,7 @@
    "Macchia, Nati 1852 atto 109, read in the original",
    "Milo, Matrimoni 1878 atto 2, read in the original"
   ],
-  "registerNote": "Written PATANE in the Milo act of 1878 (Josepha), where she is living at her daughter's marriage on 4 February 1878; the Macchia act of 1852 writes her Giuseppa Patane. No death act of hers has been found.",
+  "registerNote": "Written PATANE in the Milo act of 1878 (Josepha), where she is living at her daughter's marriage on 4 February 1878; the Macchia act of 1852 writes her Giuseppa Patane. No death act of hers has been found. A WIDOW from 17 May 1853, when her husband Antonino Trovato died at Dagalà (Macchia, Morti 1853 atto 45, read in the original) with a daughter of ten months.",
   "registerGen": "—",
   "photos": [],
   "parents": [],
