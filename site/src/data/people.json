@@ -44847,6 +44847,67 @@
   "ancGen": null
  },
  {
+  "id": "@Rantonino-trovato@",
+  "slug": "antonino-trovato",
+  "name": "Antonino Trovato",
+  "key": "Antonino Trovato (bracciale of Dagalà, husband of Giuseppa Patane)",
+  "given": "Antonino",
+  "surname": "Trovato",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1822,
+  "died": null,
+  "bornText": "c. 1822",
+  "diedText": "before 4 February 1878",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1822",
+    "year": 1822,
+    "place": "Giarre",
+    "text": "c. 1822"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 4 February 1878"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "bracciale",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1852 atto 109, read in the original",
+   "Milo, Matrimoni 1878 atto 2, read in the original"
+  ],
+  "registerNote": "Domiciled at Dagalà in 1852. The Milo marriage act of 4 February 1878 calls him «the late», so he died before that day; no death act of his has been found. He is named in the act of his daughter's birth and of her marriage only.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rantonio-arena-2@",
   "slug": "antonio-arena-1902",
   "name": "Antonio Arena",
@@ -57201,6 +57262,59 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiuseppa-patane-2@",
+  "slug": "giuseppa-patane-1816",
+  "name": "Giuseppa Patane",
+  "key": "Giuseppa Patane (wife of Antonino Trovato)",
+  "given": "Giuseppa",
+  "surname": "Patane",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1816,
+  "died": null,
+  "bornText": "c. 1816",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1816",
+    "year": 1816,
+    "place": "Giarre",
+    "text": "c. 1816"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1852 atto 109, read in the original",
+   "Milo, Matrimoni 1878 atto 2, read in the original"
+  ],
+  "registerNote": "Written PATANE in the Milo act of 1878 (Josepha), where she is living at her daughter's marriage on 4 February 1878; the Macchia act of 1852 writes her Giuseppa Patane. No death act of hers has been found.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiuseppa-pulvirenti@",
   "slug": "giuseppa-pulvirenti",
   "name": "Giuseppa Pulvirenti",
@@ -64833,6 +64947,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rmaria-trovato@",
+  "slug": "maria-trovato",
+  "name": "Maria Trovato",
+  "key": "Maria Trovato (b. 1852, of Antonino Trovato and Giuseppa Patane)",
+  "given": "Maria",
+  "surname": "Trovato",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1852,
+  "died": null,
+  "bornText": "6 July 1852",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "6 July 1852",
+    "year": 1852,
+    "place": "Giarre",
+    "text": "6 July 1852"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1852 atto 109, read in the original"
+  ],
+  "registerNote": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. Found on 14 December 2026 in the alphabetical Tavola at the back of the Macchia Nati 1852 volume (row 109, the T names) and then read at the act itself. SHE IS MATCHED to the MARIA TROVATO who married Salvator Nicotra at Milo on 4 February 1878 (Milo, Matrimoni 1878 atto 2: daughter of the late Antonino Trovato and of the living Josepha Patane) on the names of BOTH PARENTS ALONE: the 1878 act gives no age and no birthplace, so this is not proved to be the bride rather than another daughter of the same couple. At the date of the act she would have been 25.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rantonino-trovato@",
+    "name": "Antonino Trovato",
+    "slug": "antonino-trovato",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-patane-2@",
+    "name": "Giuseppa Patane",
+    "slug": "giuseppa-patane-1816",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rmaria-vasti@",
   "slug": "maria-vasti",
   "name": "Maria Vasti",
@@ -71758,7 +71931,7 @@
   "registerSources": [
    "Macchia, Nati 1853 atto 162, read in the original"
   ],
-  "registerNote": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. UPDATE 2 DECEMBER 2026: Milo, Matrimoni 1878 atto 2 (4 February 1878), read in the original: SALVATOR NICOTRA, son of Philippus and Josepha Nicolosi, married MARIA TROVATO, daughter of the late Antonino Trovato and of the living Josepha Patane, both of Giarre and the quarter of Milo. The act gives no age, so this Salvadore is the groom on his parents' names alone. Children baptised at Milo and Macchia to Salvatore Nicotra and Maria Trovato: Filippo (3 September 1878), Rosa (12 February 1882), Alfio (July 1885), Vincenzo (7 March 1889), Maria Concetta (December 1893) and Antonino (5 February 1896).",
+  "registerNote": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. UPDATE 2 DECEMBER 2026: Milo, Matrimoni 1878 atto 2 (4 February 1878), read in the original: SALVATOR NICOTRA, son of Philippus and Josepha Nicolosi, married MARIA TROVATO, daughter of the late Antonino Trovato and of the living Josepha Patane, both of Giarre and the quarter of Milo. The act gives no age, so this Salvadore is the groom on his parents' names alone. Children baptised at Milo and Macchia to Salvatore Nicotra and Maria Trovato: Filippo (3 September 1878), Rosa (12 February 1882), Alfio (July 1885), Vincenzo (7 March 1889), Maria Concetta (December 1893) and Antonino (5 February 1896). UPDATE 14 DECEMBER 2026: his wife Maria Trovato is probably the girl born at Dagalà on 6 July 1852 to Antonino Trovato and Giuseppa Patane (Macchia, Nati 1852 atto 109, read in the original), matched on her parents' names alone.",
   "registerGen": "—",
   "photos": [],
   "parents": [

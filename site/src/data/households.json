@@ -3155,6 +3155,23 @@
   "born": 1814
  },
  {
+  "name": "Giuseppa Patane",
+  "head": "giuseppa-patane-1816",
+  "headId": "@Rgiuseppa-patane-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": 1816
+ },
+ {
   "name": "Domenico Ventrice",
   "head": "domenico-ventrice-1818",
   "headId": "@Rdomenico-ventrice-2@",
@@ -3416,6 +3433,23 @@
   ],
   "place": "Scilla, Reggio Calabria",
   "born": 1821
+ },
+ {
+  "name": "Antonino Trovato",
+  "head": "antonino-trovato",
+  "headId": "@Rantonino-trovato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": 1822
  },
  {
   "name": "Giovanni Patane",

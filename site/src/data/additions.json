@@ -3469,7 +3469,7 @@
   "inTree": "—",
   "place": "Giarre",
   "source": "Macchia, Nati 1853 atto 162, read in the original",
-  "note": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. UPDATE 2 DECEMBER 2026: Milo, Matrimoni 1878 atto 2 (4 February 1878), read in the original: SALVATOR NICOTRA, son of Philippus and Josepha Nicolosi, married MARIA TROVATO, daughter of the late Antonino Trovato and of the living Josepha Patane, both of Giarre and the quarter of Milo. The act gives no age, so this Salvadore is the groom on his parents' names alone. Children baptised at Milo and Macchia to Salvatore Nicotra and Maria Trovato: Filippo (3 September 1878), Rosa (12 February 1882), Alfio (July 1885), Vincenzo (7 March 1889), Maria Concetta (December 1893) and Antonino (5 February 1896)."
+  "note": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. UPDATE 2 DECEMBER 2026: Milo, Matrimoni 1878 atto 2 (4 February 1878), read in the original: SALVATOR NICOTRA, son of Philippus and Josepha Nicolosi, married MARIA TROVATO, daughter of the late Antonino Trovato and of the living Josepha Patane, both of Giarre and the quarter of Milo. The act gives no age, so this Salvadore is the groom on his parents' names alone. Children baptised at Milo and Macchia to Salvatore Nicotra and Maria Trovato: Filippo (3 September 1878), Rosa (12 February 1882), Alfio (July 1885), Vincenzo (7 March 1889), Maria Concetta (December 1893) and Antonino (5 February 1896). UPDATE 14 DECEMBER 2026: his wife Maria Trovato is probably the girl born at Dagalà on 6 July 1852 to Antonino Trovato and Giuseppa Patane (Macchia, Nati 1852 atto 109, read in the original), matched on her parents' names alone."
  },
  {
   "name": "Carmela Nicotra (b. 1857, of Filippo and Giuseppa Nicolosi)",
@@ -8706,5 +8706,47 @@
   "place": "Scilla",
   "source": "Scilla, Morti 1910 (an_ua16601221), atto 67, image 35, right page, read at the image on 11 December 2026; the 1910 annual index lists her as Donato Carmela di Giuseppe, 11 August, register page 67",
   "note": "A DAUGHTER OF GIUSEPPE DONATO AND ANNA PALADINO, NOT OF CANDELORO’S LINE. The act, made on 11 August 1910 at nine before the assessore delegato Pietro Macri: Giuseppe Gioffrè and Matteo Miglionico (a farmer) declared that at half past twelve the day before, at the Rione Monaca, died Carmela Donato, eight months old, born and living at Scilla, daughter of Giuseppe, a fisherman, and of Anna Paladino, a housewife, both living at Scilla; the witnesses were Rocco Papalia (a labourer) and Domenico De Franco (fifty-one, a farmer). The father is placed as the Giuseppe Donato who died at Scilla on 18 January 1912, the husband of Anna Paladino (Morti 1912, atto 6; see his row), by name, trade, town and the wife’s name, not by a document naming both generations. TWO DIFFERENT PEOPLE from the Carmela Donato (b. about 1846, of Carmine Donato and Annunziata Sofi) of Matrimoni 1875 atto 26. The mother has no row of her own. NOT IN THE FAMILY TREE."
+ },
+ {
+  "name": "Maria Trovato (b. 1852, of Antonino Trovato and Giuseppa Patane)",
+  "gen": "—",
+  "born": "6 July 1852",
+  "bornNote": "Macchia Nati 1852 atto 109, read in the original (image 118): a girl born at seven on 6 July 1852 in her parents' house at Dagalà; Antonino Trovato 30, bracciale; Giuseppa Patane 36, his wife, living with him; named Maria.",
+  "died": "—",
+  "trade": "—",
+  "father": "Antonino Trovato (bracciale of Dagalà, husband of Giuseppa Patane)",
+  "mother": "Giuseppa Patane (wife of Antonino Trovato)",
+  "inTree": "—",
+  "place": "Giarre",
+  "source": "Macchia, Nati 1852 atto 109, read in the original",
+  "note": "MACCHIA, a comune beside Giarre later absorbed into it; filed under Giarre because Macchia and Milo are not on the map. Found on 14 December 2026 in the alphabetical Tavola at the back of the Macchia Nati 1852 volume (row 109, the T names) and then read at the act itself. SHE IS MATCHED to the MARIA TROVATO who married Salvator Nicotra at Milo on 4 February 1878 (Milo, Matrimoni 1878 atto 2: daughter of the late Antonino Trovato and of the living Josepha Patane) on the names of BOTH PARENTS ALONE: the 1878 act gives no age and no birthplace, so this is not proved to be the bride rather than another daughter of the same couple. At the date of the act she would have been 25."
+ },
+ {
+  "name": "Antonino Trovato (bracciale of Dagalà, husband of Giuseppa Patane)",
+  "gen": "—",
+  "born": "c. 1822",
+  "bornNote": "From «anni trenta» in his daughter's birth act of 6 July 1852.",
+  "died": "before 4 February 1878",
+  "trade": "bracciale",
+  "father": "—",
+  "mother": "—",
+  "inTree": "—",
+  "place": "Giarre",
+  "source": "Macchia, Nati 1852 atto 109, read in the original; Milo, Matrimoni 1878 atto 2, read in the original",
+  "note": "Domiciled at Dagalà in 1852. The Milo marriage act of 4 February 1878 calls him «the late», so he died before that day; no death act of his has been found. He is named in the act of his daughter's birth and of her marriage only."
+ },
+ {
+  "name": "Giuseppa Patane (wife of Antonino Trovato)",
+  "gen": "—",
+  "born": "c. 1816",
+  "bornNote": "From «anni trentasei» in her daughter's birth act of 6 July 1852.",
+  "died": "—",
+  "trade": "—",
+  "father": "—",
+  "mother": "—",
+  "inTree": "—",
+  "place": "Giarre",
+  "source": "Macchia, Nati 1852 atto 109, read in the original; Milo, Matrimoni 1878 atto 2, read in the original",
+  "note": "Written PATANE in the Milo act of 1878 (Josepha), where she is living at her daughter's marriage on 4 February 1878; the Macchia act of 1852 writes her Giuseppa Patane. No death act of hers has been found."
  }
 ]
