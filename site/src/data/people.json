@@ -40291,18 +40291,18 @@
   "sex": "",
   "living": false,
   "fromRegister": true,
-  "born": null,
+  "born": 1886,
   "died": 1886,
-  "bornText": "",
+  "bornText": "17 July 1886",
   "diedText": "November 1886",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "",
-    "year": null,
+    "date": "17 July 1886",
+    "year": 1886,
     "place": "Giarre",
-    "text": ""
+    "text": "17 July 1886"
    },
    {
     "what": "died",
@@ -40319,9 +40319,9 @@
   "trade": "",
   "sources": [],
   "registerSources": [
-   "Macchia, Morti 1886 atto 88, read in the original"
+   "Macchia, Nati 1886 atto 143 and Morti 1886 atto 88, read in the original"
   ],
-  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the annual index of the Macchia Morti 1886 volume (Nicotra Alfio 88) and read at the act (image 26 of 34): Alfio Nicotra, aged «mesi quattro» as read, born at Macchia, son of Salvatore, a bracciale, and of Maria Trovato; he died at seven in the evening of the day before the act, at Fondo Macchia, in November 1886 (the day word is cramped, read as the sixth). Declarants Luigi Sorbello, a bracciale of fifty, and Alfio Patane, a possidente of thirty, not called kin. The parents are the Milo couple of 1878 on their names and the father's trade. The age and the July 1885 baptism do not agree as read.",
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the annual index of the Macchia Morti 1886 volume (Nicotra Alfio 88) and read at the act (image 26 of 34): Alfio Nicotra, aged «mesi quattro» as read, born at Macchia, son of Salvatore, a bracciale, and of Maria Trovato; he died at seven in the evening of the day before the act, at Fondo Macchia, in November 1886 (the day word is cramped, read as the sixth). Declarants Luigi Sorbello, a bracciale of fifty, and Alfio Patane, a possidente of thirty, not called kin. The parents are the Milo couple of 1878 on their names and the father's trade. His birth act (Nati 1886 atto 143) agrees with the four months of the death act; the Macchia baptism of July 1885 noted earlier from FamilySearch is most likely this baptism with the year misread, and was not re-read.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -52500,6 +52500,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rfilippo-nicotra-2@",
+  "slug": "filippo-nicotra-1878",
+  "name": "Filippo Nicotra",
+  "key": "Filippo Nicotra (b. 1878, of Salvadore Nicotra and Maria Trovato)",
+  "given": "Filippo",
+  "surname": "Nicotra",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1878,
+  "died": null,
+  "bornText": "3 September 1878",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "3 September 1878",
+    "year": 1878,
+    "place": "Giarre",
+    "text": "3 September 1878"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1878 atto 98, read in the original"
+  ],
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the Nati annual index of 1878 (Nicotra Filippo 98) and read at the act. The act is the civil record of the Filippo baptised at Milo on the same day (Milo baptism act 37, noted from FamilySearch). A marginal note on the act records that he married Venera Parisi at Macchia on 22 June 1922 (the act number of that marriage is not settled at the size read); she is not entered here.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-nicotra-9@",
+    "name": "Salvadore Nicotra",
+    "slug": "salvadore-nicotra-1853",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rfilippo-nicotra@",
   "slug": "filippo-nicotra",
   "name": "Filippo Nicotra",
@@ -62479,6 +62538,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rmaria-concetta-nicotra@",
+  "slug": "maria-concetta-nicotra",
+  "name": "Maria Concetta Nicotra",
+  "key": "Maria Concetta Nicotra (b. 1893, of Salvadore Nicotra and Maria Trovato)",
+  "given": "Maria",
+  "surname": "Nicotra",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1893,
+  "died": null,
+  "bornText": "8 December 1893",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "8 December 1893",
+    "year": 1893,
+    "place": "Giarre",
+    "text": "8 December 1893"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1893 atto 219, read in the original"
+  ],
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the Nati annual index of 1893 (Nicotra Maria Concetta 219) and read at the act. The Milo baptism of December 1893 (act 481) noted from FamilySearch is this child.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-nicotra-9@",
+    "name": "Salvadore Nicotra",
+    "slug": "salvadore-nicotra-1853",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rmaria-costa@",
   "slug": "maria-costa",
   "name": "Maria Costa",
@@ -65070,6 +65188,34 @@
     "id": "@Ralfio-nicotra-5@",
     "name": "Alfio Nicotra",
     "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfilippo-nicotra-2@",
+    "name": "Filippo Nicotra",
+    "slug": "filippo-nicotra-1878",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosa-nicotra-5@",
+    "name": "Rosa Nicotra",
+    "slug": "rosa-nicotra-1882",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-nicotra@",
+    "name": "Vincenzo Nicotra",
+    "slug": "vincenzo-nicotra",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-concetta-nicotra@",
+    "name": "Maria Concetta Nicotra",
+    "slug": "maria-concetta-nicotra",
     "living": false,
     "via": "read"
    }
@@ -69495,6 +69641,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rrosa-nicotra-5@",
+  "slug": "rosa-nicotra-1882",
+  "name": "Rosa Nicotra",
+  "key": "Rosa Nicotra (b. 1882, of Salvadore Nicotra and Maria Trovato)",
+  "given": "Rosa",
+  "surname": "Nicotra",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1882,
+  "died": null,
+  "bornText": "12 February 1882",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "12 February 1882",
+    "year": 1882,
+    "place": "Giarre",
+    "text": "12 February 1882"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1882 atto 32, read in the original"
+  ],
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the Nati annual index of 1882 (Nicotra Rosa 32) and read at the act. Not the other Rosa Nicotras of this archive.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-nicotra-9@",
+    "name": "Salvadore Nicotra",
+    "slug": "salvadore-nicotra-1853",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rrosa-nicotra@",
   "slug": "rosa-nicotra-1847",
   "name": "Rosa Nicotra",
@@ -72031,6 +72236,34 @@
     "id": "@Ralfio-nicotra-5@",
     "name": "Alfio Nicotra",
     "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfilippo-nicotra-2@",
+    "name": "Filippo Nicotra",
+    "slug": "filippo-nicotra-1878",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosa-nicotra-5@",
+    "name": "Rosa Nicotra",
+    "slug": "rosa-nicotra-1882",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvincenzo-nicotra@",
+    "name": "Vincenzo Nicotra",
+    "slug": "vincenzo-nicotra",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-concetta-nicotra@",
+    "name": "Maria Concetta Nicotra",
+    "slug": "maria-concetta-nicotra",
     "living": false,
     "via": "read"
    }
@@ -78255,6 +78488,65 @@
     "id": "@Rmaria-ragusa@",
     "name": "Maria Ragusa",
     "slug": "maria-ragusa",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rvincenzo-nicotra@",
+  "slug": "vincenzo-nicotra",
+  "name": "Vincenzo Nicotra",
+  "key": "Vincenzo Nicotra (b. 1889, of Salvadore Nicotra and Maria Trovato)",
+  "given": "Vincenzo",
+  "surname": "Nicotra",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1889,
+  "died": null,
+  "bornText": "7 March 1889",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "7 March 1889",
+    "year": 1889,
+    "place": "Giarre",
+    "text": "7 March 1889"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Nati 1889 atto 56, read in the original"
+  ],
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the Nati annual index of 1889 (Nicotra Vincenzo 56) and read at the act. The index line next to it, Nicolosi Rosa 50, is another family and was opened by mistake first.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-nicotra-9@",
+    "name": "Salvadore Nicotra",
+    "slug": "salvadore-nicotra-1853",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
     "living": false,
     "via": "read"
    }
