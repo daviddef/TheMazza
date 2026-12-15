@@ -36319,5 +36319,40 @@
    "Mazza",
    "Mazzitelli"
   ]
+ },
+ {
+  "key": "src/antenati-riposto-nati-1878-mazza-grazia-birth-act-184-a7dd4c",
+  "status": "done",
+  "when": "2026-12-15",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Riposto, Nati 1878 (an_ua83958, container Lap6QnA, 124 images): the Indice annuale on image 121 and the act, numero 184, at the foot of the right page of image 67",
+  "scope": "A Mazza child at Riposto, found in the M section of the annual birth index by a delegated reader and then re-read by the session in the index (image 121) and in the act (margin heading, the registration and birth lines, the parents' line and the witnesses). Terms typed: Mazza, Marza.",
+  "result": "Found: Nati 1878 atto 184, Grazia Mazza, a girl, born at Riposto in Via Garibaldi on the 23rd of July 1878 as read, in the afternoon, to Sebastiano Mazza, a sailor aged thirty-four as read, and his wife Sebastiana Arezzi (her father's name is not settled here); the act was made at the town hall on the 25th of July as read, on the declaration of the midwife Agata Vasta (read as such), aged fifty, with two sailors as witnesses. This is the daughter of the couple whose marriage is Riposto Matrimoni 1872 atto 34 (Sebastiano Mazza, son of Salvatore and, as read there, of Grazia Liguori): the parents' names agree in both acts, and she carries the name read there for the groom's mother. Nothing links the family to the Mazza household of Piedimonte, Linguaglossa and the coast that this archive follows, and no tree person is matched to it. Not read: the day of the registration is a reading of a faint word, and the margin notes of the act (a later marriage or death note) were not looked at.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua83958/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua83958/"
+  ],
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/antenati-riposto-nati-1866-1878-annual-index-m-section-mazza-marza-child-a37bee",
+  "status": "part",
+  "when": "2026-12-15",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Riposto, Nati 1866 to 1878 (an_ua83946 to an_ua83958; containers LydkAXV, 0M9dyvl, wbrKyBv, wjPZaV3, wO4dAEN, wQ8Dlo8, wO4dAjB, wjPZaBm, wbrKyXX, LqJdgKm, wXre4RO, LeGK92x, Lap6QnA): the Indice annuale at the back of each volume",
+  "scope": "A Mazza or Marza CHILD at Riposto, through the M section of each annual birth index (the child's surname, then 'di' the father, with the act number). Terms typed: Mazza, Marza (Marra and Massa are decided record by record, and none was seen). Read by two delegated readers (1866 to 1872 and 1873 to 1878), each reporting the whole M group; the session re-read the 1878 line that is a find. The index of each year was found: a printed form with letter headings in most years, loose pasted slips in 1867, 1868 and 1871, and a faint index in 1869 that was read after contrast was raised.",
+  "result": "One Mazza child in the thirteen indexes: Grazia, 1878 act 184 (see its own row). No Marza, Massa or Marra line in any year. Near-names seen and not counted: Marzullo, written Marzullo or Mazzullo or a form near it (1869 acts 104 to 106, 1871 act 54, and two lines of 1874 and 1876 with a father Filippo), Maugeri, Mauro, Marano, Maresca, Marino, Magnucci, Messina. Reach: this is not a nil. It is the M initial of the child's surname only, so a child indexed under a different spelling is not excluded; the index is by act number inside a letter and a few lines were low-confidence readings (1869 is faint); a Mazza MOTHER shows only in the act bodies, which were not opened; 1879 to 1893 are not read, because the portal began refusing archive pages after the 1878 container lookup and the later containers are not yet known.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua83946/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua83946/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua83958/"
+  ],
+  "tags": [
+   "Mazza"
+  ]
  }
 ]
