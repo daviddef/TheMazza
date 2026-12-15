@@ -40282,6 +40282,73 @@
   "ancGen": null
  },
  {
+  "id": "@Ralfio-nicotra-5@",
+  "slug": "alfio-nicotra-1886",
+  "name": "Alfio Nicotra",
+  "key": "Alfio Nicotra (d. 1886, of Salvadore Nicotra and Maria Trovato)",
+  "given": "Alfio",
+  "surname": "Nicotra",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1886,
+  "bornText": "",
+  "diedText": "November 1886",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Giarre",
+    "text": ""
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "November 1886",
+    "year": 1886,
+    "place": "",
+    "text": "November 1886"
+   }
+  ],
+  "birthPlace": "Giarre",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Macchia, Morti 1886 atto 88, read in the original"
+  ],
+  "registerNote": "MACCHIA, beside Giarre. Found on 15 December 2026 in the annual index of the Macchia Morti 1886 volume (Nicotra Alfio 88) and read at the act (image 26 of 34): Alfio Nicotra, aged «mesi quattro» as read, born at Macchia, son of Salvatore, a bracciale, and of Maria Trovato; he died at seven in the evening of the day before the act, at Fondo Macchia, in November 1886 (the day word is cramped, read as the sixth). Declarants Luigi Sorbello, a bracciale of fifty, and Alfio Patane, a possidente of thirty, not called kin. The parents are the Milo couple of 1878 on their names and the father's trade. The age and the July 1885 baptism do not agree as read.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvadore-nicotra-9@",
+    "name": "Salvadore Nicotra",
+    "slug": "salvadore-nicotra-1853",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-trovato@",
+    "name": "Maria Trovato",
+    "slug": "maria-trovato",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Ralfio-nicotra@",
   "slug": "alfio-nicotra",
   "name": "Alfio Nicotra",
@@ -64954,7 +65021,7 @@
   "key": "Maria Trovato (b. 1852, of Antonino Trovato and Giuseppa Patane)",
   "given": "Maria",
   "surname": "Trovato",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": 1852,
@@ -64998,7 +65065,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Ralfio-nicotra-5@",
+    "name": "Alfio Nicotra",
+    "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -71907,7 +71982,7 @@
   "key": "Salvadore Nicotra (b. 1853, of Filippo and Giuseppa Nicolosi)",
   "given": "Salvadore",
   "surname": "Nicotra",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": 1853,
@@ -71951,7 +72026,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Ralfio-nicotra-5@",
+    "name": "Alfio Nicotra",
+    "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],

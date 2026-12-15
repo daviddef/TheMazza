@@ -36117,5 +36117,56 @@
    "Patane",
    "Trovato"
   ]
+ },
+ {
+  "key": "src/antenati-macchia-morti-1886-alfio-nicotra-death-act-88-64452f",
+  "status": "done",
+  "when": "2026-12-15",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Macchia (Giarre), Morti 1886 (34 images, container LyR7Rge), the Indice annuale at image 33 and the act at image 26",
+  "scope": "A death of a child of Salvatore Nicotra and Maria Trovato (married at Milo on 4 February 1878), looked for through the N section of the annual death index of 1886. Name read by eye in the index: Nicotra. Index lines read at the size of the hand: Nicotra Pietro 51, Nicotra Marianna 59, Nicotra Angela 84, Nicotra Alfio 88. The act for 88 was then opened and read at the line: the name, the age, the father, the mother, the place of birth and the declarants. Only the 1886 index and this one act were read for this row.",
+  "result": "Found: Macchia Morti 1886 atto 88, Alfio Nicotra, aged mesi quattro as read, born at Macchia, son of Salvatore (a bracciale) and of Maria Trovato, died at seven in the evening of the day before the act, in a house at Fondo Macchia, in November 1886 (the day word is cramped, read as the sixth). Both parents are named and the father is a bracciale of Macchia, as in the 1878 marriage act, so this is a child of that couple on the parents' names. Declarants Luigi Sorbello, a bracciale of fifty, and Alfio Patane, a possidente of thirty, neither called kin in the act. The age does not sit with a Macchia baptism of an Alfio in July 1885 noted from FamilySearch (a child baptised then would be about sixteen months old, not four), so one reading is wrong or there were two children of that name; this row does not settle which. Reach: one index and one act; it says nothing about the other children.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Nicotra",
+   "Trovato",
+   "Sorbello",
+   "Patane"
+  ],
+  "for": [
+   [
+    "/people/alfio-nicotra-1886/",
+    "Alfio Nicotra"
+   ],
+   [
+    "/people/salvadore-nicotra-1853/",
+    "Salvadore Nicotra"
+   ],
+   [
+    "/people/maria-trovato/",
+    "Maria Trovato"
+   ]
+  ],
+  "ev": [
+   [
+    "/people/alfio-nicotra-1886/",
+    "Alfio Nicotra"
+   ]
+  ]
+ },
+ {
+  "key": "src/antenati-macchia-morti-1886-1893-annual-indexes-nicotra-patane-trovato-13e7e3",
+  "status": "part",
+  "when": "2026-12-15",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Macchia (Giarre), Morti 1886 to 1893 (containers LyR7Rge, LNDPD3p, 5vGdG4y, w6171Pe, wrz6z6j, 5Yovozv, 5xzvzMW, wXnznBG), the Indice annuale at the back of each volume, with the acts opened for 1886 atto 88 and 1891 atto 6",
+  "scope": "Salvatore Nicotra, Giuseppa Patane (living on 4 February 1878) and any Trovato woman, in the annual death indexes of Macchia, which include Milo. Terms looked for: Nicotra (the Atlas family also lists Lecota, which was met nowhere here), Patane (written Patane or Patane with an accent), Trovato. Read at the size of the hand: the N, P and T sections of every year 1886 to 1893. In 1888, 1889, 1891 and 1892 a black filming slip covers part of one page of the index (other letters), and in 1891 the two exposures of the index were read together; the N, P and T lines were visible in each year. Near-names not counted: Nicolosi Salvatore, Nicolosi Angelo, Nicolosi Antonia, Nicotra Giuseppe, Nicotra Pietro, Nicotra Concetta (1893 atto 54), Trovato Concetta, Trovato Rosaria, Trovato Giovanna, Trovato Leonardo, Trovato Rosa.",
+  "result": "Found in the index and opened: 1891 atto 6, Giuseppa Patane, aged settantasei as read, a pauper born at Macchia, daughter of the late Saverio and of the late Maria Patane, widow of Giuseppe Trovato (the husband's first name is the clerk's, written clearly as Giuseppe), died on 5 January 1891 at six in the evening in contrada Croce, of dropsy, registered on the 6th. She is NOT matched to the Giuseppa Patane who was the wife of Antonino Trovato: the husband's name differs, her parents are not known from the 1852 and 1853 acts, and no act says the two are one woman; she is left as a candidate only. In 1886 atto 88 the death of Alfio Nicotra, son of Salvatore and Maria Trovato, was found (see its own row). No Nicotra Salvatore death, no Maria Trovato death and no other Giuseppa Patane death in any year read. Reach: this is not a nil. The index covers only deaths registered at Macchia, a death at Giarre, Riposto or elsewhere would not be in it, the N and P sections of 1881 to 1885 are not read (masked), and the Macchia run after 1893 is not opened.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Nicotra",
+   "Patane",
+   "Trovato"
+  ]
  }
 ]

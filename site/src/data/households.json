@@ -5379,6 +5379,23 @@
   "born": 1848
  },
  {
+  "name": "Maria Trovato",
+  "head": "maria-trovato",
+  "headId": "@Rmaria-trovato@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ralfio-nicotra-5@",
+    "name": "Alfio Nicotra",
+    "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
+  "born": 1852
+ },
+ {
   "name": "Rocco Donato",
   "head": "rocco-donato-1852",
   "headId": "@Rrocco-donato@",
@@ -5494,6 +5511,23 @@
    }
   ],
   "place": "Scilla",
+  "born": 1853
+ },
+ {
+  "name": "Salvadore Nicotra",
+  "head": "salvadore-nicotra-1853",
+  "headId": "@Rsalvadore-nicotra-9@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ralfio-nicotra-5@",
+    "name": "Alfio Nicotra",
+    "slug": "alfio-nicotra-1886",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Giarre",
   "born": 1853
  },
  {
