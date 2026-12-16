@@ -36374,5 +36374,45 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/antenati-riposto-nati-1839-1842-1843-mazza-children-of-salvadore-mazza-and-grazia-ligresti-3f3f46",
+  "status": "done",
+  "when": "2026-12-17",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Riposto, Nati 1839 (an_ua73232, container 58RJ1ON, Tavola image 190, act on image 167), Nati 1842 (an_ua73236, container w99mVqW, Tavola image 149, act on image 13) and Nati 1843 (an_ua73238, container Lyd4eVl, Tavola image 149, act on image 102)",
+  "scope": "The birth acts of the Mazza children of the Riposto Mazza family, found through the M section of the annual Tavola of each year and then read in the act itself. Terms typed: Mazza, Marza (Marra and Massa decided record by record).",
+  "result": "Three Mazza children of one couple, Salvadore Mazza (a sailor, 30 as read in 1839) and Grazia, surname read Ligresti in the act bodies and Li Gresti or Li Presti in the Tavola (27 as read in 1839), living at Riposto. Sebastiano, born 23 November 1839 at 2 o'clock as read, atto 161, registered 25 November 1839 on the declaration of a midwife of about 53 whose name I read as Nicoletta Russo, who gave the child the name Sebastiano. Filippa, a girl, atto 11, registered in January 1842 (born on a day I read as 21 January, at 10 in the morning). Caterina, a girl, atto 97, born 27 July 1843 as read, the father written Salvadore Mazza in the act body (the Tavola line for it reads like Marra or Marza, so the spelling is unsettled between the two, and the act body is what I give). The 1872 marriage act of Sebastiano Mazza (atto 34) names a father Salvatore, deceased as read, and gives the groom's age as I read it trentadue, which fits a birth in November 1839 (32 on 15 October 1872); the mother there was read Grazia Liguori and is probably the same Ligresti. The father and mother, ages, the midwife's name are as read in cursive and not settled. So the Riposto groom of 1872 is very probably the boy of 1839, but no act yet joins them by name on both sides, and the 1878 age (34 as read in the birth of his daughter Grazia) does not fit 1839 (38) unless I misread it. Tied to no person in this tree: nothing here names a Piedimonte or Linguaglossa parent.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua73232/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua73232/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua73236/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua73238/"
+  ],
+  "tags": [
+   "Mazza",
+   "Russo"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/antenati-riposto-nati-1838-1852-annual-tavola-m-section-mazza-marza-child-535d27",
+  "status": "part",
+  "when": "2026-12-17",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Riposto, Nati 1838 to 1852 (an_ua73231 to an_ua73250 and the second copies of 1841, 1845 and 1851; containers LzE8ZBQ, 58RJ1ON, w99mVa6, w99mVyl, wQ8Wxd8, w99mVqW, Lyd4eVl, 0noGrg4, wQ8WVP9, LPRX17m, wQ8WVvl, 5KMXxZ6, w68q7aQ, LpA7VzM, 03PdMAY, 0JbN2kB, wE71avV, wbrBoqv): the annual Tavola at the back of each volume",
+  "scope": "A Mazza or Marza CHILD at Riposto, in the M section of each annual birth Tavola (child, patria, parents, birth date), looking for the birth of Sebastiano Mazza and for other children of his father Salvatore. Terms typed: Mazza, Marza (Marra and Massa decided record by record). Read by three delegated readers (1838 to 1843, 1844 to 1848, 1849 to 1852), each reporting the whole M group; the session read the three hits in the Tavola and in the acts. Every Tavola was at the end of its volume, grouped by initial in act order.",
+  "result": "Three Mazza lines in fifteen years: 1839 atto 161 (Sebastiano), 1842 atto 11 (Filippa), 1843 atto 97 (Caterina), all of one couple (see the row for those acts). None in 1838, 1840, 1841 (both copies, the first only to about June), 1844, 1845 (both copies, the second only a partial Tavola of about 40 acts), 1846, 1847, 1848, 1849, 1850, 1851 (both copies) or 1852; no Marza, Massa or Marra line (the 1843 line first read Marra by the reader is Mazza in the act). Near-names seen and not counted: Mazzara or Mascara (1849), Marzullo (1843, 1844, 1845 second copy, 1848, 1852), Mauro, Maugeri, Marano, Marino, Martini, Majorana, Mangano, Musumeci, Messina. One side note not followed: the 1847 act 12 (a Musumeci child) gives the mother as Mazza Giuseppa, read by the reader at zoom, not by me. Reach: this is not a nil. It is the M initial of the child's surname only (a child indexed under another letter is not excluded); the Tavola of 1841 and 1843 are faded or water damaged; 1836 and 1837 and 1853 onwards were not read; the other letters were not read.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua73231/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua73231/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua73250/"
+  ],
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
