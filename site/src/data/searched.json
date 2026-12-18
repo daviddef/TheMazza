@@ -36863,5 +36863,39 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/antenati-aci-trezza-morti-1847-atto-1-carmela-torrisi-widow-of-the-late-leonardo-mazza-daughter-of-the-late-salvatore-torrisi-and-anna-maria-musumeci-328ea6",
+  "status": "done",
+  "when": "2026-12-18",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Aci Trezza (a comune of its own 1830 to 1865), Morti 1847 (container w1xXn9z, act 1 on image 3 right page; the Tavola on image 26 left page)",
+  "scope": "The death of Carmela Torrisi, the wife of Leonardo Mazza of the third Aci Trezza Mazza household (the one not yet placed), found in the T group of the 1847 death Tavola by a reader of the whole death Tavolas 1838 to 1851 and then opened and read at the image by the session. Terms typed: Mazza, Marza, Torrisi, Torrino.",
+  "result": "Morti 1847 atto 1 (numero d'ordine uno): made on 31 January 1847 at 14 o'clock before Salvatore Spina, elected civil officer, on the declaration of Placido Carrega, a mariner, and Placido Musumeci, a mariner, both of Aci Trezza; CARMELA TORRISI died on 31 January 1847 at 10 o'clock in her own house at Aci Trezza, aged seventy-something (the last word of the age is not settled), WIDOW OF THE LATE LEONARDO MAZZA (moglie di fu Leonardo Mazza), born at Acicastello, a spinner, daughter of the late SALVATORE (Torrisi) and of the late ANNA MARIA MUSUMECI. This fixes the household of Leonardo Mazza and Carmela Torrisi (married before about 1809, when their son Rosario was born at Aci Castello): Leonardo was dead before 8 March 1845 and Carmela was his widow, living at Aci Trezza, in 1847, so Leonardo and Carmela are Aci Castello people by Carmela and Aci Trezza people by residence. Leonardo's own death is not in the Aci Trezza death Tavolas 1838 to 1865 as read (see the sweep row of the same day), so his parents are still not named by any act. The act does not name Innocenzio Mazza, Antonia Sapienza or Mascali. Tied to no person in this tree.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/antenati-aci-trezza-morti-1838-1865-annual-tavola-every-row-leonardo-and-carmela-and-the-mazza-deaths-of-the-three-households-ebc8b5",
+  "status": "part",
+  "when": "2026-12-18",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Aci Trezza, Morti 1838 to 1865 (28 volumes, containers in data/aci-trezza-arks.tsv); the Tavola of each year, the last one or two images",
+  "scope": "Two readers (by delegation, read only) read EVERY row of the annual death Tavola of each year 1838 to 1865, not only the M and C sections of the earlier sweep, looking for the death of Leonardo Mazza and of Carmela Torrisi and for any Mazza adult or any death with a Mazza parent; the session then opened the one decisive act at the image (the 1847 act of Carmela Torrisi, row above). Terms typed: Mazza, Marza, Torrisi, Torrino, Corrisi.",
+  "result": "No death of Leonardo (or Bernardo) Mazza in any of the 28 Tavolas as read, so he died before 1838 (his sons are called late-Leonardo's from 1845) or in another comune or under a spelling the readers did not take; the 1864 Tavola has no M group at all (the page runs from L to P) and its act images are blank forms, so 1864 is not covered; the parents columns of rows outside M and T were read at the scale of a whole spread, not zoomed. Carmela Torrisi: one death, 1847 act 1 (row above). As read by the readers (Tavola rows, the acts not opened unless stated), the Mazza deaths of the three households: Liberata Mazza, a small child of Salvadore Mazza and Rosaria Conti, 19 July 1839 (act 12); Maria Mazza, a child of Giovanni Mazza and Giuseppa Torrisi, 8 May 1840 (act 11), and the infant Giovanni Mazza of the same couple, 7 January 1844 (act 1); GIOVANNI MAZZA, a mariner, son of the late Leonardo Mazza and of Carmela Torrisi (the Tavola writes Torino), who died on 8 March 1845 (the act, as read by the reader, calls him husband of Giuseppa Torrisi, born at Aci Trezza, aged about thirty-two as read, not settled; his mother is named as living at Aci Trezza, his father as dead), so the Giovanni Mazza who married Giuseppa Torino in 1837 was a son of Leonardo and Carmela and died young, and Maria Mazza of 20 February 1845 (act 11, a daughter of Giovanni and Giuseppa) died the same winter; Caterina Mazza of Salvatore Mazza and Grazia Ligresti, 25 October 1847 (act 31, already known); GIOVANNI MAZZA, a mariner, son of the late Giuseppe Mazza and of Liberata Fichera, 10 July 1849 (act 11; a sixth child of Giuseppe's household, not seen before); Maria Mazza (died on 14 March 1855 aged five, the act opened by the reader: act 9, a daughter of Rosario Mazza, a mariner, and Giovanna Pellegrino), Giovanni Mazza, a mariner, son of Rosario and Giovanna, on 17 August 1856 (act 13), Alfio Mazza, son of Rosario and Giovanna, on 15 August 1862 (act 12), and Carmela Mazza, daughter of Rosario and Giovanna, on 25 August 1862 (act 13): four more children of Rosario Mazza and Giovanna Pellegrino; and a Mazza mother (Alfia, Venera, Angiola) in the rows of Greco and Patane children. The Tavola gives the death of the infant Giuseppe Mazza of Salvatore Mazza and Grazia Ligresti (1855 act 15) as 22 June as read where the act read at the image gives 27 June. No row names Innocenzio Mazza, Antonia Sapienza or Mascali (the only Mascali in the Tavolas is an unrelated Toscano of 1847). Near-names not counted: Mirabella, Musumeci, Messina, Muscarelli, Marabella. Part, not a nil: the death registers of Aci Trezza before 1838 are not on Antenati as read, and Leonardo Mazza's father is still unnamed. Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Mazza",
+   "Fichera",
+   "Greco",
+   "Patane",
+   "Toscano"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
