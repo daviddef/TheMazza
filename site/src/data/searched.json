@@ -37059,5 +37059,37 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/src-familysearch-catalogue-aci-trezza-parish-books-san-giovanni-battista-1690-1910-baptisms-marriages-deaths-on-film-007490091-and-007490092-a245ba",
+  "status": "done",
+  "when": "2026-12-22",
+  "source": "FamilySearch catalogue (signed in), place search Aci Trezza and Acicastello: Registri ecclesiastici di Aci Trezza (Catania), 1690-1910, Chiesa cattolica San Giovanni Battista (Aci Trezza), and Registri ecclesiastici di Aci Castello, 1612-1910, San Mauro Abate",
+  "scope": "Whether the parish books of Aci Trezza, which would hold the baptisms and marriages before 1820 (the years no civil register covers), are on FamilySearch and in what order. The catalogue entries and the film viewer were opened; no register page was walked.",
+  "result": "The Aci Trezza parish (San Giovanni Battista) books are filmed: baptisms 1690-1819 and 1832-1910 and confirmations 1746-1909 on film 1801681 (DGS 007490091, items 7 to 9); marriages 1691-1910 and deaths 1690-1910 on film 1801724 (DGS 007490092, items 1 to 4). DGS 007490092 is 3170 images and also holds the Aci Castello (San Mauro Abate) baptisms 1612-1884 as items 5 and 6; the film opens signed in, and the viewer names item 4 as Aci Trezza marriages and deaths in image group M98V-R79 (518 images). The catalogue notes say the volumes carry their own indexes. The gap 1820 to 1831 in the baptisms matches the years the civil registers took over. The Aci Castello parish books are separate (films 1801724 items 5 and 6, 1801725, 1801726, DGS 007490092 to 007490094) and include processetti 1733-1870. This is the first place the marriages of the older Mazza couples (Giuseppe Mazza and Liberata Fichera before 1818; Salvadore Mazza and Venera) can be looked for. The direct frame links (dascloud dist.jpg) answer 404; images open from the film viewer or an image ark. No waypoint was established. Nothing read yet.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Fichera"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/src-familysearch-fulltext-aci-trezza-parish-mazza-with-chiarenza-fichera-belfiore-torrisi-ligresti-salvatore-mazza-death-29-december-1878-ef950e",
+  "status": "part",
+  "when": "2026-12-22",
+  "source": "FamilySearch full-text search (signed in), collection Italy, Sicily, Religious (M9J1-366), Aci Trezza parish pages; the death page opened at the image (item 4 of DGS 007490092, image 352 of 518)",
+  "scope": "Pages of the Aci Trezza parish books whose machine text holds Mazza together with Chiarenza, Fichera, Belfiore, Torrisi or Ligresti, the first 100 hits of each pair read for a line naming both. Terms typed: Mazza with each of the five. Only the lead that came out of it was opened at the image.",
+  "result": "The machine text of these parish pages is poor and most hits only hold the two words on one page (baptism lists of the 1880s with no link between them), so the search is a lead and its silence proves nothing. One line came out and was read at the image: the parish death register, entry for 29 December 1878 (item 4, image 352 of 518, margin number as read 23): SALVATOR MAZZA, son of Sebastiano and Liberata Fichera (as read; the machine text agrees), of the land of Aci Trezza, aged 70 (annorum 70), buried in the church of San Giovanni. So a Salvatore Mazza born about 1808 died at Aci Trezza on 29 December 1878. The act mixes the two households: Liberata Fichera was the wife of Giuseppe Mazza (died 1839, civil acts) and Sebastiano Mazza's wife was Gaetana Chiarenza (died 1852), so either the 1878 clerk wrote one parent from the wrong household or the Salvatore is of one household with the other parent miswritten; the age fits both of the two Salvadore Mazza born about 1810 (the son of Sebastiano and Gaetana, husband of Grazia Ligresti, and the son of Giuseppe and Liberata, husband of Rosaria Conti), so it does not decide between them and the two stay unmerged. No Ligresti hit holds Mazza. Not a nil: only the first 100 hits of each pair were read and the register hand is poorly read by the machine; the parish baptisms and marriages before 1820 are unread (see the catalogue row). Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Fichera"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
