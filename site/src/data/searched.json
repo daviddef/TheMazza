@@ -37091,5 +37091,52 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/src-familysearch-fulltext-aci-trezza-parish-mazza-pairs-all-hits-read-no-page-before-1820-names-the-older-couples-1da002",
+  "status": "part",
+  "when": "2026-12-22",
+  "source": "FamilySearch full-text search (signed in), collection Italy, Sicily, Religious (M9J1-366), Aci Trezza and Aci Castello parish pages (DGS 007490091 and 007490092)",
+  "scope": "Every hit, not only the first hundred, of the pairs Mazza with Fichera (229), Belfiore (88), Pellegrino (163), Torrisi (134) and Chiarenza (64), and of Mazza with Ficarra, Musumeci, Sapienza and Mascali (one page of results each), read for a line that holds Mazza within about 120 characters of the second name on a parish page of Aci Trezza or Aci Castello.",
+  "result": "No page before 1820 came out. The near hits are baptism and marriage lists of the 1870s and 1880s in which Mazza and the second name are separate persons on one page, and the one death entry already recorded (29 December 1878, Salvator Mazza, son of Sebastiano and Liberata Fichera). The machine reads the eighteenth-century Latin hand badly, so the silence for the years before 1820 proves nothing; the marriages of Giuseppe Mazza and Liberata Fichera (before 1818), of Salvadore Mazza and Venera and of Sebastiano Mazza and Gaetana Chiarenza can only be found by opening the marriage volume (film 1801724, DGS 007490092, whose layout is now mapped, see the scan row) and the baptism index of film 1801681. No Mascali or Sapienza page of the parish came out. Not a nil. Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Fichera"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/src-aci-trezza-parish-marriages-27-june-1764-salvator-mazza-son-of-the-late-leonardo-by-procuration-from-malta-and-venera-belfiore-born-musumeci-widow-74806f",
+  "status": "done",
+  "when": "2026-12-22",
+  "source": "FamilySearch image viewer (signed in), DGS 007490092, Aci Trezza parish (San Giovanni Battista) marriage register: the index leaf (image 18 of the film, S section, page 104) and the act on pages 103 to 104 (images 115 and 116 of the film)",
+  "scope": "The marriage of the Salvator Mazza whom the 1837 and 1839 civil death acts name as the late father of Sebastiano and of Giuseppe Mazza, and the mother Venera, who is Belfiore in one act and Musumeci in another. Found by a transcript scan of the register's images 6 to 215 for Mazza (see the scan row), then opened at the image and zoomed. Terms: Mazza, Belfiore, Musumeci.",
+  "result": "The index leaf reads, as read at the image, SALVATOR MAZZA son of Leonardo and VENERA BELFIORE, widow of the late Joannes, page 104. The act, which begins at the foot of page 103 and runs onto 104, is dated 27 June 1764 (the twelfth indiction), after banns on three feast days: the groom, SALVATOR MAZZA, son of the late LEONARDO, is married BY PROCURATION, his procurator being Franciscus Chiarenza, son of Salvatore, of Aci Trezza, and the proxy was drawn at Valletta in the island of Malta (a notarial act of 19 May 1764 and a certificate of its legality of 21 May 1764), so the groom was away at Malta; the bride is VENERA BELFIORE and MUSUMECI (the double surname as read), widow of the late Joannes Belfiore and daughter of the late Sebastiano Musumeci and the late Agatha Castorina, of Aci Trezza. That settles two things the civil acts left open: the father of Salvadore Mazza (the late Salvadore of the death acts of Sebastiano Mazza, 1837, and Giuseppe Mazza, 1839) was a LEONARDO Mazza, and the mother Venera is one woman, Musumeci by birth and Belfiore by her first husband, which is why Sebastiano's act reads Belfiore and Giuseppe's Musumeci. What it does not prove: that the Sebastiano (died 1837) and the Giuseppe (died 1839) were her children by Salvatore; the acts fit but Giuseppe's death age of 56 (born about 1783) would make her, a widow already in 1764, probably at least 38 at his birth, and neither child's baptism has been read (the baptisms of 1765 to 1795 are in film 1801681). It also does not say whether the Leonardo Mazza of Aci Trezza who married Carmela Torrisi (she died there in 1847) is a son or a brother of Salvator, and the 1764 act gives no place of origin for the groom or for Leonardo, so nothing yet joins this family to Mascali or to the Piedimonte Mazza. Tied to no person in this tree.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/src-familysearch-aci-trezza-parish-marriage-register-images-6-to-215-transcript-scan-for-mazza-eight-images-flagged-three-opened-at-the-image-16a3d6",
+  "status": "part",
+  "when": "2026-12-22",
+  "source": "FamilySearch image viewer (signed in), DGS 007490092, Aci Trezza parish marriage register, images 6 to 215 of the film (group view, numbered 1 to 3170)",
+  "scope": "The marriage register of Aci Trezza from its first leaves to about 1819: the machine transcript of each of images 6 to 215 (211 transcripts, two blank) searched for Mazza and its garbles (Mazza, Marza, Matza, Mazsa, Mezza, Mozza); every flagged image read as far as the lead needed, three opened at the image. The method is the skill's transcript scan, so it finds leaves, it does not walk the book.",
+  "result": "Layout read: images 6 to 17 are loose early leaves and the front of a first index; the index leaves of the first volume are alphabetical by the groom's first name with the page number of the act beside each pair (image 18 is the S section; its entry for Salvator Mazza is page 104); the acts of the first volume run from 1691 to about 1790 with the year at image 52 (1726), 67 (1741), 80 (1753, page 60), 94 (1754), 115 to 117 (1764, pages 103 to 106); a second index (J section at image 150) and the second volume start about image 143, with 10 November 1806 at image 167 (page 20), April and May 1814 at image 187 (page 43), October 1818 at image 196, April 1819 at image 198 and 27 July 1819 at image 205 (page 61). Eight images were flagged: 18 (the 1764 entry, recorded in its own row); 45, 52, 67 and 94 (machine garbles of other words, not Mazza); 143 and 167 (an index line and the act of 10 November 1806 naming a BERNARDUS MAZZA and CARMELA ZAPPULLA, not yet opened at the image); 150 (an index line JACOBUS PATANE and VENERA MAZZA, a page number of about 60 or 61 as read, not found at that page: page 61 of the volume, image 205, holds an act of 27 July 1819 between a Conceptus Patane and a Maria whose surname was not read, and images 204 and 205 are pages of the volume with ink bled through and a transparent leaf, so the margin names were not legible). Not a walk and not a nil: the machine misses a surname it garbles, the blank images are unread, the register after image 215 and the baptism volumes are not scanned, and the Patane and Mazza marriage was not found. Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Patane"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
