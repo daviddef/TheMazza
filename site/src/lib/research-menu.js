@@ -24,12 +24,12 @@ export const RESEARCH = [
       { href: "/changes/", label: "What changed", asks: "What happened, most recent first?" },
     ] },
   { id: "sources-and-method", head: "Sources & method", href: "/research/sources-and-method/",
-    dek: "What this archive stands on, how it reads a register, the documents themselves, and the long studies that sit beside them.",
+    dek: "What this archive stands on, how it reads a register, the pictures themselves, and the long studies that sit beside them.",
     items: [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
       { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
-      { href: "/documents/", label: "Documents", asks: "Which papers and images does this stand on, and can I see them?" },
+      { href: "/gallery/", label: "Gallery", asks: "What do the pages themselves look like?" },
       { sub: "Deep dives", id: "deep-dives", href: "/research/deep-dives/",
         note: "Long studies, each of one set of registers or one proposition. They are linked from the Sources page too.",
         items: [

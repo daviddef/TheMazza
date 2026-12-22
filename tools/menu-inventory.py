@@ -22,7 +22,7 @@ from html.parser import HTMLParser
 # the pages whose place in the menu changes, plus the ones that point at them
 SCOPE = [
     "/method/", "/sources/", "/searched/", "/open-questions/", "/errands/", "/worklist/", "/corrections/",
-    "/changes/", "/whats-new/", "/documents/", "/register-1879/", "/queensland/", "/briatico-tested/", "/audit/",
+    "/changes/", "/whats-new/", "/gallery/", "/register-1879/", "/queensland/", "/briatico-tested/", "/audit/",
 ]
 # a text block ends wherever one of these starts or ends; a table row (<tr>) is one block, however it is laid out inside
 FLUSH_TAGS = {"p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "summary", "figcaption", "blockquote", "dt", "dd", "caption",

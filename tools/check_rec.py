@@ -19,7 +19,7 @@ WHAT IT HOLDS (counts only, stdlib only, so it runs in CI as it does here)
      link to a record may only go down. A "passage" is the audit's: a paragraph, list item or labelled row (not a table
      cell, heading or figure caption) that quotes an act ("atto 63", "act 63 of 1888", "Nati 1861"), an ark, a
      manifest, a census, a burial or a register image. "A link to a record" is an <a data-rec>, or a link to Antenati,
-     FamilySearch, the NAA, Trove, /sources/, /documents/, /searched/ or a plate.
+     FamilySearch, the NAA, Trove, /sources/, /gallery/, /searched/ or a plate.
   4  a page in the floor must carry at least one <a data-rec>: a check that examined nothing has not passed.
 """
 import argparse
@@ -46,7 +46,7 @@ MAN = re.compile(r"\b(manifest|passenger (?:index|list)|Ellis Island|NAA\b|natur
 CEN = re.compile(r"\b(census|electoral rolls?|Trove\b|BDM\b|death certificate|probate|burial register|Nudgee\b.*?plot)", re.I)
 BAP = re.compile(r"\b(baptis[mt]|baptised|parish (?:book|register)|Riveli|catasto)", re.I)
 STRICT = re.compile(r"(antenati|familysearch|recordsearch\.naa|trove\.nla|findmypast|familyhistory\.bdm|nationalarchives|"
-                    r"ancestry|myheritage|libertyellis|statueofliberty|gravelocator|/sources|/documents|/searched|/plates/|#plates)", re.I)
+                    r"ancestry|myheritage|libertyellis|statueofliberty|gravelocator|/sources|/documents|/gallery|/searched|/plates/|#plates)", re.I)
 ARK_URL = re.compile(r"^https://antenati\.cultura\.gov\.it/ark:/12657/(an_ua\d+)$")
 FS_URL = re.compile(r"^https://www\.familysearch\.org/ark:/61903/[0-9]:[0-9]:[0-9A-Z]{3,5}(-[0-9A-Z]{1,5}){1,3}$")
 

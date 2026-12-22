@@ -80,7 +80,7 @@ if inline:
 #
 # The manifest was used here only to EXCLUDE portraits from the orphan check
 # above — so a portrait that stopped being drawn was invisible to every gate in
-# this build, and /documents/ says in as many words that all of them appear and
+# this build, and /gallery/ says in as many words that all of them appear and
 # none was lost on the way. That sentence had a typed «133» in it until today,
 # beside a counted total, and the completeness half of the claim rested on
 # nobody having checked. The page cannot count the manifest itself
