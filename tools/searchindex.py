@@ -53,7 +53,7 @@ def kind(path):
         return "Person"
     if path.startswith("/places/") or path.startswith("/place/"):
         return "Place"
-    if path.startswith("/documents") or path.startswith("/register"):
+    if path.startswith("/documents") or path.startswith("/gallery") or path.startswith("/register"):
         return "Record"
     if path.startswith("/corrections"):
         return "Correction"

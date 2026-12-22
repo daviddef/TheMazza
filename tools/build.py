@@ -1134,7 +1134,7 @@ stats = {
     # What the archive HOLDS, as against what it draws. The two differ by the
     # rows carrying «notShown» — the MyHeritage stock graphic and one
     # photograph held twice — plus any byte-identical twin the dedupe above
-    # drops. /documents/ needs both numbers or its sentence is a tautology.
+    # drops. /gallery/ needs both numbers or its sentence is a tautology.
     "photosHeld": sum(1 for _m in json.load(open("data/photo-manifest.json"))
                       if os.path.exists(_m.get("path", ""))),
     "earliest": min([r["born"] for r in records if r.get("born")] or [0]),

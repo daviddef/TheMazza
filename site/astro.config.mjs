@@ -43,6 +43,8 @@ export default defineConfig({
   redirects: {
     /* 9 October 2026: the estate's address for this page is /changes/. */
     '/what-changed': '/changes/',
+    /* 16 December 2026: the photograph page is a gallery and now answers at /gallery/ (the estate's address for it). */
+    '/documents': '/gallery/',
     /* 23 November 2026: Roots & Routes (the archive's own page at /roots/) was removed; the Tree Canvas on recordatlas.org replaced it
        estate-wide. The old address answers with a redirect to the archive's own trees page, and the redirect is not in the sitemap.
        /roots/view.html is NOT retired: it is the viewer the person pages frame (the Kit's PersonRootsViews), a different file in the
