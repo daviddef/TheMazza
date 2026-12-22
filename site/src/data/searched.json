@@ -37011,5 +37011,21 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/antenati-aci-catena-morti-1823-1824-1825-every-act-walked-by-eye-no-index-leonardo-salvadore-and-venera-mazza-and-carmela-torrisi-696013",
+  "status": "part",
+  "when": "2026-12-22",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Aci Catena (the commune of Aci Sant'Antonio e Filippo, which registered the quarter of Trezza before 1830), Morti 1823, 1824 and 1825 (containers in data/aci-catena-arks.tsv)",
+  "scope": "A delegated reader walked the acts of the three death volumes (110, 79 and 79 images), because none has an alphabetical Tavola or any index, looking for the death of Leonardo Mazza (husband of Carmela Torrisi, dead before 1845), of Salvadore Mazza and his wife Venera, and of Carmela Torrisi's parents Salvatore Torrisi and Anna Maria Musumeci. Terms typed: Mazza, Marza, Torrisi, Leonardo, Salvadore, Venera.",
+  "result": "No Mazza or Marza as the deceased or as a parent, no Torrisi as the deceased, and no act naming Innocenzio Mazza, Antonia Sapienza or Mascali, in any of the three years; Torrisi appears only as declarants and as mothers' surnames of other families. The reader read each spread by eye in bands (declarants, the death line, the parents' line) and often not the act's head, with the hand writing Mazza and the common local name Mangeri (also Mayneri, Mauzeri) almost alike, so this is not a proven absence. The one act worth a second look was checked at the image: a child of fifteen days, born of a Salvatore (a labourer) and a Venera, died about 1 July 1823 (D1823 image 53); the surname reads Mayneri or Mangeri, not Mazza, so it is another family. Near-names not counted: Mangeri, Mangieri, Maugeri, Mayneri, Mazzaglia (1825), Murabito. Not read: 1820 to 1822 (the 1820 volume is 117 images and 225 acts, read only at three images before a transient HTTP 500 stopped that reader), and 1826 to 1829 (containers not resolved). The three volumes were read from about June to December of 1823 in full, with the first half of 1823 at low detail. Part, not a nil. Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Mazza",
+   "Murabito"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
