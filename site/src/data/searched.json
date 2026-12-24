@@ -37476,5 +37476,38 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/src-aci-trezza-parish-deaths-1870-rosarius-mazza-son-of-bernardus-and-carmela-and-1874-sebastianus-mazza-son-of-joseph-and-liberata-fichera-43dedc",
+  "status": "done",
+  "when": "2026-12-24",
+  "source": "FamilySearch, Aci Trezza parish death books (DGS 007490092), the third book: film image 1238 (page 14, number 1 of 1870) and film image 1255 (page 45, number 15 of 1874), read at the image from local copies",
+  "scope": "Two acts of the third death book (scan hits of the machine text of film images 1206 to 1430), each zoomed at native size. Terms typed: Mazza, Marza, Mazzo, Mezza.",
+  "result": "(1) Image 1238, page 14, number 1, 15 January 1870 (Latin): ROSARIUS MAZZA, son of the late Bernardus and of Carmela (the mother's surname is not written), of Aci Trezza, died aged about 60, and his body rests in the church (the last word reads Catine, not settled). This is the first document to name the parents of a Rosario Mazza at Aci Trezza. Bernardo Mazza married Carmela Zappulla in November 1806, and a Carmela Mazza, wife of Bernardus, was buried on 11 June 1807, aged about 18 as read, so a Rosario born by 1807 could be hers; the act does not say. Which Rosario Mazza this is, is NOT shown: the civil acts of 1855 to 1862 name a Rosario Mazza and Giovanna Pellegrino as parents of several children, while the same book writes two children of a Rosarius and Joanna Pellegrino as BUZZURRO (image 1234, number 60 of 28 December 1867, a boy of one year, and number 1 of 10 January 1868, a girl of about ten), so there are at least two Rosario and Giovanna Pellegrino couples or one family under two surnames; none of this is settled and no merge is made. (2) Image 1255, page 45, number 15, 27 May 1874: SEBASTIANUS MAZZA, husband of Giuseppa Caruso and son of the late Joseph and Liberata Fichera, of Aci Trezza, died the same day without the sacraments, aged fifty (quinquagesimo) as read; the civil birth act of 21 January 1822 would make him fifty-two, so the age is not exact. This is a second parish document, and the first of his death, for the son of Giuseppe Mazza and Liberata Fichera whose marriage of 1860 is already in the archive. Tied to no person in this tree.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Fichera"
+  ],
+  "nobody": true,
+  "logOnly": true
+ },
+ {
+  "key": "src/src-aci-trezza-parish-death-book-3-film-images-1206-to-1430-machine-text-scan-flagged-leaves-and-what-was-opened-36403f",
+  "status": "part",
+  "when": "2026-12-24",
+  "source": "FamilySearch, Aci Trezza parish death books (DGS 007490092), film images 1206 to 1430 (the index and acts of the third book, 1860s to about 1900), machine text scanned in the signed-in pane",
+  "scope": "All 225 images from 1206 to 1430 scanned in the machine transcript for Mazza and its garbles (Marza, Mazzo, Mayza, Mezza, Muzza); 29 leaves flagged; two opened and read at native size (images 1238 and 1255); images 1234 and 1235 were also read (no Mazza on them); images 1219, 1220 and 1254 are saved in the local cache and not yet read. Terms typed: Mazza, Marza, Mazzo, Mayza, Mezza, Muzza.",
+  "result": "Flagged leaves: 1218, 1219, 1222, 1223, 1225 (index lines, given-name order, with folio numbers), 1238, 1247, 1251, 1252, 1254, 1255, 1258, 1261, 1262, 1267, 1269, 1271, 1291, 1293, 1301, 1312, 1313, 1345, 1374, 1386, 1391, 1393, 1419 and 1420. Read in the machine text only (not opened at the image, so as read by the machine): index lines for a Rosaria Mazza child of Salvator and Maria Patane (11 December 1872), Maria Patane wife of Salvatore Mazza (about 1873, aged 35), Sebastiana Mazza daughter of Salvator and the late Maria Patane (about 7 August 1875), Joanna Patane daughter of the late Jacobus and Venera Mazza and wife of an Antonio (29 December 1876, about 38), Salvator Mazza son of Sebastiano and Liberata Fichera (29 December 1878, already recorded), Rosarius Mazza son of Salvator and Agata Litrico (7 July 1880), and Joanna Mazza daughter of Jacobus and Maria Castorina in the 1880s. The machine text of image 1234 carries a line (Leonardus, son of Rosarius and Joanna Pellegrino, aged 25) that is not on the image as read, so a transcript can belong to a neighbouring leaf and every hit stays a lead until the image is read. Reach: a machine-text scan, not a walk; the third book was not read page by page and the later hits (1890s) were not opened. Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Patane",
+   "Fichera"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
