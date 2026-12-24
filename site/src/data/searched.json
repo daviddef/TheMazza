@@ -37592,5 +37592,20 @@
   ],
   "nobody": true,
   "logOnly": true
+ },
+ {
+  "key": "src/src-aci-trezza-parish-baptisms-film-images-1862-to-1900-machine-text-scan-for-leonardus-the-garbled-surname-makes-it-a-lead-only-edcb2a",
+  "status": "part",
+  "when": "2026-12-25",
+  "source": "FamilySearch, Aci Trezza baptism acts of about 1764 to 1771 (film 007490091, image group, film images 1862 to 1900), machine transcript only, no leaf opened",
+  "scope": "The machine transcript of film images 1863 to 1900 (image 1862 carries the previous leaf's text), searched for the first name Leonardus and its garbles (Leonard, Leonar, Lenardu, Laonard), the stretch in which a child of the proxy marriage of 27 June 1764 of Salvator Mazza and Venera Belfiore born Musumeci would have been baptised before the first child found, in September 1771.",
+  "result": "No string of the first name Leonardus occurs in the machine text of any of the 38 images (average text 1,464 characters, none blank). The scan cannot be trusted for the name it was meant to test: for image 1899, whose act of 7 September 1771 reads Sebastianus Joannes Ignatius Mazza son of Salvator Mazza and Venera Musumeci at the image, the machine text reads the surname as Rocchi and the father's name only as Salvatore, so a Mazza child can pass unflagged. The L list of the index (film image 1957) has no Leonardus either, in seven lines. So Leonardo Mazza's own baptism (his parents married on 27 June 1764 and his marriage act of 12 July 1807 names them, so he was born about 1765 to 1770, perhaps at Aci Trezza, perhaps at Malta while his father was there) is not found, and nothing here says it is absent: the acts of 1764 to 1771 have not been walked by eye (leaves 1867, 1879 to 1886, 1895, 1898 and 1899 are held locally, the rest are not). Tied to no person in this tree.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza"
+  ],
+  "nobody": true,
+  "logOnly": true
  }
 ]
