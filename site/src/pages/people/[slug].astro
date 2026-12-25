@@ -37,7 +37,7 @@
    this archive's cap is zero. */
 import { md } from "@daviddef/archive-kit/lib/md.js";
 import PS from "@daviddef/archive-kit/data/public-sources.json";
-import { personMeta, stubReason } from "@daviddef/archive-kit/lib/person.js";
+import { personMeta, stubReason, isLiving as kitIsLiving } from "@daviddef/archive-kit/lib/person.js";
 import PersonPage from "@daviddef/archive-kit/components/PersonPage.astro";
 import PersonSection from "@daviddef/archive-kit/components/PersonSection.astro";
 import EraNote from "@daviddef/archive-kit/components/EraNote.astro";
@@ -61,6 +61,13 @@ import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.
 import { GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
 import { storyOfPerson } from "../../lib/storymode.js";
 import rootsLinks from "../../../public/roots-links.json";
+import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
+import { worldFor } from "../../lib/worldaround.js";
+import { NOW } from "../../lib/personpage.js";
+import atlasSlice from "../../../../data/tree-page/atlas-data.json";
+import atlasEvents from "../../data/atlas-events.json";
+import snapshots from "../../data/snapshots.json";
 
 export function getStaticPaths() {
   /* Everyone in the tree gets a page. The living standard (v2) decides what a living person's page holds;
@@ -109,6 +116,12 @@ const dek = p.onSpine && p.ancGen
 const person = kitPerson(p, { lede: dek });
 agreeWithGenerator(p, person);
 const meta = personMeta(person, { siteName: "", sources: PS });
+/* WHAT WAS HAPPENING AROUND THEM (lib/worldaround.js says which places count and why): never for a living person, by this archive's own flag
+   and by the kit's rule both; the kit does not draw the section for one either. */
+const WORLD = (living || kitIsLiving(person, { now: NOW, sources: PS })) ? [] : worldFor(p, atlasSlice, atlasEvents);
+/* THE REGISTER PAGES KEPT FOR THIS PERSON (snapshots.json bySlug, built by the kit's tools/snapshots.py from the `slugs` of each row). A row
+   names the people it supports; none does yet, so today no page draws the section, and one that does needs a research row, not a guess. */
+const SNAPS = living ? [] : (snapshots.bySlug[p.slug] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean);
 /* The structured data restates only the name and the life dates the page shows (David, 18 October 2026):
    the kit also offers birthPlace and deathPlace, and this archive leaves them out. The page still shows the place. */
 const { birthPlace: _bp, deathPlace: _dp, ...about } = meta.about || {};
@@ -164,6 +177,7 @@ const palette = { bg: "var(--panel)", "node-bg": "var(--ground)", line: "var(--t
 
     {story && <Fragment slot="story"><PersonStory stages={ST.stages} md={(x) => md(x)} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {inRoots && <Fragment slot="where"><PersonRootsViews pid={treeId} u={u} /></Fragment>}
+    {story && WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
 
     <Fragment slot="chart-notes">
       {nothing && (
@@ -347,8 +361,9 @@ const palette = { bg: "var(--panel)", "node-bg": "var(--ground)", line: "var(--t
 
         NO PHOTOGRAPH OF A LIVING PERSON (16 October 2026): a living person has no photographs in people.json
         at all, the files themselves are withdrawn from the build, and the kit does not draw the slot. */}
-    {!living && p.photos && p.photos.length > 0 && (
+    {!living && ((p.photos && p.photos.length > 0) || SNAPS.length > 0) && (
     <Fragment slot="media">
+      {p.photos && p.photos.length > 0 && (<>
       <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">
         {p.photos.map((f) => {
           const wh = (p.photoSize || {})[f];
@@ -368,6 +383,13 @@ const palette = { bg: "var(--panel)", "node-bg": "var(--ground)", line: "var(--t
       </div>
       <p class="cap">From the family's own tree, contributed by Michael Mazza and relatives. Almost
       none are captioned — <strong>identifications are the most valuable thing you can send.</strong></p>
+      </>)}
+      {SNAPS.length > 0 && (<>
+        <div class="lab">{`${SNAPS.length} register ${SNAPS.length === 1 ? "page" : "pages"} kept`}</div>
+        <p class="dek">The page as it was read, with the book, where in it, and a link to the original.
+        <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
+        {SNAPS.map((s) => <Snapshot s={s} compact u={u} />)}
+      </>)}
     </Fragment>
     )}
 
