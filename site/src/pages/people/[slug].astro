@@ -62,6 +62,9 @@ import { GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
 import { storyOfPerson } from "../../lib/storymode.js";
 import rootsLinks from "../../../public/roots-links.json";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
+import looked from "../../data/looked.json";
+import { makeLookedFor, firstYear as lookedYear, DEFAULT_OUTCOMES as LOOKED_OUTCOMES } from "@daviddef/archive-kit/lib/lookedfor.js";
 import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import { worldFor } from "../../lib/worldaround.js";
 import { NOW } from "../../lib/personpage.js";
@@ -119,6 +122,16 @@ const meta = personMeta(person, { siteName: "", sources: PS });
 /* WHAT WAS HAPPENING AROUND THEM (lib/worldaround.js says which places count and why): never for a living person, by this archive's own flag
    and by the kit's rule both; the kit does not draw the section for one either. */
 const WORLD = (living || kitIsLiving(person, { now: NOW, sources: PS })) ? [] : worldFor(p, atlasSlice, atlasEvents);
+/* WHERE WE HAVE LOOKED (the kit's #looked): the searches in the search register made for this person's surname at their places, and the volumes
+   the Record Atlas lists there that nobody has opened for the name. By tag, never by person. Story pages only, and never a living person, by this
+   archive's flag and by the kit's rule both. looked.json is built by tools/looked_adapter.py through the kit's tools/build_looked.py (it needs the
+   Record Atlas checkout and the private living-names list, so it is a committed snapshot, rebuilt by hand: a register row newer than its `built` date
+   is simply not in it yet). */
+const LOOKED = (story && !living && !kitIsLiving(person, { now: NOW, sources: PS })) ? makeLookedFor(looked, {
+  surnames: (x) => [x.surname],
+  places: (x) => [x.birthPlace, x.deathPlace, x.burialPlace, ...(x.events || []).map((e) => e.place)],
+  years: (x) => { const by = lookedYear(x.born != null ? x.born : x.treeBorn), dy = lookedYear(x.died != null ? x.died : x.treeDied); return by != null ? [by, dy != null ? dy : by + 80] : null; },
+}).lookedFor(p) : null;
 /* THE REGISTER PAGES KEPT FOR THIS PERSON (snapshots.json bySlug, built by the kit's tools/snapshots.py from the `slugs` of each row). A row
    names the people it supports; none does yet, so today no page draws the section, and one that does needs a research row, not a guess. */
 const SNAPS = living ? [] : (snapshots.bySlug[p.slug] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean);
@@ -178,6 +191,7 @@ const palette = { bg: "var(--panel)", "node-bg": "var(--ground)", line: "var(--t
     {story && <Fragment slot="story"><PersonStory stages={ST.stages} md={(x) => md(x)} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {inRoots && <Fragment slot="where"><PersonRootsViews pid={treeId} u={u} /></Fragment>}
     {story && WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
+    {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
 
     <Fragment slot="chart-notes">
       {nothing && (
