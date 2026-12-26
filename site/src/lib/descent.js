@@ -72,6 +72,10 @@ export const mazzaRows = [
   rowOf("salvatore-mazza", 3, { ...reg("Salvatore Mazza"), place: "Piedimonte Etneo, Catania, Sicily" }),
   rowOf("rosario-mazza", 4, { ...reg("Rosario Mazza"), spouse: "Leonarda Bonanno", spouseSlug: "leonarda" }),
   rowOf("mariano-mazza-1809", 5, { ...reg("Mariano Mazza"), spouse: "Maria Catalano", spouseSlug: "maria-catalano" }),
+  /* Orazio's person page is filed as «Ignazio Mazza» (one marriage promise of 1836 spells him so);
+     the death act of 1828 and his daughters' baptisms say Orazio, so the ladder says Orazio. */
+  { ...rowOf("ignazio-mazza-1887", 6, { ...reg("Orazio Mazza"), spouse: "Giuseppa Pulvirenti", spouseSlug: "giuseppa-pulvirenti", place: "Piedimonte Etneo, Catania, Sicily" }), name: "Orazio Mazza" },
+  rowOf("innocenzio-mazza-1828", 7, { spouse: "Antonia Sapienza", spouseSlug: "antonia-sapienza", place: "Piedimonte Etneo, Catania, Sicily" }),
 ].reverse();
 
 const UNSOURCED = new Set([6, 7, 8, 9]);   /* as /direct-line/: the generations the tree asserts */

@@ -45,7 +45,7 @@ const g7pc = Math.round(100 * g7.found / g7.possible);  /* `found` is a COUNT, n
 const more = [
   ["/ancestors", "The ancestors of the two children", `${anc.total} people across ten generations — counted against the 2,046 there ought to be. Complete for grandparents, ${g7pc}% complete by the seventh generation, and one thread at the tenth.`],
   ["/the-hundred-and-ten", "The hundred and ten", "The archive's largest open question, answered on the day it was built: a hundred and ten Piedimonte Etneo Mazza who turned out to be the families of Michael Rocco Mazza's great-great-uncles."],
-  ["/the-name-line", "The Mazza name line", "Four generations this morning, seven tonight — from Mariano Mazza, born about 1809, to two young children."],
+  ["/the-name-line", "The Mazza name line", "Four generations on the morning it was built, nine now — from an Innocenzio Mazza, dead before 1828, to two young children."],
   ["/arena", "The Arena", `${focus.Arena.total} Arena of Scilla in ${focus.Arena.groups.length} descent groups, ${focus.Arena.groups[0].n} of them in one — and the reason a surname tells you least about a family.`],
   ["/lines", "The four quarters", "Michael Rocco Mazza has four grandparents and they came from four different places. Three towns in the south of Italy, and the shipping line that brought all four to one suburb of Brisbane."],
   ["/briatico-tested", "Testing the 1697", "The archive's largest claim, audited: two Prostamo generations proved, four shown to rest on nothing, and a family of sailors the tree had recorded as farmers."],
@@ -89,7 +89,9 @@ const spineRows = mazzaRows;
       stopping at a man with no dates at all. One day in the Sicilian registers took it to
       <strong>seven generations</strong> and <a href={u("/the-name-line/")}>Mariano Mazza and Maria
       Catalano</a>, and joined <a href={u("/the-hundred-and-ten/")}>a hundred and ten cousins</a> to
-      the line — every step a document.
+      the line — every step a document. Two more generations have been added above Mariano since:
+      <a href={u("/the-name-line/")}>Orazio Mazza and his father Innocenzio</a>, so the line now runs
+      <strong>nine</strong>.
       <br /><br />
       The same day cost the archive its other headline. The Calabrian
       <a href={u("/briatico/")}>Prostamo</a> were said to run nine generations to <strong>1697</strong>.
@@ -209,8 +211,8 @@ const spineRows = mazzaRows;
 <section class="blk">
   <section class="blk">
     <h2>The Mazza line</h2>
-    <p class="dek">Father to father, from Michael back to Mariano Mazza of Piedimonte Etneo, born about 1809.
-    Every step in Sicily is a register entry. <a href={u("/the-name-line/")}>How it was found →</a></p>
+    <p class="dek">Father to father, from Michael back to Innocenzio Mazza of Piedimonte Etneo, dead before 1828.
+    Every step in Sicily is a register entry; the two oldest are a death act and a father's name. <a href={u("/the-name-line/")}>How it was found →</a></p>
     <Descent rows={mazzaRows} u={u} archiveKey="mazza" />
     <p class="cap" style="margin-top:14px">The longer lines come in through the women of this family and
     are on their own pages: <a href={u("/prostamo/")}>Prostamo</a> (to 1697, through Frank&rsquo;s mother),
