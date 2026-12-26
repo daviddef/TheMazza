@@ -1,7 +1,7 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 172,
+  "total": 192,
   "groups": [
    {
     "n": 165,
@@ -2649,6 +2649,375 @@
       "living": false,
       "birthPlace": "Piedimonte Etneo, Catania, Sicily",
       "comp": 1
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "earliest": 1767,
+    "latest": 1851,
+    "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Rleonardo-mazza@",
+      "slug": "leonardo-mazza-1767",
+      "name": "Leonardo Mazza",
+      "surname": "Mazza",
+      "born": 1767,
+      "died": null,
+      "bornText": "1767",
+      "diedText": "before 8 March 1845 (his son's death act calls him «the late Leonardo»); no burial of his found",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptisms (film 007490091, image 1875)",
+       "Aci Castello parish marriage of 12 July 1807 (film 007490093, image 2413)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsebastiano-mazza-2@",
+      "slug": "sebastiano-mazza-1771",
+      "name": "Sebastiano Mazza",
+      "surname": "Mazza",
+      "born": 1771,
+      "died": 1837,
+      "bornText": "7 September 1771",
+      "diedText": "30 January 1837 (Aci Trezza Morti 1837 atto 2, read at the image, aged sixty-six as read)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism, 7 September 1771",
+       "Aci Trezza Morti 1837 atto 2"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rvenera-mazza-4@",
+      "slug": "venera-mazza-1804",
+      "name": "Venera Mazza",
+      "surname": "Mazza",
+      "born": 1804,
+      "died": 1862,
+      "bornText": "c. 1804",
+      "diedText": "25 May 1862 (Aci Trezza Morti 1862 atto 4, read at the image, aged sixty-two as read)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Morti 1862 atto 4",
+       "Aci Trezza Matrimoni 1851 atto 4, 1856 atti 5 and 14 and 1863 atto 3"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rrosario-mazza-2@",
+      "slug": "rosario-mazza-1809",
+      "name": "Rosario Mazza",
+      "surname": "Mazza",
+      "born": 1809,
+      "died": null,
+      "bornText": "13 July 1809",
+      "diedText": "before 29 June 1871 (his children's marriage acts of 1871 call him «the late»); possibly 15 January 1870 (see the note)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Castello parish baptism, 13 July 1809, page 123 (film 007490093, image 2429)",
+       "Aci Trezza Matrimoni 1831 atto 3 (17 November 1831)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-mazza-11@",
+      "slug": "salvatore-mazza-1810",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": 1810,
+      "died": null,
+      "bornText": "c. 1810",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Matrimoni 1838 atto 2",
+       "Aci Trezza Nati 1839 atto 14, 1840 atto 14, 1844 atto 21"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-mazza-12@",
+      "slug": "salvatore-mazza-1810-2",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": 1810,
+      "died": null,
+      "bornText": "c. 1810",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Riposto Matrimoni 1835 atto 8",
+       "Riposto Nati 1839 atto 161, 1842 atto 11, 1843 atto 97"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Ralfia-mazza-2@",
+      "slug": "alfia-mazza-1812",
+      "name": "Alfia Mazza",
+      "surname": "Mazza",
+      "born": 1812,
+      "died": null,
+      "bornText": "16 June 1812",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism, 16 June 1812 (film 007490091)",
+       "Aci Trezza Matrimoni 1837 atto 3"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rgiovanni-mazza-2@",
+      "slug": "giovanni-mazza-1813",
+      "name": "Giovanni Mazza",
+      "surname": "Mazza",
+      "born": 1813,
+      "died": 1845,
+      "bornText": "c. 1813",
+      "diedText": "8 March 1845 (Aci Trezza civil and parish acts, aged about thirty-two as read)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Matrimoni 1837 atto 9",
+       "Aci Trezza Nati 1838 atto 19, 1840 atto 2, 1841 atto 27, 1843 atto 7"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-mazza-9@",
+      "slug": "salvatore-mazza-1815",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": 1815,
+      "died": null,
+      "bornText": "4 February 1815",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism, 4 February 1815 (film 007490091, volume of 1794 to 1820)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rantonina-mazza@",
+      "slug": "antonina-mazza-1818",
+      "name": "Antonina Mazza",
+      "surname": "Mazza",
+      "born": 1818,
+      "died": null,
+      "bornText": "11 June 1818",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism extract of 11 June 1818, filed in the marriage papers (processetto) of 1845, atto 4",
+       "Aci Trezza Matrimoni 1845 atto 4"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsebastiano-mazza-3@",
+      "slug": "sebastiano-mazza-1822",
+      "name": "Sebastiano Mazza",
+      "surname": "Mazza",
+      "born": 1822,
+      "died": 1874,
+      "bornText": "21 January 1822",
+      "diedText": "27 May 1874 (parish book, aged about fifty, Aci Trezza)",
+      "fromRegister": true,
+      "registerSources": [
+       "Birth act 19 of 1822 (Aci Sant'Antonio e Filippo)",
+       "Aci Trezza Matrimoni 1860 atto 5"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-mazza-10@",
+      "slug": "salvatore-mazza-1834",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": 1834,
+      "died": 1902,
+      "bornText": "21 February 1834",
+      "diedText": "20 November 1902 (civil death index, certificate 75, a mariner, mother Giovanna Pellegrino, indexed age 68)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Nati 1834 atto 7",
+       "the parish baptism of 22 February 1834 (film 007490091, image 2431)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rgiacomo-mazza@",
+      "slug": "giacomo-mazza",
+      "name": "Giacomo Mazza",
+      "surname": "Mazza",
+      "born": 1836,
+      "died": 1902,
+      "bornText": "20 February 1836",
+      "diedText": "29 June 1902 (civil death index, certificate 32, a fisherman, mother Giovanna Pellegrino, indexed age 63)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Nati 1836 atto 3",
+       "the parish baptism of February 1836 (film 007490091, image 2439, act 3)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsebastiano-mazza-4@",
+      "slug": "sebastiano-mazza-1839",
+      "name": "Sebastiano Mazza",
+      "surname": "Mazza",
+      "born": 1839,
+      "died": null,
+      "bornText": "23 November 1839",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Riposto Nati 1839 atto 161",
+       "Riposto Matrimoni 1872 atto 34 (15 October 1872)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rmariano-mazza-4@",
+      "slug": "mariano-mazza-1842",
+      "name": "Mariano Mazza",
+      "surname": "Mazza",
+      "born": 1842,
+      "died": 1917,
+      "bornText": "8 December 1842",
+      "diedText": "21 February 1917 (at Aci Castello, civil death index, certificate 13, a mariner, mother Giovanna Pellegrino, indexed age 75)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism, 8 December 1842 (film 007490091, image 2468)",
+       "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, image 396)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Ranna-mazza@",
+      "slug": "anna-mazza-1851",
+      "name": "Anna Mazza",
+      "surname": "Mazza",
+      "born": 1851,
+      "died": null,
+      "bornText": "13 May 1851",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish baptism, 13 May 1851 (film 007490091, image 2503)",
+       "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, image 396, folio 137)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rbernardo-mazza@",
+      "slug": "bernardo-mazza",
+      "name": "Bernardo Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish marriage, 10 November 1806 (film 007490092, image 167, read at native size)",
+       "Aci Trezza parish baptisms of 1792 and 1812 (film 007490091)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rgiuseppe-mazza-3@",
+      "slug": "giuseppe-mazza-1839",
+      "name": "Giuseppe Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": 1839,
+      "bornText": "",
+      "diedText": "5 February 1839 (Aci Trezza Morti 1839 atto 3, read at the image)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza Morti 1839 atto 3",
+       "the parish burial of 5 February 1839"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rleonardo-mazza-2@",
+      "slug": "leonardo-mazza-1764",
+      "name": "Leonardo Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "",
+      "diedText": "before 27 June 1764 (the act calls him «the late»)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish marriages, 27 June 1764 (FamilySearch film 007490092, images 115-116)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rsalvatore-mazza-13@",
+      "slug": "salvatore-mazza-1764",
+      "name": "Salvatore Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 27 June 1764 (he was a groom in that year)",
+      "diedText": "before 30 June 1798 (the burial entry of his widow Venera calls her «wife of the late Salvator»)",
+      "fromRegister": true,
+      "registerSources": [
+       "Aci Trezza parish marriages, 27 June 1764 (film 007490092, images 115-116)",
+       "Aci Trezza parish baptisms 1766 to 1771 (film 007490091, images 1871, 1875, 1888 and 1899)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
      }
     ]
    },

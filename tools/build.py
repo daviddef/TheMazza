@@ -673,6 +673,13 @@ for r in _REG_NEW:
     if _pid and _pid.startswith(reg_pid[_nm][:-1]):
         reg_pid[_nm] = _pid
         _seen_pid[_pid] = _nm
+# A numbered id the ledger still reserves for a name that is no longer a register row
+# (the person was merged into the tree, as Giovanni Mazza b. 1875 was) is TAKEN: a new
+# namesake must not be handed it, or the guard below fails because the id's owner
+# changed (26 December 2026, when the Aci Trezza Mazza were added).
+for _rid, _rname in (_ledger_doc.get("names") or {}).items():
+    if _rid not in _seen_pid and _rname not in _seen_pid.values():
+        _seen_pid[_rid] = _rname
 for r in sorted(_REG_NEW, key=lambda z: z["name"]):
     if r["name"].strip() in _seen_pid.values():
         continue

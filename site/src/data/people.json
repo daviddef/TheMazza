@@ -39711,6 +39711,66 @@
   "ancGen": null
  },
  {
+  "id": "@Ralfia-mazza-2@",
+  "slug": "alfia-mazza-1812",
+  "name": "Alfia Mazza",
+  "key": "Alfia Mazza (b. 1812)",
+  "given": "Alfia",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1812,
+  "died": null,
+  "bornText": "16 June 1812",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "16 June 1812",
+    "year": 1812,
+    "place": "",
+    "text": "16 June 1812"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism, 16 June 1812 (film 007490091)",
+   "Aci Trezza Matrimoni 1837 atto 3"
+  ],
+  "registerNote": "Married Rosario Greco on 24 January 1837. Rosario Greco declared her father's death in 1839. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberata-fichera@",
+    "name": "Liberata Fichera",
+    "slug": "liberata-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Ralfia-mazza@",
   "slug": "alfia-mazza",
   "name": "Alfia Mazza",
@@ -42990,6 +43050,66 @@
   "ancGen": null
  },
  {
+  "id": "@Ranna-mazza@",
+  "slug": "anna-mazza-1851",
+  "name": "Anna Mazza",
+  "key": "Anna Mazza (b. 1851)",
+  "given": "Anna",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1851,
+  "died": null,
+  "bornText": "13 May 1851",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "13 May 1851",
+    "year": 1851,
+    "place": "",
+    "text": "13 May 1851"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism, 13 May 1851 (film 007490091, image 2503)",
+   "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, image 396, folio 137)"
+  ],
+  "registerNote": "Married Laurentius Valastro on 29 June 1871, daughter of the late Rosarius and Joanna Pellegrino. A second Anna Mazza, daughter of Salvatore Mazza and Rosaria Conti, married Joannes Castorino on 25 November 1876: a different woman. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-pellegrino@",
+    "name": "Giovanna Pellegrino",
+    "slug": "giovanna-pellegrino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Ranna-melidoni@",
   "slug": "anna-melidoni",
   "name": "Anna Melidoni",
@@ -44113,6 +44233,66 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rantonina-mazza@",
+  "slug": "antonina-mazza-1818",
+  "name": "Antonina Mazza",
+  "key": "Antonina Mazza (b. 1818)",
+  "given": "Antonina",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1818,
+  "died": null,
+  "bornText": "11 June 1818",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "11 June 1818",
+    "year": 1818,
+    "place": "",
+    "text": "11 June 1818"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism extract of 11 June 1818, filed in the marriage papers (processetto) of 1845, atto 4",
+   "Aci Trezza Matrimoni 1845 atto 4"
+  ],
+  "registerNote": "Married Ignazio Conti on 28 September 1845, aged about twenty-seven, a daughter of the late Giuseppe. She swore that she did not know where her father's father Salvadore died. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberata-fichera@",
+    "name": "Liberata Fichera",
+    "slug": "liberata-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -45731,6 +45911,57 @@
   "ancGen": null
  },
  {
+  "id": "@Rbernardo-mazza@",
+  "slug": "bernardo-mazza",
+  "name": "Bernardo Mazza",
+  "key": "Bernardo Mazza (m. 1806)",
+  "given": "Bernardo",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish marriage, 10 November 1806 (film 007490092, image 167, read at native size)",
+   "Aci Trezza parish baptisms of 1792 and 1812 (film 007490091)"
+  ],
+  "registerNote": "The act of 1806 calls him the son of the late Salvator and the late Venera Belfiore, a widower of the late Maria Patane, marrying Carmela Zappulla. His wives on record are Maria Belfiore (a son Giuseppe Salvatore Placido, baptised 6 June 1792), Maria Patane (died before November 1806), Carmela Zappulla (buried 11 June 1807) and Maria Viscuso (a son Domenico Giovanni Marco, baptised 12 October 1812); whether the Belfiore and the Patane are one woman is not shown. The Rosario Mazza who died on 15 January 1870 as the son of the late Bernardo and Carmela may be his son by Carmela Zappulla; not shown. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-musumeci@",
+    "name": "Venera Musumeci",
+    "slug": "venera-musumeci",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rcandeloro-donato@",
   "slug": "candeloro-donato",
   "name": "Candeloro Donato",
@@ -46795,6 +47026,134 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rcarmela-torrisi@",
+  "slug": "carmela-torrisi",
+  "name": "Carmela Torrisi",
+  "key": "Carmela Torrisi (b. 1781)",
+  "given": "Carmela",
+  "surname": "Torrisi",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1781,
+  "died": 1847,
+  "bornText": "10 April 1781",
+  "diedText": "31 January 1847 (Aci Trezza Morti 1847 atto 1)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "10 April 1781",
+    "year": 1781,
+    "place": "",
+    "text": "10 April 1781"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "31 January 1847 (Aci Trezza Morti 1847 atto 1)",
+    "year": 1847,
+    "place": "",
+    "text": "31 January 1847 (Aci Trezza Morti 1847 atto 1)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Castello parish baptism, 10 April 1781",
+   "Aci Castello parish marriage, 12 July 1807 (film 007490093, image 2413)",
+   "Aci Trezza Morti 1847 atto 1, read at the image"
+  ],
+  "registerNote": "Leonardo Mazza's second wife. Her death act of 1847 names her parents Salvatore Torrisi and Anna Maria Musumeci, which disagrees with her baptism and marriage acts (Domenico Torrisi and Anna Maria Patane); the baptism and the marriage agree with each other and are followed here. Born at Aci Castello, living at Aci Trezza by 1815, and a widow by 1845. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-2@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1813",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-9@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1815",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rcarmela-zappulla@",
+  "slug": "carmela-zappulla",
+  "name": "Carmela Zappulla",
+  "key": "Carmela Zappulla",
+  "given": "Carmela",
+  "surname": "Zappulla",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1789,
+  "died": 1807,
+  "bornText": "c. 1789",
+  "diedText": "11 June 1807 (parish burial, probably she: «Carmela Mazza wife of Bernardus», aged about eighteen, film 007490092, image 944, page 6)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1789",
+    "year": 1789,
+    "place": "",
+    "text": "c. 1789"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "11 June 1807 (parish burial, probably she: «Carmela Mazza wife of Bernardus», aged about eighteen, film 007490092, image 944, page 6)",
+    "year": 1807,
+    "place": "",
+    "text": "11 June 1807 (parish burial, probably she: «Carmela Mazza wife of Bernardus», aged about eighteen, film 007490092, image 944, page 6)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish marriage, 10 November 1806 (film 007490092, image 167)"
+  ],
+  "registerNote": "Married Bernardo Mazza on 10 November 1806, a widower; buried seven months later. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -54436,6 +54795,58 @@
   "ancGen": null
  },
  {
+  "id": "@Rgaetana-chiarenza@",
+  "slug": "gaetana-chiarenza",
+  "name": "Gaetana Chiarenza",
+  "key": "Gaetana Chiarenza",
+  "given": "Gaetana",
+  "surname": "Chiarenza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1775,
+  "died": 1852,
+  "bornText": "c. 1775",
+  "diedText": "12 December 1852 (Aci Trezza Morti 1852 atto 18, read at the image)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1775",
+    "year": 1775,
+    "place": "",
+    "text": "c. 1775"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "12 December 1852 (Aci Trezza Morti 1852 atto 18, read at the image)",
+    "year": 1852,
+    "place": "",
+    "text": "12 December 1852 (Aci Trezza Morti 1852 atto 18, read at the image)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "filatrice (spinner)",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Morti 1852 atto 18"
+  ],
+  "registerNote": "Born at Aci Trezza, widow of Sebastiano Mazza. The clerk writes «fu Angelo» again after her mother's name, a slip; the Tavola reads Chiarenza fu Angelo, Belfiore fu Antonia. A Chiarenza, Francesco, was the procurator for Salvatore Mazza in 1764; no act shows the relation. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgaetano-anile@",
   "slug": "gaetano-anile",
   "name": "Gaetano Anile",
@@ -55531,6 +55942,75 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiacomo-mazza@",
+  "slug": "giacomo-mazza",
+  "name": "Giacomo Mazza",
+  "key": "Giacomo Mazza (b. 1836)",
+  "given": "Giacomo",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1836,
+  "died": 1902,
+  "bornText": "20 February 1836",
+  "diedText": "29 June 1902 (civil death index, certificate 32, a fisherman, mother Giovanna Pellegrino, indexed age 63)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "20 February 1836",
+    "year": 1836,
+    "place": "",
+    "text": "20 February 1836"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "29 June 1902 (civil death index, certificate 32, a fisherman, mother Giovanna Pellegrino, indexed age 63)",
+    "year": 1902,
+    "place": "",
+    "text": "29 June 1902 (civil death index, certificate 32, a fisherman, mother Giovanna Pellegrino, indexed age 63)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "fisherman",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1836 atto 3",
+   "the parish baptism of February 1836 (film 007490091, image 2439, act 3)",
+   "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, image 396, folio 137)"
+  ],
+  "registerNote": "Written Jacob in the act of 1871, the act in which he married Maria Castorina on 6 August 1871, son of the late Rosarius and Joanna Pellegrino. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-pellegrino@",
+    "name": "Giovanna Pellegrino",
+    "slug": "giovanna-pellegrino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiacomo-nicotra-2@",
   "slug": "giacomo-nicotra-1863",
   "name": "Giacomo Nicotra",
@@ -55865,6 +56345,81 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgiovanna-pellegrino@",
+  "slug": "giovanna-pellegrino",
+  "name": "Giovanna Pellegrino",
+  "key": "Giovanna Pellegrino",
+  "given": "Giovanna",
+  "surname": "Pellegrino",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1812,
+  "died": null,
+  "bornText": "c. 1812",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1812",
+    "year": 1812,
+    "place": "",
+    "text": "c. 1812"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Matrimoni 1831 atto 3",
+   "the baptisms of her children 1834 to 1851 (film 007490091)",
+   "the civil death indexes of 1902 and 1917 (FamilySearch)"
+  ],
+  "registerNote": "Wife of Rosario Mazza. The parish baptisms write her Pellegrina; the civil acts Pellegrino. Her death is not found; the death records of three sons of 1902 and 1917 name her as their mother. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-10@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1834",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiacomo-mazza@",
+    "name": "Giacomo Mazza",
+    "slug": "giacomo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmariano-mazza-4@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-mazza@",
+    "name": "Anna Mazza",
+    "slug": "anna-mazza-1851",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -56473,6 +57028,75 @@
     "id": "@I356@",
     "name": "Annunziata Sofi",
     "slug": "annunziata-sofi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgiovanni-mazza-2@",
+  "slug": "giovanni-mazza-1813",
+  "name": "Giovanni Mazza",
+  "key": "Giovanni Mazza (b. c. 1813)",
+  "given": "Giovanni",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1813,
+  "died": 1845,
+  "bornText": "c. 1813",
+  "diedText": "8 March 1845 (Aci Trezza civil and parish acts, aged about thirty-two as read)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1813",
+    "year": 1813,
+    "place": "",
+    "text": "c. 1813"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "8 March 1845 (Aci Trezza civil and parish acts, aged about thirty-two as read)",
+    "year": 1845,
+    "place": "",
+    "text": "8 March 1845 (Aci Trezza civil and parish acts, aged about thirty-two as read)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner, later trafficante",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Matrimoni 1837 atto 9",
+   "Aci Trezza Nati 1838 atto 19, 1840 atto 2, 1841 atto 27, 1843 atto 7",
+   "the death acts of March 1845"
+  ],
+  "registerNote": "Married Giuseppa Torino (also written Torrino), nineteen, on 18 November 1837. Children: Maria (9 August 1838, died young), Giuseppe (19 February 1840), Giovanni (2 November 1841), Maria (21 February 1843, died 10 February 1845) and Sebastiana (20 November 1844). This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcarmela-torrisi@",
+    "name": "Carmela Torrisi",
+    "slug": "carmela-torrisi",
     "living": false,
     "via": "read"
    }
@@ -58688,6 +59312,104 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiuseppe-mazza-3@",
+  "slug": "giuseppe-mazza-1839",
+  "name": "Giuseppe Mazza",
+  "key": "Giuseppe Mazza (d. 1839)",
+  "given": "Giuseppe",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1839,
+  "bornText": "",
+  "diedText": "5 February 1839 (Aci Trezza Morti 1839 atto 3, read at the image)",
+  "events": [
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "5 February 1839 (Aci Trezza Morti 1839 atto 3, read at the image)",
+    "year": 1839,
+    "place": "",
+    "text": "5 February 1839 (Aci Trezza Morti 1839 atto 3, read at the image)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Morti 1839 atto 3",
+   "the parish burial of 5 February 1839",
+   "Aci Trezza processetto of 1845, atto 4",
+   "the baptisms of his children (film 007490091)"
+  ],
+  "registerNote": "Husband of Liberata Fichera. The civil act calls him the son of the late Salvadore and the late Venera, writing her surname so that it reads Musumeci. Children found: Venera Antonina Joanna (baptised 14 October 1800, probably buried 17 July 1802), Alfia (16 June 1812), Antonina (11 June 1818), Salvatore (about 1810), Sebastiano (born 21 January 1822; an earlier Sebastiano died 26 August 1820 as an infant), Giovanni (a mariner, d. 10 July 1849) and a later Venera (about 1804). His marriage to Liberata is before October 1800 and is not found in the marriage books of Aci Trezza. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-musumeci@",
+    "name": "Venera Musumeci",
+    "slug": "venera-musumeci",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rvenera-mazza-4@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1804",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfia-mazza-2@",
+    "name": "Alfia Mazza",
+    "slug": "alfia-mazza-1812",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonina-mazza@",
+    "name": "Antonina Mazza",
+    "slug": "antonina-mazza-1818",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-11@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-3@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1822",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiuseppe-mazza-2@",
   "slug": "giuseppe-mazza-2",
   "name": "Giuseppe Mazza",
@@ -60160,6 +60882,61 @@
   "ancGen": null
  },
  {
+  "id": "@Rgrazia-ligresti@",
+  "slug": "grazia-ligresti",
+  "name": "Grazia Ligresti",
+  "key": "Grazia Ligresti",
+  "given": "Grazia",
+  "surname": "Ligresti",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1814,
+  "died": null,
+  "bornText": "c. 1814",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1814",
+    "year": 1814,
+    "place": "",
+    "text": "c. 1814"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Riposto Nati 1839 atto 161",
+   "Aci Trezza Nati 1851 atto 10 and 1855 atto 9",
+   "Aci Trezza Morti 1847 atto 31 and 1855 atto 15",
+   "Riposto Matrimoni 1872 atto 34"
+  ],
+  "registerNote": "Wife of Salvatore Mazza (b. c. 1810, son of Sebastiano). Her own parents and death are not found. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsebastiano-mazza-4@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgrazia-mazza@",
   "slug": "grazia-mazza-1876",
   "name": "Grazia Mazza",
@@ -61338,6 +62115,149 @@
   "ancGen": null
  },
  {
+  "id": "@Rleonardo-mazza@",
+  "slug": "leonardo-mazza-1767",
+  "name": "Leonardo Mazza",
+  "key": "Leonardo Mazza (b. 1767)",
+  "given": "Leonardo",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1767,
+  "died": null,
+  "bornText": "1767",
+  "diedText": "before 8 March 1845 (his son's death act calls him «the late Leonardo»); no burial of his found",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "1767",
+    "year": 1767,
+    "place": "",
+    "text": "1767"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 8 March 1845 (his son's death act calls him «the late Leonardo»); no burial of his found"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptisms (film 007490091, image 1875)",
+   "Aci Castello parish marriage of 12 July 1807 (film 007490093, image 2413)",
+   "Aci Trezza Matrimoni 1831 atto 3 and 1837 atto 9"
+  ],
+  "registerNote": "Married first Maria Patane (she died 11 December 1804) and then, on 12 July 1807 at Aci Castello, Carmela Torrisi; the act of 1807 calls him the son of the late Salvator and Venera Belfiore Children: by Maria Patane, Venera (1796), Salvator (1799), Maria (1802) and Joanna (1804), all of whom died as infants; by Carmela Torrisi, Rosario (1809), Giovanni (about 1813), Salvatore (1815) and Giuseppe (1819). This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-musumeci@",
+    "name": "Venera Musumeci",
+    "slug": "venera-musumeci",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-2@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1813",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-9@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1815",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rleonardo-mazza-2@",
+  "slug": "leonardo-mazza-1764",
+  "name": "Leonardo Mazza",
+  "key": "Leonardo Mazza (d. before 1764)",
+  "given": "Leonardo",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "before 27 June 1764 (the act calls him «the late»)",
+  "events": [
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 27 June 1764 (the act calls him «the late»)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish marriages, 27 June 1764 (FamilySearch film 007490092, images 115-116)"
+  ],
+  "registerNote": "The earliest Mazza of this family named in any act. Where he came from is not stated. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rleonardo-patane-2@",
   "slug": "leonardo-patane-1843",
   "name": "Leonardo Patane",
@@ -61560,6 +62480,96 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rliberata-fichera@",
+  "slug": "liberata-fichera",
+  "name": "Liberata Fichera",
+  "key": "Liberata Fichera",
+  "given": "Liberata",
+  "surname": "Fichera",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": 1779,
+  "died": 1855,
+  "bornText": "c. 1779",
+  "diedText": "12 December 1855 (Aci Trezza Morti 1855 atto 47, read at the image; the parish buries her the same day, number 47)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1779",
+    "year": 1779,
+    "place": "",
+    "text": "c. 1779"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "12 December 1855 (Aci Trezza Morti 1855 atto 47, read at the image; the parish buries her the same day, number 47)",
+    "year": 1855,
+    "place": "",
+    "text": "12 December 1855 (Aci Trezza Morti 1855 atto 47, read at the image; the parish buries her the same day, number 47)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "filatrice (spinner)",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Morti 1855 atto 47",
+   "the parish burial of December 1855",
+   "the baptisms of her children 1800 to 1822"
+  ],
+  "registerNote": "Widow of Giuseppe Mazza. Atto 30 of 3 October 1855 is another woman of the same name (widow of Sebastiano Patane), and the copy of it in her son's marriage papers of 1860 is of the wrong woman. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rvenera-mazza-4@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1804",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfia-mazza-2@",
+    "name": "Alfia Mazza",
+    "slug": "alfia-mazza-1812",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonina-mazza@",
+    "name": "Antonina Mazza",
+    "slug": "antonina-mazza-1818",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-11@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-3@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1822",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -64366,6 +65376,58 @@
   "ancGen": null
  },
  {
+  "id": "@Rmaria-patane-4@",
+  "slug": "maria-patane-1844",
+  "name": "Maria Patane",
+  "key": "Maria Patane (b. c. 1844)",
+  "given": "Maria",
+  "surname": "Patane",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1844,
+  "died": 1873,
+  "bornText": "c. 1844",
+  "diedText": "1873 (as an earlier row of this archive reads it from the index of her husband's second marriage)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1844",
+    "year": 1844,
+    "place": "",
+    "text": "c. 1844"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "1873 (as an earlier row of this archive reads it from the index of her husband's second marriage)",
+    "year": 1873,
+    "place": "",
+    "text": "1873 (as an earlier row of this archive reads it from the index of her husband's second marriage)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Matrimoni 1863 atto 6 and its processetto (a reader's reading of the promessa)"
+  ],
+  "registerNote": "Wife of Salvatore Mazza (b. 1834). Her father was dead by 1863; her mother consented to the marriage. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rmaria-patane@",
   "slug": "maria-patane",
   "name": "Maria Patane",
@@ -64479,6 +65541,59 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-patane-5@",
+  "slug": "maria-patane-1772",
+  "name": "Maria Patane",
+  "key": "Maria Patane (wife of Leonardo Mazza)",
+  "given": "Maria",
+  "surname": "Patane",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1772,
+  "died": 1804,
+  "bornText": "c. 1772",
+  "diedText": "11 December 1804 (Aci Trezza parish burial, film 007490092, image 910, page 49)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1772",
+    "year": 1772,
+    "place": "",
+    "text": "c. 1772"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "11 December 1804 (Aci Trezza parish burial, film 007490092, image 910, page 49)",
+    "year": 1804,
+    "place": "",
+    "text": "11 December 1804 (Aci Trezza parish burial, film 007490092, image 910, page 49)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptisms 1798 to 1804 (film 007490091)",
+   "parish burial of 11 December 1804 (film 007490092, image 910)"
+  ],
+  "registerNote": "Leonardo Mazza's first wife. Bernardo Mazza's marriage act of 1806 also calls his first wife Maria Patane; two brothers with a first wife of the same name are not shown to be one woman. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -65669,6 +66784,75 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 7
+ },
+ {
+  "id": "@Rmariano-mazza-4@",
+  "slug": "mariano-mazza-1842",
+  "name": "Mariano Mazza",
+  "key": "Mariano Mazza (b. 1842)",
+  "given": "Mariano",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1842,
+  "died": 1917,
+  "bornText": "8 December 1842",
+  "diedText": "21 February 1917 (at Aci Castello, civil death index, certificate 13, a mariner, mother Giovanna Pellegrino, indexed age 75)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "8 December 1842",
+    "year": 1842,
+    "place": "",
+    "text": "8 December 1842"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "21 February 1917 (at Aci Castello, civil death index, certificate 13, a mariner, mother Giovanna Pellegrino, indexed age 75)",
+    "year": 1917,
+    "place": "",
+    "text": "21 February 1917 (at Aci Castello, civil death index, certificate 13, a mariner, mother Giovanna Pellegrino, indexed age 75)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism, 8 December 1842 (film 007490091, image 2468)",
+   "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, image 396)",
+   "the civil death index of 1917"
+  ],
+  "registerNote": "Named in the marriage acts of 1871 as a son of the late Rosarius and Joanna Pellegrino. His wife is indexed in 1917 as Giuseppa Fozzisi (the index's spelling); his marriage act is not found. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-pellegrino@",
+    "name": "Giovanna Pellegrino",
+    "slug": "giovanna-pellegrino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rmariano-mazza-3@",
@@ -71197,6 +72381,105 @@
   "ancGen": null
  },
  {
+  "id": "@Rrosario-mazza-2@",
+  "slug": "rosario-mazza-1809",
+  "name": "Rosario Mazza",
+  "key": "Rosario Mazza (b. 1809)",
+  "given": "Rosario",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1809,
+  "died": null,
+  "bornText": "13 July 1809",
+  "diedText": "before 29 June 1871 (his children's marriage acts of 1871 call him «the late»); possibly 15 January 1870 (see the note)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "13 July 1809",
+    "year": 1809,
+    "place": "",
+    "text": "13 July 1809"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 29 June 1871 (his children's marriage acts of 1871 call him «the late»); possibly 15 January 1870 (see the note)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Castello parish baptism, 13 July 1809, page 123 (film 007490093, image 2429)",
+   "Aci Trezza Matrimoni 1831 atto 3 (17 November 1831)",
+   "Aci Trezza Nati 1834 atto 7, 1836 atto 3, 1842 atto 25, and the parish baptisms of 1834, 1836, 1842 and 1851 (film 007490091)",
+   "Aci Trezza Matrimoni 1871 (film 007490092, volume 16, images 396 and following)"
+  ],
+  "registerNote": "Born at Aci Castello and living at Aci Trezza. Married Giovanna Pellegrino there on 17 November 1831, aged twenty-two. Their children found in acts: Salvatore (1834), Giacomo (1836), Giovanni (1839, died 17 August 1856), Mariano (1842), Leonardo (1845), Carmela (1847), Maria (1849), Anna (1851), Alfio (1854, died 15 August 1862) and a second Maria (1855); a Maria died on 13 March 1855. A death of 15 January 1870 at Aci Trezza names a Rosario Mazza aged about sixty as the son of the late Bernardo and Carmela; the age fits him exactly but the parents do not, and the two are not merged. His own death act is the civil act of 1870 at Aci Castello, not yet read. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcarmela-torrisi@",
+    "name": "Carmela Torrisi",
+    "slug": "carmela-torrisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-10@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1834",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiacomo-mazza@",
+    "name": "Giacomo Mazza",
+    "slug": "giacomo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmariano-mazza-4@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-mazza@",
+    "name": "Anna Mazza",
+    "slug": "anna-mazza-1851",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rrosario-mazza@",
   "slug": "rosario-mazza-1883",
   "name": "Rosario Mazza",
@@ -73368,6 +74651,65 @@
   "ancGen": null
  },
  {
+  "id": "@Rsalvatore-mazza-9@",
+  "slug": "salvatore-mazza-1815",
+  "name": "Salvatore Mazza",
+  "key": "Salvatore Mazza (b. 1815)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1815,
+  "died": null,
+  "bornText": "4 February 1815",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "4 February 1815",
+    "year": 1815,
+    "place": "",
+    "text": "4 February 1815"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism, 4 February 1815 (film 007490091, volume of 1794 to 1820)"
+  ],
+  "registerNote": "Untraced after his baptism. A Salvatore Mazza, a son of Leonardo, twenty-two, married a widow called Teresa on 7 August 1838 (Matrimoni 1838 atto 7, the father written Bernardo); that he is this child is probable and not shown. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcarmela-torrisi@",
+    "name": "Carmela Torrisi",
+    "slug": "carmela-torrisi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsalvatore-mazza-8@",
   "slug": "salvatore-mazza-1827",
   "name": "Salvatore Mazza",
@@ -73414,6 +74756,76 @@
     "id": "@Rdomenica-cavallaro@",
     "name": "Domenica Cavallaro",
     "slug": "domenica-cavallaro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-mazza-10@",
+  "slug": "salvatore-mazza-1834",
+  "name": "Salvatore Mazza",
+  "key": "Salvatore Mazza (b. 1834)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1834,
+  "died": 1902,
+  "bornText": "21 February 1834",
+  "diedText": "20 November 1902 (civil death index, certificate 75, a mariner, mother Giovanna Pellegrino, indexed age 68)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "21 February 1834",
+    "year": 1834,
+    "place": "",
+    "text": "21 February 1834"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "20 November 1902 (civil death index, certificate 75, a mariner, mother Giovanna Pellegrino, indexed age 68)",
+    "year": 1902,
+    "place": "",
+    "text": "20 November 1902 (civil death index, certificate 75, a mariner, mother Giovanna Pellegrino, indexed age 68)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1834 atto 7",
+   "the parish baptism of 22 February 1834 (film 007490091, image 2431)",
+   "Aci Trezza Matrimoni 1863 atto 6 and its processetto",
+   "Nati 1864 atto 25"
+  ],
+  "registerNote": "Married Maria Patane on 30 August 1863, aged twenty-nine. Children: Giovanna (7 September 1864) and Rosario (18 December 1865); his second wife, indexed as Sebastiana Bazzurro, appears in the death index of 1902 (the index's spelling). The third name in his baptism reads Bernardus, possibly his father's father's name, a reading and not a finding. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-pellegrino@",
+    "name": "Giovanna Pellegrino",
+    "slug": "giovanna-pellegrino",
     "living": false,
     "via": "read"
    }
@@ -73884,6 +75296,222 @@
    }
   ],
   "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-mazza-11@",
+  "slug": "salvatore-mazza-1810",
+  "name": "Salvatore Mazza",
+  "key": "Salvatore Mazza (b. c. 1810, son of Giuseppe)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1810,
+  "died": null,
+  "bornText": "c. 1810",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1810",
+    "year": 1810,
+    "place": "",
+    "text": "c. 1810"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Matrimoni 1838 atto 2",
+   "Aci Trezza Nati 1839 atto 14, 1840 atto 14, 1844 atto 21",
+   "Aci Trezza Morti 1839 atto 12"
+  ],
+  "registerNote": "Married Rosaria Conti (also written Giovanna Conte) on 18 February 1838. Children: Liberata (2 April 1839, died at four months), Giuseppe (25 August 1840) and Giovanna (7 October 1844). He is a different man from the Salvatore Mazza who married Grazia Ligresti at Riposto in 1835: the two are first cousins of the same age, named for the same grandfather, and must not be merged. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberata-fichera@",
+    "name": "Liberata Fichera",
+    "slug": "liberata-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-mazza-12@",
+  "slug": "salvatore-mazza-1810-2",
+  "name": "Salvatore Mazza",
+  "key": "Salvatore Mazza (b. c. 1810, son of Sebastiano)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1810,
+  "died": null,
+  "bornText": "c. 1810",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1810",
+    "year": 1810,
+    "place": "",
+    "text": "c. 1810"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "sailor, then mariner and trafficante",
+  "sources": [],
+  "registerSources": [
+   "Riposto Matrimoni 1835 atto 8",
+   "Riposto Nati 1839 atto 161, 1842 atto 11, 1843 atto 97",
+   "Aci Trezza Nati 1851 atto 10 and 1855 atto 9",
+   "Aci Trezza Morti 1847 atto 31 and 1855 atto 15",
+   "Riposto Matrimoni 1872 atto 34"
+  ],
+  "registerNote": "Married Grazia Ligresti at Riposto in 1835; they lived at Riposto until 1843 and at Aci Trezza by 1847. His mother is probably Gaetana Chiarenza (not read in the act). Children found: Gaetana (about 1837), Sebastiano (1839), Filippa (1842), Caterina (1843, died 1847), Giovanni (26 March 1851) and Giuseppe (18 May 1855, died 27 June 1855). This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsebastiano-mazza-2@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1771",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rsebastiano-mazza-4@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-mazza-13@",
+  "slug": "salvatore-mazza-1764",
+  "name": "Salvatore Mazza",
+  "key": "Salvatore Mazza (m. 1764)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 27 June 1764 (he was a groom in that year)",
+  "diedText": "before 30 June 1798 (the burial entry of his widow Venera calls her «wife of the late Salvator»)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 27 June 1764 (he was a groom in that year)"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 30 June 1798 (the burial entry of his widow Venera calls her «wife of the late Salvator»)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish marriages, 27 June 1764 (film 007490092, images 115-116)",
+   "Aci Trezza parish baptisms 1766 to 1771 (film 007490091, images 1871, 1875, 1888 and 1899)",
+   "parish burial of his widow, 30 June 1798 (film 007490092, image 885)"
+  ],
+  "registerNote": "Married by procuration on 27 June 1764 Venera Musumeci, widow of Giovanni Belfiore; the proxy was drawn at Valletta, Malta, on 19 May 1764 and a Franciscus Chiarenza acted for him. Children baptised at Aci Trezza: a daughter Angela Agatha (26 May 1766), Leonardo (1767), Ignazio (10 February 1770, buried 30 April 1770, about two months old) and Sebastiano (7 September 1771); a child of 22 March 1774 whose names are not settled (Antoninus, Joseph or Joannes). Giuseppe (d. 1839) and Bernardo (m. 1806) are named as his sons in their own acts, but their baptisms are not found. The Venera Belfiore of his sons' acts and the Venera Musumeci of this one are the same woman. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rleonardo-mazza-2@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1764",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-2@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1771",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rbernardo-mazza@",
+    "name": "Bernardo Mazza",
+    "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -75687,6 +77315,213 @@
   "ancGen": null
  },
  {
+  "id": "@Rsebastiano-mazza-2@",
+  "slug": "sebastiano-mazza-1771",
+  "name": "Sebastiano Mazza",
+  "key": "Sebastiano Mazza (b. 1771)",
+  "given": "Sebastiano",
+  "surname": "Mazza",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": 1771,
+  "died": 1837,
+  "bornText": "7 September 1771",
+  "diedText": "30 January 1837 (Aci Trezza Morti 1837 atto 2, read at the image, aged sixty-six as read)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "7 September 1771",
+    "year": 1771,
+    "place": "",
+    "text": "7 September 1771"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "30 January 1837 (Aci Trezza Morti 1837 atto 2, read at the image, aged sixty-six as read)",
+    "year": 1837,
+    "place": "",
+    "text": "30 January 1837 (Aci Trezza Morti 1837 atto 2, read at the image, aged sixty-six as read)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "trafficante (trader)",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism, 7 September 1771",
+   "Aci Trezza Morti 1837 atto 2",
+   "the parish burial of 30 January 1837",
+   "Riposto Matrimoni 1835 atto 8"
+  ],
+  "registerNote": "Husband of Gaetana Chiarenza. His death act calls him the son of the late Salvadore and the late Venera Belfiore. He was the groom's father in the Riposto marriage of 1835 (atto 8) of Salvatore Mazza and Grazia Ligresti. The declarant of his death, Orazio Belfiore, shares his mother's surname, as does Gaetana's mother's, so the couple were probably related through the Belfiore (as read, not proved). This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-musumeci@",
+    "name": "Venera Musumeci",
+    "slug": "venera-musumeci",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-12@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810-2",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsebastiano-mazza-3@",
+  "slug": "sebastiano-mazza-1822",
+  "name": "Sebastiano Mazza",
+  "key": "Sebastiano Mazza (b. 1822)",
+  "given": "Sebastiano",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1822,
+  "died": 1874,
+  "bornText": "21 January 1822",
+  "diedText": "27 May 1874 (parish book, aged about fifty, Aci Trezza)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "21 January 1822",
+    "year": 1822,
+    "place": "",
+    "text": "21 January 1822"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "27 May 1874 (parish book, aged about fifty, Aci Trezza)",
+    "year": 1874,
+    "place": "",
+    "text": "27 May 1874 (parish book, aged about fifty, Aci Trezza)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "mariner",
+  "sources": [],
+  "registerSources": [
+   "Birth act 19 of 1822 (Aci Sant'Antonio e Filippo)",
+   "Aci Trezza Matrimoni 1860 atto 5",
+   "the parish burial of 1874 (film 007490092, image 1255, page 45)"
+  ],
+  "registerNote": "Married Giuseppa Caruso on 5 August 1860. He is not the Sebastiano Mazza born at Riposto in 1839; the marriage act's age (thirty-nine) is a year too many. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberata-fichera@",
+    "name": "Liberata Fichera",
+    "slug": "liberata-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsebastiano-mazza-4@",
+  "slug": "sebastiano-mazza-1839",
+  "name": "Sebastiano Mazza",
+  "key": "Sebastiano Mazza (b. 1839)",
+  "given": "Sebastiano",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1839,
+  "died": null,
+  "bornText": "23 November 1839",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "23 November 1839",
+    "year": 1839,
+    "place": "",
+    "text": "23 November 1839"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "sailor",
+  "sources": [],
+  "registerSources": [
+   "Riposto Nati 1839 atto 161",
+   "Riposto Matrimoni 1872 atto 34 (15 October 1872)"
+  ],
+  "registerNote": "Married Sebastiana Arezzi at Riposto on 15 October 1872, aged thirty-two as read, son of Salvatore (read as dead) and Grazia (read Liguori). Not the Sebastiano Mazza born at Aci Trezza in 1822. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rsalvatore-mazza-12@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgrazia-ligresti@",
+    "name": "Grazia Ligresti",
+    "slug": "grazia-ligresti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsebastiano-mazza@",
   "slug": "sebastiano-mazza-1892",
   "name": "Sebastiano Mazza",
@@ -77473,6 +79308,75 @@
   "ancGen": null
  },
  {
+  "id": "@Rvenera-mazza-4@",
+  "slug": "venera-mazza-1804",
+  "name": "Venera Mazza",
+  "key": "Venera Mazza (b. c. 1804)",
+  "given": "Venera",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1804,
+  "died": 1862,
+  "bornText": "c. 1804",
+  "diedText": "25 May 1862 (Aci Trezza Morti 1862 atto 4, read at the image, aged sixty-two as read)",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "c. 1804",
+    "year": 1804,
+    "place": "",
+    "text": "c. 1804"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "25 May 1862 (Aci Trezza Morti 1862 atto 4, read at the image, aged sixty-two as read)",
+    "year": 1862,
+    "place": "",
+    "text": "25 May 1862 (Aci Trezza Morti 1862 atto 4, read at the image, aged sixty-two as read)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Morti 1862 atto 4",
+   "Aci Trezza Matrimoni 1851 atto 4, 1856 atti 5 and 14 and 1863 atto 3",
+   "the marriage with Giacomo Patane (film 007490092, image 206, page 62)"
+  ],
+  "registerNote": "Wife of Giacomo Patane, son of Salvatore Patane and Valeria Grillo; the marriage act is of 1819 or 1821 (the head of the act and the dates in it do not agree). Children: Rosaria, Salvatore, Giovanni, Sebastiano, Giovanna, Alfio, Liberato, Lucia and Giuseppe Patane, from about 1824 to 1844. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberata-fichera@",
+    "name": "Liberata Fichera",
+    "slug": "liberata-fichera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rvenera-mazza@",
   "slug": "venera-mazza",
   "name": "Venera Mazza",
@@ -77773,6 +79677,80 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 6
+ },
+ {
+  "id": "@Rvenera-musumeci@",
+  "slug": "venera-musumeci",
+  "name": "Venera Musumeci",
+  "key": "Venera Musumeci",
+  "given": "Venera",
+  "surname": "Musumeci",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": 1798,
+  "bornText": "",
+  "diedText": "30 June 1798 (parish burial, aged about sixty as read, «wife of the late Salvator»)",
+  "events": [
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "30 June 1798 (parish burial, aged about sixty as read, «wife of the late Salvator»)",
+    "year": 1798,
+    "place": "",
+    "text": "30 June 1798 (parish burial, aged about sixty as read, «wife of the late Salvator»)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish marriages, 27 June 1764 (film 007490092, images 115-116)",
+   "parish burial 30 June 1798 (film 007490092, image 885)"
+  ],
+  "registerNote": "A widow when she married Salvatore Mazza by procuration in 1764. Her sons' acts write her surname Belfiore, her first husband's name (the acts of 1806, 1807 and 1837), or Musumeci, her own (1839): one woman, not two. This family is NOT joined to the Piedimonte or Linguaglossa line of this archive: no act names Innocenzio Mazza or Mascali, and none ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-2@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1771",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rbernardo-mazza@",
+    "name": "Bernardo Mazza",
+    "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rvenera-nicotra@",

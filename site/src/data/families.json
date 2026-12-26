@@ -1,8 +1,8 @@
 [
  {
   "surname": "Mazza",
-  "n": 172,
-  "dead": 159,
+  "n": 192,
+  "dead": 179,
   "living": 13,
   "first": 1748,
   "last": 2012,
@@ -83,8 +83,8 @@
  },
  {
   "surname": "Patane",
-  "n": 38,
-  "dead": 38,
+  "n": 40,
+  "dead": 40,
   "living": 0,
   "first": 1766,
   "last": 1889,
@@ -307,6 +307,17 @@
   ]
  },
  {
+  "surname": "Fichera",
+  "n": 7,
+  "dead": 7,
+  "living": 0,
+  "first": 1779,
+  "last": 1872,
+  "places": [
+   "Linguaglossa"
+  ]
+ },
+ {
   "surname": "Sorbello",
   "n": 7,
   "dead": 7,
@@ -389,17 +400,6 @@
   "last": 1867,
   "places": [
    "Piedimonte Etneo"
-  ]
- },
- {
-  "surname": "Fichera",
-  "n": 6,
-  "dead": 6,
-  "living": 0,
-  "first": 1825,
-  "last": 1872,
-  "places": [
-   "Linguaglossa"
   ]
  },
  {
@@ -585,6 +585,17 @@
   "first": null,
   "last": null,
   "places": []
+ },
+ {
+  "surname": "Torrisi",
+  "n": 3,
+  "dead": 3,
+  "living": 0,
+  "first": 1781,
+  "last": 1930,
+  "places": [
+   "Giarre"
+  ]
  },
  {
   "surname": "Pellagrini",
@@ -786,17 +797,6 @@
   "first": null,
   "last": null,
   "places": []
- },
- {
-  "surname": "Torrisi",
-  "n": 2,
-  "dead": 2,
-  "living": 0,
-  "first": 1810,
-  "last": 1930,
-  "places": [
-   "Giarre"
-  ]
  },
  {
   "surname": "Fragala",
@@ -1082,6 +1082,17 @@
   "living": 0,
   "first": 1814,
   "last": 1823,
+  "places": [
+   "Giarre"
+  ]
+ },
+ {
+  "surname": "Musumeci",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1798,
+  "last": 1798,
   "places": [
    "Giarre"
   ]
@@ -1991,6 +2002,15 @@
   ]
  },
  {
+  "surname": "Zappulla",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1789,
+  "last": 1807,
+  "places": []
+ },
+ {
   "surname": "Capucetti",
   "n": 1,
   "dead": 1,
@@ -2123,6 +2143,15 @@
   ]
  },
  {
+  "surname": "Chiarenza",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1775,
+  "last": 1852,
+  "places": []
+ },
+ {
   "surname": "Bonanno",
   "n": 1,
   "dead": 1,
@@ -2143,6 +2172,15 @@
   "places": [
    "Scilla"
   ]
+ },
+ {
+  "surname": "Pellegrino",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1812,
+  "last": 1812,
+  "places": []
  },
  {
   "surname": "Nicolosi",
@@ -2187,6 +2225,15 @@
   "places": [
    "Piedimonte Etneo"
   ]
+ },
+ {
+  "surname": "Ligresti",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1814,
+  "last": 1814,
+  "places": []
  },
  {
   "surname": "Bella",
@@ -2326,17 +2373,6 @@
   "first": null,
   "last": null,
   "places": []
- },
- {
-  "surname": "Musumeci",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": null,
-  "last": null,
-  "places": [
-   "Giarre"
-  ]
  },
  {
   "surname": "Alfonzetti",

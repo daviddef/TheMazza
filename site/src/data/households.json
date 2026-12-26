@@ -713,6 +713,37 @@
   "born": 1766
  },
  {
+  "name": "Leonardo Mazza",
+  "head": "leonardo-mazza-1767",
+  "headId": "@Rleonardo-mazza@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-2@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1813",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-9@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1815",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1767
+ },
+ {
   "name": "Nicola Prostamo & Giuseppa Muzzi",
   "head": "nicola-prostamo",
   "headId": "@I228@",
@@ -747,6 +778,23 @@
   ],
   "place": "Briatico, Vibo Valentia, Calabria",
   "born": 1768
+ },
+ {
+  "name": "Sebastiano Mazza",
+  "head": "sebastiano-mazza-1771",
+  "headId": "@Rsebastiano-mazza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-12@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810-2",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1771
  },
  {
   "name": "Giuseppa Pulvirenti",
@@ -942,6 +990,51 @@
   "born": 1778
  },
  {
+  "name": "Liberata Fichera",
+  "head": "liberata-fichera",
+  "headId": "@Rliberata-fichera@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-mazza-4@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1804",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfia-mazza-2@",
+    "name": "Alfia Mazza",
+    "slug": "alfia-mazza-1812",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonina-mazza@",
+    "name": "Antonina Mazza",
+    "slug": "antonina-mazza-1818",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-11@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-3@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1822",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1779
+ },
+ {
   "name": "Giachino Sorbello",
   "head": "giachino-sorbello",
   "headId": "@Rgiachino-sorbello@",
@@ -1002,6 +1095,37 @@
   ],
   "place": "Giarre",
   "born": 1780
+ },
+ {
+  "name": "Carmela Torrisi",
+  "head": "carmela-torrisi",
+  "headId": "@Rcarmela-torrisi@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rrosario-mazza-2@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-2@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1813",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-9@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1815",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1781
  },
  {
   "name": "Alfio Nicotra",
@@ -2882,6 +3006,44 @@
   "born": 1809
  },
  {
+  "name": "Rosario Mazza",
+  "head": "rosario-mazza-1809",
+  "headId": "@Rrosario-mazza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-10@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1834",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiacomo-mazza@",
+    "name": "Giacomo Mazza",
+    "slug": "giacomo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmariano-mazza-4@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-mazza@",
+    "name": "Anna Mazza",
+    "slug": "anna-mazza-1851",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1809
+ },
+ {
   "name": "Rosario Nicotra",
   "head": "rosario-nicotra-1809",
   "headId": "@Rrosario-nicotra-7@",
@@ -2969,6 +3131,23 @@
    }
   ],
   "place": "Giarre",
+  "born": 1810
+ },
+ {
+  "name": "Salvatore Mazza",
+  "head": "salvatore-mazza-1810-2",
+  "headId": "@Rsalvatore-mazza-12@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiano-mazza-4@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": 1810
  },
  {
@@ -3100,6 +3279,44 @@
   "born": 1812
  },
  {
+  "name": "Giovanna Pellegrino",
+  "head": "giovanna-pellegrino",
+  "headId": "@Rgiovanna-pellegrino@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-10@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1834",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiacomo-mazza@",
+    "name": "Giacomo Mazza",
+    "slug": "giacomo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmariano-mazza-4@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ranna-mazza@",
+    "name": "Anna Mazza",
+    "slug": "anna-mazza-1851",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1812
+ },
+ {
   "name": "Giuseppa Nicolosi",
   "head": "giuseppa-nicolosi",
   "headId": "@Rgiuseppa-nicolosi@",
@@ -3129,6 +3346,23 @@
   ],
   "place": "Giarre",
   "born": 1813
+ },
+ {
+  "name": "Grazia Ligresti",
+  "head": "grazia-ligresti",
+  "headId": "@Rgrazia-ligresti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsebastiano-mazza-4@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1814
  },
  {
   "name": "Maria Vasti",
@@ -14853,6 +15087,51 @@
   "born": null
  },
  {
+  "name": "Giuseppe Mazza",
+  "head": "giuseppe-mazza-1839",
+  "headId": "@Rgiuseppe-mazza-3@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-mazza-4@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1804",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfia-mazza-2@",
+    "name": "Alfia Mazza",
+    "slug": "alfia-mazza-1812",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonina-mazza@",
+    "name": "Antonina Mazza",
+    "slug": "antonina-mazza-1818",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-11@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1810",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-3@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1822",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Giuseppe Morabito",
   "head": "giuseppe-morabito",
   "headId": "@Rgiuseppe-morabito@",
@@ -15027,6 +15306,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Leonardo Mazza",
+  "head": "leonardo-mazza-1764",
+  "headId": "@Rleonardo-mazza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-mazza-13@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1764",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {
@@ -15932,6 +16228,44 @@
   "born": null
  },
  {
+  "name": "Salvatore Mazza",
+  "head": "salvatore-mazza-1764",
+  "headId": "@Rsalvatore-mazza-13@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-2@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1771",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rbernardo-mazza@",
+    "name": "Bernardo Mazza",
+    "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Santa Dajdone",
   "head": "santa-dajdone",
   "headId": "@Rsanta-dajdone@",
@@ -16151,6 +16485,44 @@
    }
   ],
   "place": "Mascali",
+  "born": null
+ },
+ {
+  "name": "Venera Musumeci",
+  "head": "venera-musumeci",
+  "headId": "@Rvenera-musumeci@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rleonardo-mazza@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1767",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-3@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-2@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1771",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rbernardo-mazza@",
+    "name": "Bernardo Mazza",
+    "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {
