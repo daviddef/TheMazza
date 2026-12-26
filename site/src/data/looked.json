@@ -3,11 +3,14 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "c780f4fdccab2fc6",
-"site/src/data/people.json": "5a6d730582d32bcd",
-"site/src/data/families.json": "a6c0ada590e6586b",
-"data/tree-page/atlas-data.json": "99c6d410299c956c",
+"site/src/data/searched.json": "3a1b29e8b5683c6b",
+"site/src/data/people.json": "4ece1833d9b8eba9",
+"site/src/data/families.json": "f5d5e9da33383605",
+"data/tree-page/atlas-data.json": "eca2990e273bc40d",
 "data/tree-page/place_map.json": "c852a13d43202967"
+},
+"living": {
+"names": 289
 },
 "surnameKey": {
 "anile": "anile",
@@ -65,6 +68,7 @@
 "spina": "spina",
 "suderi": "suderi",
 "sudero": "suderi",
+"torrisi": "torrisi",
 "toscano": "toscano",
 "trovato": "trovato",
 "ventrice": "ventrice",
@@ -119,6 +123,7 @@
 "sorbello": "Sorbello",
 "spina": "Spina",
 "suderi": "Suderi",
+"torrisi": "Torrisi",
 "toscano": "Toscano",
 "trovato": "Trovato",
 "ventrice": "Ventrice",
@@ -1543,7 +1548,8 @@
 "surnames": [
 "daidone",
 "grasso",
-"nicotra"
+"nicotra",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -1560,6 +1566,9 @@
 "nicotra": [
 "missed",
 "Lecota"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -4280,7 +4289,8 @@
 "outcome": "nothing",
 "surnames": [
 "mazza",
-"nicotra"
+"nicotra",
+"torrisi"
 ],
 "places": [
 "piedimonteetneo"
@@ -4295,6 +4305,9 @@
 "nicotra": [
 "missed",
 "Lecota"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -4329,7 +4342,8 @@
 "outcome": "yield",
 "surnames": [
 "mazza",
-"nicotra"
+"nicotra",
+"torrisi"
 ],
 "places": [
 "piedimonteetneo"
@@ -6293,7 +6307,8 @@
 "patane",
 "pulvirenti",
 "russo",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "piedimonteetneo"
@@ -6329,6 +6344,9 @@
 "unknown"
 ],
 "suderi": [
+"unknown"
+],
+"torrisi": [
 "unknown"
 ]
 }
@@ -7632,7 +7650,8 @@
 "mazza",
 "patane",
 "pennisi",
-"sorbello"
+"sorbello",
+"torrisi"
 ],
 "places": [
 "piedimonteetneo"
@@ -7708,7 +7727,8 @@
 "surnames": [
 "barbagallo",
 "mazza",
-"patane"
+"patane",
+"torrisi"
 ],
 "places": [
 "piedimonteetneo"
@@ -7724,6 +7744,9 @@
 ],
 "patane": [
 "covered"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -13019,6 +13042,7 @@
 "fichera",
 "mazza",
 "raiti",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13040,6 +13064,9 @@
 "covered"
 ],
 "raiti": [
+"unknown"
+],
+"torrisi": [
 "unknown"
 ],
 "toscano": [
@@ -13123,6 +13150,7 @@
 "fichera",
 "mazza",
 "raiti",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13146,6 +13174,9 @@
 "raiti": [
 "unknown"
 ],
+"torrisi": [
+"unknown"
+],
 "toscano": [
 "covered"
 ]
@@ -13167,6 +13198,7 @@
 "fichera",
 "mazza",
 "raiti",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13188,6 +13220,9 @@
 "covered"
 ],
 "raiti": [
+"unknown"
+],
+"torrisi": [
 "unknown"
 ],
 "toscano": [
@@ -13212,6 +13247,7 @@
 "fichera",
 "mazza",
 "raiti",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13236,6 +13272,9 @@
 "covered"
 ],
 "raiti": [
+"unknown"
+],
+"torrisi": [
 "unknown"
 ],
 "toscano": [
@@ -13300,6 +13339,7 @@
 "faro",
 "fichera",
 "mazza",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13346,6 +13386,7 @@
 "faro",
 "fichera",
 "mazza",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -13365,6 +13406,9 @@
 ],
 "mazza": [
 "covered"
+],
+"torrisi": [
+"unknown"
 ],
 "toscano": [
 "covered"
@@ -16245,7 +16289,8 @@
 "catalano",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -16352,7 +16397,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -16376,6 +16422,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -16690,7 +16739,8 @@
 "mazza",
 "patane",
 "sciacca",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -16720,6 +16770,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -19521,7 +19574,8 @@
 "domenica",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "mascali"
@@ -19545,6 +19599,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -19601,7 +19658,8 @@
 "domenica",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "mascali"
@@ -19625,6 +19683,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -22167,7 +22228,8 @@
 "cavallaro",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -22191,6 +22253,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -23731,7 +23796,8 @@
 "catalano",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24299,7 +24365,8 @@
 "patane",
 "pulvirenti",
 "russo",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24532,7 +24599,8 @@
 "mazza",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24555,7 +24623,8 @@
 "mazza",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24606,7 +24675,8 @@
 "pulvirenti",
 "russo",
 "sorbello",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24630,7 +24700,8 @@
 "patane",
 "pulvirenti",
 "sorbello",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24654,7 +24725,8 @@
 "pagano",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24679,7 +24751,8 @@
 "nicotra",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24828,7 +24901,8 @@
 "mazza",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24878,7 +24952,8 @@
 "mazza",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -24926,7 +25001,8 @@
 "mazza",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -25120,7 +25196,8 @@
 "nicotra",
 "patane",
 "pulvirenti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre"
@@ -26342,6 +26419,7 @@
 "pulvirenti",
 "russo",
 "suderi",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -26624,6 +26702,7 @@
 "morabito",
 "patane",
 "suderi",
+"torrisi",
 "trovato"
 ],
 "places": [
@@ -26648,7 +26727,8 @@
 "pagano",
 "patane",
 "russo",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "mascali"
@@ -26765,6 +26845,7 @@
 "pulvirenti",
 "sorbello",
 "suderi",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -27096,7 +27177,8 @@
 "catalano",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "mascali"
@@ -27793,7 +27875,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre",
@@ -27815,6 +27898,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -27949,7 +28035,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre",
@@ -27971,6 +28058,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -28721,7 +28811,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre",
@@ -29171,7 +29262,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre",
@@ -29196,6 +29288,9 @@
 "missed",
 "Lo Sudero",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -29819,7 +29914,8 @@
 "grasso",
 "mazza",
 "patane",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "giarre",
@@ -29840,6 +29936,9 @@
 "suderi": [
 "missed",
 "Scudieri"
+],
+"torrisi": [
+"unknown"
 ]
 }
 },
@@ -32980,7 +33079,8 @@
 "surnames": [
 "mazza",
 "patane",
-"prostamo"
+"prostamo",
+"torrisi"
 ],
 "places": [
 "brisbane",
@@ -33519,7 +33619,8 @@
 "patane",
 "pennisi",
 "raiti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "catania",
@@ -33640,7 +33741,8 @@
 "mazza",
 "patane",
 "raiti",
-"suderi"
+"suderi",
+"torrisi"
 ],
 "places": [
 "catania",
@@ -36613,7 +36715,8 @@
 "outcome": "yield",
 "surnames": [
 "barbagallo",
-"morabito"
+"morabito",
+"torrisi"
 ],
 "places": [
 "catania",
@@ -38460,6 +38563,7 @@
 "outcome": "yield",
 "surnames": [
 "patane",
+"torrisi",
 "trovato"
 ],
 "places": [
@@ -38523,6 +38627,7 @@
 "outcome": "partial",
 "surnames": [
 "patane",
+"torrisi",
 "trovato"
 ],
 "places": [
@@ -38552,6 +38657,7 @@
 "pulvirenti",
 "russo",
 "sorbello",
+"torrisi",
 "trovato"
 ],
 "places": [
@@ -38990,7 +39096,8 @@
 "outcome": "partial",
 "surnames": [
 "fichera",
-"mazza"
+"mazza",
+"torrisi"
 ],
 "places": [
 "catania"
@@ -39013,6 +39120,7 @@
 "greco",
 "mazza",
 "patane",
+"torrisi",
 "toscano"
 ],
 "places": [
@@ -39057,7 +39165,8 @@
 "ord": 0,
 "outcome": "partial",
 "surnames": [
-"mazza"
+"mazza",
+"torrisi"
 ],
 "places": [
 "catania"
@@ -39077,7 +39186,8 @@
 "outcome": "partial",
 "surnames": [
 "mazza",
-"morabito"
+"morabito",
+"torrisi"
 ],
 "places": [
 "catania"
