@@ -1,13 +1,13 @@
 {
- "individuals": 1071,
+ "individuals": 1121,
  "kept": 800,
- "living": 216,
+ "living": 222,
  "living_policy": "omit",
- "undated_dropped": 49,
- "birth_year_estimated": 333,
- "death_year_estimated": 567,
+ "undated_dropped": 55,
+ "birth_year_estimated": 334,
+ "death_year_estimated": 595,
  "placed_from_relative": 55,
- "dropped_unplaced": 42,
+ "dropped_unplaced": 86,
  "unresolved_places": {
   "Italy": 7,
   "Sicily": 2,
@@ -46,16 +46,16 @@
   }
  },
  "people_json": {
-  "in_file": 1203,
+  "in_file": 1253,
   "living_not_read": 132,
-  "not_living_read": 1071
+  "not_living_read": 1121
  },
  "canvas_extras": {
-  "undrawn_detailed": 50,
+  "undrawn_detailed": 93,
   "undrawn_without_dates_conflict": 10,
-  "name_only_cards": 354,
+  "name_only_cards": 361,
   "living": 132,
-  "no_death_recent_or_undated": 222,
+  "no_death_recent_or_undated": 229,
   "placeholders": 31
  },
  "catalogue": {

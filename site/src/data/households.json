@@ -738,6 +738,34 @@
     "slug": "salvatore-mazza-1815",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-5@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1796",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-14@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1799",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-mazza@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-5@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1819",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -795,6 +823,37 @@
   ],
   "place": "",
   "born": 1771
+ },
+ {
+  "name": "Maria Patane",
+  "head": "maria-patane-1772",
+  "headId": "@Rmaria-patane-5@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rvenera-mazza-5@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1796",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-mazza-14@",
+    "name": "Salvatore Mazza",
+    "slug": "salvatore-mazza-1799",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-mazza@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1772
  },
  {
   "name": "Giuseppa Pulvirenti",
@@ -1029,6 +1088,20 @@
     "slug": "sebastiano-mazza-1822",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-6@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1800",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-5@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1820",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -1120,6 +1193,13 @@
     "id": "@Rsalvatore-mazza-9@",
     "name": "Salvatore Mazza",
     "slug": "salvatore-mazza-1815",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-5@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1819",
     "living": false,
     "via": "read"
    }
@@ -2307,6 +2387,86 @@
   "born": 1801
  },
  {
+  "name": "Giacomo Patane",
+  "head": "giacomo-patane",
+  "headId": "@Rgiacomo-patane@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-patane-4@",
+    "name": "Salvatore Patane",
+    "slug": "salvatore-patane-1824",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosaria-patane@",
+    "name": "Rosaria Patane",
+    "slug": "rosaria-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-patane-2@",
+    "name": "Giovanni Patane",
+    "slug": "giovanni-patane-1830",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-patane@",
+    "name": "Sebastiano Patane",
+    "slug": "sebastiano-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-patane@",
+    "name": "Giovanna Patane",
+    "slug": "giovanna-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-patane-5@",
+    "name": "Alfio Patane",
+    "slug": "alfio-patane-1837",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberato-patane@",
+    "name": "Liberato Patane",
+    "slug": "liberato-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-patane-2@",
+    "name": "Sebastiano Patane",
+    "slug": "sebastiano-patane-1841",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rlucia-patane@",
+    "name": "Lucia Patane",
+    "slug": "lucia-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-patane-4@",
+    "name": "Giuseppe Patane",
+    "slug": "giuseppe-patane-1863-2",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1801
+ },
+ {
   "name": "Innocenzio Mazza",
   "head": "innocenzio-mazza",
   "headId": "@Rinnocenzio-mazza@",
@@ -2735,6 +2895,86 @@
   "born": 1803
  },
  {
+  "name": "Venera Mazza",
+  "head": "venera-mazza-1804",
+  "headId": "@Rvenera-mazza-4@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-patane-4@",
+    "name": "Salvatore Patane",
+    "slug": "salvatore-patane-1824",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosaria-patane@",
+    "name": "Rosaria Patane",
+    "slug": "rosaria-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-patane-2@",
+    "name": "Giovanni Patane",
+    "slug": "giovanni-patane-1830",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-patane@",
+    "name": "Sebastiano Patane",
+    "slug": "sebastiano-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-patane@",
+    "name": "Giovanna Patane",
+    "slug": "giovanna-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-patane-5@",
+    "name": "Alfio Patane",
+    "slug": "alfio-patane-1837",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rliberato-patane@",
+    "name": "Liberato Patane",
+    "slug": "liberato-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-patane-2@",
+    "name": "Sebastiano Patane",
+    "slug": "sebastiano-patane-1841",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rlucia-patane@",
+    "name": "Lucia Patane",
+    "slug": "lucia-patane",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-patane-4@",
+    "name": "Giuseppe Patane",
+    "slug": "giuseppe-patane-1863-2",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1804
+ },
+ {
   "name": "Angela Costa",
   "head": "angela-costa",
   "headId": "@Rangela-costa@",
@@ -3038,6 +3278,41 @@
     "slug": "anna-mazza-1851",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-3@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rleonardo-mazza-3@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1845",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcarmela-mazza@",
+    "name": "Carmela Mazza",
+    "slug": "carmela-mazza-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-mazza-7@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1849",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-mazza-4@",
+    "name": "Alfio Mazza",
+    "slug": "alfio-mazza-1854",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -3135,6 +3410,37 @@
  },
  {
   "name": "Salvatore Mazza",
+  "head": "salvatore-mazza-1810",
+  "headId": "@Rsalvatore-mazza-11@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rliberata-mazza@",
+    "name": "Liberata Mazza",
+    "slug": "liberata-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-7@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1840-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-mazza-2@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza-1844",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1810
+ },
+ {
+  "name": "Salvatore Mazza",
   "head": "salvatore-mazza-1810-2",
   "headId": "@Rsalvatore-mazza-12@",
   "spouse": null,
@@ -3143,6 +3449,34 @@
     "id": "@Rsebastiano-mazza-4@",
     "name": "Sebastiano Mazza",
     "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfilippa-mazza-2@",
+    "name": "Filippa Mazza",
+    "slug": "filippa-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcaterina-mazza@",
+    "name": "Caterina Mazza",
+    "slug": "caterina-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-5@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1851",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-8@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1855",
     "living": false,
     "via": "read"
    }
@@ -3311,10 +3645,90 @@
     "slug": "anna-mazza-1851",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-3@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rleonardo-mazza-3@",
+    "name": "Leonardo Mazza",
+    "slug": "leonardo-mazza-1845",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcarmela-mazza@",
+    "name": "Carmela Mazza",
+    "slug": "carmela-mazza-1847",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-mazza-7@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1849",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfio-mazza-4@",
+    "name": "Alfio Mazza",
+    "slug": "alfio-mazza-1854",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
   "born": 1812
+ },
+ {
+  "name": "Giovanni Mazza",
+  "head": "giovanni-mazza-1813",
+  "headId": "@Rgiovanni-mazza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rmaria-mazza-5@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1838",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-6@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1840",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-4@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1841",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-mazza-6@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1843",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-mazza-2@",
+    "name": "Sebastiana Mazza",
+    "slug": "sebastiana-mazza-1844",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1813
  },
  {
   "name": "Giuseppa Nicolosi",
@@ -3357,6 +3771,34 @@
     "id": "@Rsebastiano-mazza-4@",
     "name": "Sebastiano Mazza",
     "slug": "sebastiano-mazza-1839",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rfilippa-mazza-2@",
+    "name": "Filippa Mazza",
+    "slug": "filippa-mazza-1842",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rcaterina-mazza@",
+    "name": "Caterina Mazza",
+    "slug": "caterina-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-5@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1851",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-8@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1855",
     "living": false,
     "via": "read"
    }
@@ -3406,6 +3848,37 @@
   "born": 1816
  },
  {
+  "name": "Rosaria Conti",
+  "head": "rosaria-conti",
+  "headId": "@Rrosaria-conti@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rliberata-mazza@",
+    "name": "Liberata Mazza",
+    "slug": "liberata-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-7@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1840-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanna-mazza-2@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza-1844",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1816
+ },
+ {
   "name": "Domenico Ventrice",
   "head": "domenico-ventrice-1818",
   "headId": "@Rdomenico-ventrice-2@",
@@ -3420,6 +3893,51 @@
    }
   ],
   "place": "Zambrone",
+  "born": 1818
+ },
+ {
+  "name": "Giuseppa Torino",
+  "head": "giuseppa-torino",
+  "headId": "@Rgiuseppa-torino@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rmaria-mazza-5@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1838",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-6@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1840",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiovanni-mazza-4@",
+    "name": "Giovanni Mazza",
+    "slug": "giovanni-mazza-1841",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-mazza-6@",
+    "name": "Maria Mazza",
+    "slug": "maria-mazza-1843",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiana-mazza-2@",
+    "name": "Sebastiana Mazza",
+    "slug": "sebastiana-mazza-1844",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": 1818
  },
  {
@@ -4724,6 +5242,30 @@
   "born": 1834
  },
  {
+  "name": "Salvatore Mazza",
+  "head": "salvatore-mazza-1834",
+  "headId": "@Rsalvatore-mazza-10@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanna-mazza-3@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza-1864",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosario-mazza-3@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1865",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1834
+ },
+ {
   "name": "Venera Finocchiaro",
   "head": "venera-finocchiaro",
   "headId": "@Rvenera-finocchiaro@",
@@ -5379,6 +5921,30 @@
   ],
   "place": "Piedimonte Etneo",
   "born": 1843
+ },
+ {
+  "name": "Maria Patane",
+  "head": "maria-patane-1844",
+  "headId": "@Rmaria-patane-4@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiovanna-mazza-3@",
+    "name": "Giovanna Mazza",
+    "slug": "giovanna-mazza-1864",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosario-mazza-3@",
+    "name": "Rosario Mazza",
+    "slug": "rosario-mazza-1865",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": 1844
  },
  {
   "name": "Rosario Mazza & Leonarda",
@@ -14345,6 +14911,30 @@
   "born": null
  },
  {
+  "name": "Bernardo Mazza",
+  "head": "bernardo-mazza",
+  "headId": "@Rbernardo-mazza@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiuseppe-mazza-4@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1792",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenico-mazza-2@",
+    "name": "Domenico Mazza",
+    "slug": "domenico-mazza-1812",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Candeloro Donato",
   "head": "candeloro-donato-1827",
   "headId": "@Rcandeloro-donato-3@",
@@ -15124,6 +15714,20 @@
     "id": "@Rsebastiano-mazza-3@",
     "name": "Sebastiano Mazza",
     "slug": "sebastiano-mazza-1822",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-6@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1800",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-mazza-5@",
+    "name": "Sebastiano Mazza",
+    "slug": "sebastiano-mazza-1820",
     "living": false,
     "via": "read"
    }
@@ -16260,6 +16864,20 @@
     "slug": "bernardo-mazza",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rangela-agatha-mazza@",
+    "name": "Angela Agatha Mazza",
+    "slug": "angela-agatha-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rignazio-mazza-3@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1770",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -16518,6 +17136,20 @@
     "id": "@Rbernardo-mazza@",
     "name": "Bernardo Mazza",
     "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rangela-agatha-mazza@",
+    "name": "Angela Agatha Mazza",
+    "slug": "angela-agatha-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rignazio-mazza-3@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1770",
     "living": false,
     "via": "read"
    }

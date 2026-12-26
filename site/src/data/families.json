@@ -1,8 +1,8 @@
 [
  {
   "surname": "Mazza",
-  "n": 192,
-  "dead": 179,
+  "n": 222,
+  "dead": 209,
   "living": 13,
   "first": 1748,
   "last": 2012,
@@ -68,6 +68,19 @@
   ]
  },
  {
+  "surname": "Patane",
+  "n": 51,
+  "dead": 51,
+  "living": 0,
+  "first": 1766,
+  "last": 1889,
+  "places": [
+   "Piedimonte Etneo",
+   "Giarre",
+   "Mascali"
+  ]
+ },
+ {
   "surname": "Polistena",
   "n": 41,
   "dead": 32,
@@ -79,19 +92,6 @@
    "Brisbane, Queensland",
    "New York, New York",
    "Scilla"
-  ]
- },
- {
-  "surname": "Patane",
-  "n": 40,
-  "dead": 40,
-  "living": 0,
-  "first": 1766,
-  "last": 1889,
-  "places": [
-   "Piedimonte Etneo",
-   "Giarre",
-   "Mascali"
   ]
  },
  {
@@ -566,6 +566,17 @@
   ]
  },
  {
+  "surname": "Greco",
+  "n": 4,
+  "dead": 4,
+  "living": 0,
+  "first": 1810,
+  "last": 1837,
+  "places": [
+   "Piedimonte Etneo"
+  ]
+ },
+ {
   "surname": "Morabito",
   "n": 4,
   "dead": 4,
@@ -716,17 +727,6 @@
   "living": 0,
   "first": 1775,
   "last": 1843,
-  "places": [
-   "Piedimonte Etneo"
-  ]
- },
- {
-  "surname": "Greco",
-  "n": 3,
-  "dead": 3,
-  "living": 0,
-  "first": 1830,
-  "last": 1837,
   "places": [
    "Piedimonte Etneo"
   ]
@@ -895,6 +895,17 @@
   ]
  },
  {
+  "surname": "Caruso",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1832,
+  "last": 1832,
+  "places": [
+   "Giarre"
+  ]
+ },
+ {
   "surname": "Dajdone",
   "n": 2,
   "dead": 2,
@@ -914,6 +925,17 @@
   "last": 1873,
   "places": [
    "Scilla"
+  ]
+ },
+ {
+  "surname": "Castorina",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Riposto"
   ]
  },
  {
@@ -1062,6 +1084,15 @@
    "Piedimonte Etneo",
    "Giarre"
   ]
+ },
+ {
+  "surname": "Conti",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": 1816,
+  "last": 1816,
+  "places": []
  },
  {
   "surname": "Ragusa",
@@ -1848,17 +1879,6 @@
   ]
  },
  {
-  "surname": "Caruso",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": 1832,
-  "last": 1832,
-  "places": [
-   "Giarre"
-  ]
- },
- {
   "surname": "Mauro",
   "n": 1,
   "dead": 1,
@@ -1900,17 +1920,6 @@
   "last": 1836,
   "places": [
    "Scilla"
-  ]
- },
- {
-  "surname": "Castorina",
-  "n": 1,
-  "dead": 1,
-  "living": 0,
-  "first": null,
-  "last": null,
-  "places": [
-   "Riposto"
   ]
  },
  {
@@ -2205,6 +2214,15 @@
   ]
  },
  {
+  "surname": "Torino",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": 1818,
+  "last": 1818,
+  "places": []
+ },
+ {
   "surname": "Vitale",
   "n": 1,
   "dead": 1,
@@ -2233,6 +2251,24 @@
   "living": 0,
   "first": 1814,
   "last": 1814,
+  "places": []
+ },
+ {
+  "surname": "Castorino",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
+ },
+ {
+  "surname": "Valastro",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
   "places": []
  },
  {
@@ -2494,6 +2530,15 @@
   "places": [
    "Scilla"
   ]
+ },
+ {
+  "surname": "Arezzi",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
  },
  {
   "surname": "Testa",
