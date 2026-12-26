@@ -51963,6 +51963,13 @@
     "slug": "bernardo-mazza",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rmaria-viscuso@",
+    "name": "Maria Viscuso",
+    "slug": "maria-viscuso",
+    "living": false,
+    "via": "read"
    }
   ],
   "children": [],
@@ -56910,6 +56917,50 @@
   "ancGen": null
  },
  {
+  "id": "@Rgiovanna-greco@",
+  "slug": "giovanna-greco",
+  "name": "Giovanna Greco",
+  "key": "Giovanna Greco (b. 1838)",
+  "given": "Giovanna",
+  "surname": "Greco",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1838,
+  "died": null,
+  "bornText": "22 July 1838",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "22 July 1838",
+    "year": 1838,
+    "place": "",
+    "text": "22 July 1838"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1838 atto 17"
+  ],
+  "registerNote": "Child of Alfia Mazza (twenty-five as read) and a Greco. Very probably the child of Alfia Mazza (b. 1812) and Rosario Greco, who married on 24 January 1837; no act joins them, so the page is not linked to either. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgiovanna-mazza@",
   "slug": "giovanna-mazza",
   "name": "Giovanna Mazza",
@@ -58602,6 +58653,50 @@
     "via": "read"
    }
   ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rgiuseppa-greco@",
+  "slug": "giuseppa-greco",
+  "name": "Giuseppa Greco",
+  "key": "Giuseppa Greco (b. 1840)",
+  "given": "Giuseppa",
+  "surname": "Greco",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1840,
+  "died": null,
+  "bornText": "10 October 1840",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "10 October 1840",
+    "year": 1840,
+    "place": "",
+    "text": "10 October 1840"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1840 atto 17"
+  ],
+  "registerNote": "Child of Alfia Mazza and a Greco. Very probably the child of Alfia Mazza (b. 1812) and Rosario Greco, who married on 24 January 1837; no act joins them, so the page is not linked to either. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
   "children": [],
   "spouses": [],
   "siblings": [],
@@ -60596,6 +60691,13 @@
     "id": "@Rbernardo-mazza@",
     "name": "Bernardo Mazza",
     "slug": "bernardo-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-belfiore@",
+    "name": "Maria Belfiore",
+    "slug": "maria-belfiore",
     "living": false,
     "via": "read"
    }
@@ -64563,6 +64665,50 @@
   "ancGen": null
  },
  {
+  "id": "@Rliberata-greco@",
+  "slug": "liberata-greco",
+  "name": "Liberata Greco",
+  "key": "Liberata Greco (b. 1843)",
+  "given": "Liberata",
+  "surname": "Greco",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1843,
+  "died": null,
+  "bornText": "27 June 1843",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "27 June 1843",
+    "year": 1843,
+    "place": "",
+    "text": "27 June 1843"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1843"
+  ],
+  "registerNote": "Child of Alfia Mazza and a Greco, named for Alfia's mother, Liberata Fichera. Very probably the child of Alfia Mazza (b. 1812) and Rosario Greco, who married on 24 January 1837; no act joins them, so the page is not linked to either. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rliberata-mazza@",
   "slug": "liberata-mazza",
   "name": "Liberata Mazza",
@@ -65497,6 +65643,49 @@
     "id": "@Rrosa-nicotra@",
     "name": "Rosa Nicotra",
     "slug": "rosa-nicotra-1847",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-belfiore@",
+  "slug": "maria-belfiore",
+  "name": "Maria Belfiore",
+  "key": "Maria Belfiore (wife of Bernardo Mazza)",
+  "given": "Maria",
+  "surname": "Belfiore",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism of 6 June 1792 (film 007490091, image 2082)"
+  ],
+  "registerNote": "Wife of Bernardo Mazza in 1792 and mother of Giuseppe (b. 1792). His marriage act of 10 November 1806 calls him the widower of Maria Patane; whether Maria Belfiore and Maria Patane are one woman, a surname given by two clerks, or two wives, is not shown. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rgiuseppe-mazza-4@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1792",
     "living": false,
     "via": "read"
    }
@@ -68904,6 +69093,49 @@
     "id": "@Rmario-crupi@",
     "name": "Mario Crupi",
     "slug": "mario-crupi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rmaria-viscuso@",
+  "slug": "maria-viscuso",
+  "name": "Maria Viscuso",
+  "key": "Maria Viscuso",
+  "given": "Maria",
+  "surname": "Viscuso",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza parish baptism of 12 October 1812 (film 007490091, volume of 1794 to 1820)"
+  ],
+  "registerNote": "Bernardo Mazza's wife in 1812, after Carmela Zappulla, who was buried on 11 June 1807, so she is a later wife. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Rdomenico-mazza-2@",
+    "name": "Domenico Mazza",
+    "slug": "domenico-mazza-1812",
     "living": false,
     "via": "read"
    }
@@ -80327,6 +80559,50 @@
   "ancGen": null
  },
  {
+  "id": "@Rsebastiano-greco@",
+  "slug": "sebastiano-greco",
+  "name": "Sebastiano Greco",
+  "key": "Sebastiano Greco (b. 1837)",
+  "given": "Sebastiano",
+  "surname": "Greco",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1837,
+  "died": null,
+  "bornText": "17 March 1837 (as read)",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "17 March 1837 (as read)",
+    "year": 1837,
+    "place": "",
+    "text": "17 March 1837 (as read)"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Nati 1830 to 1843 (the annual Tavola, M section)"
+  ],
+  "registerNote": "Child of Alfia Mazza and a Greco, the father written Rosario, once Gaetano. Very probably the child of Alfia Mazza (b. 1812) and Rosario Greco, who married on 24 January 1837; no act joins them, so the page is not linked to either. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsebastiano-mazza-2@",
   "slug": "sebastiano-mazza-1771",
   "name": "Sebastiano Mazza",
@@ -81631,6 +81907,41 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 7
+ },
+ {
+  "id": "@Rteresa@",
+  "slug": "teresa",
+  "name": "Teresa",
+  "key": "Teresa (widow, m. 1838)",
+  "given": "Teresa",
+  "surname": "Teresa",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Aci Trezza Matrimoni 1838 atto 7"
+  ],
+  "registerNote": "Daughter of the late Pietro and the late Angela Fichera. Married Salvadore Mazza, twenty-two, a son of Leonardo (the act writes the father's name Bernardo, probably in error), on 7 August 1838. He is probably Salvatore Mazza (b. 1815), who would have been twenty-three; no act says so, and she is not linked to him. Part of the Aci Trezza Mazza group: not joined to the Piedimonte or Linguaglossa line of this archive, and no act ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Rteresa-arena@",

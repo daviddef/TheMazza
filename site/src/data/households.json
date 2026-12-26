@@ -16129,6 +16129,23 @@
   "born": null
  },
  {
+  "name": "Maria Belfiore",
+  "head": "maria-belfiore",
+  "headId": "@Rmaria-belfiore@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiuseppe-mazza-4@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-1792",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Maria Cotroneo",
   "head": "maria-cotroneo",
   "headId": "@Rmaria-cotroneo@",
@@ -16299,6 +16316,23 @@
     "id": "@Rmario-crupi@",
     "name": "Mario Crupi",
     "slug": "mario-crupi",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Maria Viscuso",
+  "head": "maria-viscuso",
+  "headId": "@Rmaria-viscuso@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rdomenico-mazza-2@",
+    "name": "Domenico Mazza",
+    "slug": "domenico-mazza-1812",
     "living": false,
     "via": "read"
    }

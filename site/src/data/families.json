@@ -269,6 +269,17 @@
   ]
  },
  {
+  "surname": "Greco",
+  "n": 8,
+  "dead": 8,
+  "living": 0,
+  "first": 1810,
+  "last": 1843,
+  "places": [
+   "Piedimonte Etneo"
+  ]
+ },
+ {
   "surname": "Barbuto",
   "n": 7,
   "dead": 7,
@@ -563,17 +574,6 @@
   "places": [
    "Linguaglossa",
    "Giarre"
-  ]
- },
- {
-  "surname": "Greco",
-  "n": 4,
-  "dead": 4,
-  "living": 0,
-  "first": 1810,
-  "last": 1837,
-  "places": [
-   "Piedimonte Etneo"
   ]
  },
  {
@@ -2294,6 +2294,15 @@
   ]
  },
  {
+  "surname": "Belfiore",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
+ },
+ {
   "surname": "Cardillo",
   "n": 1,
   "dead": 1,
@@ -2403,6 +2412,15 @@
  },
  {
   "surname": "Vecchio",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
+ },
+ {
+  "surname": "Viscuso",
   "n": 1,
   "dead": 1,
   "living": 0,
@@ -2572,6 +2590,15 @@
   "places": [
    "Scilla"
   ]
+ },
+ {
+  "surname": "Teresa",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
  },
  {
   "surname": "Finocchiaro",
