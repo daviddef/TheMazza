@@ -568,6 +568,18 @@
   ]
  },
  {
+  "surname": "Toscano",
+  "n": 4,
+  "dead": 4,
+  "living": 0,
+  "first": 1807,
+  "last": 1826,
+  "places": [
+   "Piedimonte Etneo",
+   "Linguaglossa"
+  ]
+ },
+ {
   "surname": "Pulvirenti",
   "n": 4,
   "dead": 4,
@@ -740,18 +752,6 @@
   "places": [
    "Giarre",
    "Mascali"
-  ]
- },
- {
-  "surname": "Toscano",
-  "n": 3,
-  "dead": 3,
-  "living": 0,
-  "first": 1807,
-  "last": 1826,
-  "places": [
-   "Piedimonte Etneo",
-   "Linguaglossa"
   ]
  },
  {
@@ -1121,6 +1121,15 @@
   "living": 0,
   "first": 1816,
   "last": 1816,
+  "places": []
+ },
+ {
+  "surname": "Gambino",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": null,
+  "last": null,
   "places": []
  },
  {

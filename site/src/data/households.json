@@ -14268,6 +14268,23 @@
   "born": null
  },
  {
+  "name": "Agata Toscano",
+  "head": "agata-toscano-1",
+  "headId": "@Ragata-toscano-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rjoseph-gambino@",
+    "name": "Joseph Gambino",
+    "slug": "joseph-gambino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Alfia Cannavò",
   "head": "alfia-cannavò",
   "headId": "@Ralfia-cannavò@",
@@ -17393,6 +17410,23 @@
     "id": "@Rignazio-mazza-3@",
     "name": "Ignazio Mazza",
     "slug": "ignazio-mazza-1770",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Venerando Gambino",
+  "head": "venerando-gambino",
+  "headId": "@Rvenerando-gambino@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rjoseph-gambino@",
+    "name": "Joseph Gambino",
+    "slug": "joseph-gambino",
     "living": false,
     "via": "read"
    }
