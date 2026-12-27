@@ -1,7 +1,7 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 225,
+  "total": 228,
   "groups": [
    {
     "n": 165,
@@ -3532,6 +3532,107 @@
     "earliest": null,
     "latest": null,
     "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Ralfio-mazza-5@",
+      "slug": "alfio-mazza-1793",
+      "name": "Alfio Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 10 May 1765",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea parish marriage register, 23 January 1793 (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 2216 of 2,941",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rinnocenzio-mazza-3@",
+      "slug": "innocenzio-mazza-1752",
+      "name": "Innocenzio Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 1752",
+      "diedText": "before 7 April 1790",
+      "fromRegister": true,
+      "registerSources": [
+       "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rnatola-venera-domenica-mazza@",
+      "slug": "natola-venera-domenica-mazza",
+      "name": "Natola Venera Domenica Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 23 October 1761",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea parish baptism book, Liber primus baptizatorum (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 338 of 2,941 for 1761 and image 356 for 1765",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rorazio-mazza-2@",
+      "slug": "orazio-mazza-1",
+      "name": "Orazio Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rvenera-mazza-7@",
+      "slug": "venera-mazza-1768",
+      "name": "Venera Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 22 April 1768",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea parish baptism book, second book (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 395 of 2,941)",
+       "Zafferana Etnea marriage of 7 April 1790 (images 2206, 2207)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "earliest": null,
+    "latest": null,
+    "towns": [],
     "component": 1,
     "onSpine": [],
     "ancestorSlugs": [],
@@ -3614,71 +3715,6 @@
     ]
    },
    {
-    "n": 3,
-    "earliest": null,
-    "latest": null,
-    "towns": [],
-    "component": 0,
-    "onSpine": [],
-    "ancestorSlugs": [],
-    "people": [
-     {
-      "id": "@Ralfio-mazza-5@",
-      "slug": "alfio-mazza-1793",
-      "name": "Alfio Mazza",
-      "surname": "Mazza",
-      "born": null,
-      "died": null,
-      "bornText": "before 1793",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Zafferana Etnea parish marriage register, 23 January 1793 (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 2216 of 2,941",
-       "no waypoint established)"
-      ],
-      "living": false,
-      "birthPlace": "",
-      "comp": 0
-     },
-     {
-      "id": "@Rinnocenzio-mazza-3@",
-      "slug": "innocenzio-mazza-1752",
-      "name": "Innocenzio Mazza",
-      "surname": "Mazza",
-      "born": null,
-      "died": null,
-      "bornText": "before 1752",
-      "diedText": "before 23 January 1793",
-      "fromRegister": true,
-      "registerSources": [
-       "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
-       "no waypoint established)"
-      ],
-      "living": false,
-      "birthPlace": "",
-      "comp": 0
-     },
-     {
-      "id": "@Rorazio-mazza-2@",
-      "slug": "orazio-mazza-1",
-      "name": "Orazio Mazza",
-      "surname": "Mazza",
-      "born": null,
-      "died": null,
-      "bornText": "",
-      "diedText": "",
-      "fromRegister": true,
-      "registerSources": [
-       "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
-       "no waypoint established)"
-      ],
-      "living": false,
-      "birthPlace": "",
-      "comp": 0
-     }
-    ]
-   },
-   {
     "n": 1,
     "earliest": null,
     "latest": null,
@@ -3699,6 +3735,34 @@
       "fromRegister": true,
       "registerSources": [
        "Aci Trezza Matrimoni 1876 (film 007490092, volume 16, image 417, folio 158)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     }
+    ]
+   },
+   {
+    "n": 1,
+    "earliest": null,
+    "latest": null,
+    "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Rgiovanni-mazza-6@",
+      "slug": "giovanni-mazza-1",
+      "name": "Giovanni Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "",
+      "diedText": "",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea parish baptism of 10 May 1765 (image 356)"
       ],
       "living": false,
       "birthPlace": "",
