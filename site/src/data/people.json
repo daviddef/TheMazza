@@ -44530,7 +44530,7 @@
    "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
    "no waypoint established)"
   ],
-  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): the margin reads «Innocentius Maza» and «Antonia Sapienza»; the Latin act, before a chaplain the text names Don Ignatius Sapienza, marries Innocentius Maza, lawful son of Oratius and Catharina, and Antonia Sapienza, lawful daughter of Paschalis and Catharina Sapienza, the witnesses being the priests Don Carlo Pulvirenti and Don Cirino Grasso. The year 1752 reads at the image; the day, 21 November, is the FamilySearch index's. The groom's mother's surname is not settled (the machine text offers «Ferro»); no ages are given. She is named again as the mother in her son Alfio Mazza's marriage act of 1793. When she died is not known. NOT JOINED TO ORAZIO MAZZA'S PARENTS (the Innocenzio Mazza and Antonia Sapienza of his 1828 death act): the names are the same, and Orazio bears the name of this groom's father, which points to one family; but the 1828 act gives Orazio's age as eighty (born about 1748) and his birth in the territory of Piedimonte, this marriage is four years after that, and no child Horatius has been found for it. Whether they are the same couple is open. She is the mother in the Zafferana baptisms of 23 October 1761 and 10 May 1765 (the second writes her surname Sapara, which I read as Sapienza).",
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): the margin reads «Innocentius Maza» and «Antonia Sapienza»; the Latin act, before a chaplain the text names Don Ignatius Sapienza, marries Innocentius Maza, lawful son of Oratius and Catharina, and Antonia Sapienza, lawful daughter of Paschalis and Catharina Sapienza, the witnesses being the priests Don Carlo Pulvirenti and Don Cirino Grasso. The year 1752 reads at the image; the day, 21 November, is the FamilySearch index's. The groom's mother's surname is not settled (the machine text offers «Ferro»); no ages are given. She is named again as the mother in her son Alfio Mazza's marriage act of 1793. When she died is not known. NOT JOINED TO ORAZIO MAZZA'S PARENTS (the Innocenzio Mazza and Antonia Sapienza of his 1828 death act): the names are the same, and Orazio bears the name of this groom's father, which points to one family; but the 1828 act gives Orazio's age as eighty (born about 1748) and his birth in the territory of Piedimonte, this marriage is four years after that, and no child Horatius has been found for it. Whether they are the same couple is open. She is the mother in the Zafferana baptisms of 23 October 1761 and 10 May 1765 (the second writes her surname Sapara, which I read as Sapienza). She was living in April 1790, when her daughter Venera married: the act calls the mother living, without writing her name. A third child, Venera Antonina Francesca, was baptised on 22 April 1768.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -44561,6 +44561,13 @@
     "id": "@Rnatola-venera-domenica-mazza@",
     "name": "Natola Venera Domenica Mazza",
     "slug": "natola-venera-domenica-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-7@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1768",
     "living": false,
     "via": "read"
    }
@@ -46474,6 +46481,42 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rblasio-la-motta@",
+  "slug": "blasio-la-motta",
+  "name": "Blasio la Motta",
+  "key": "Blasio la Motta (m. 1790 at Zafferana)",
+  "given": "Blasio",
+  "surname": "la Motta",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea parish marriage register, 7 April 1790 (FamilySearch image group of the Nicolosi and Zafferana Etnea books, images 2206 and 2207 of 2,941",
+   "no waypoint established)"
+  ],
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, two pages): after banns on 14 and 19 March 1790, on 7 April 1790 the chaplain-curate Don Antonino la Rosa married at Zafferana Blasium la Motta, groom, and Veneram Mazza, «filiam quondam Innocentii et viventis» (the mother is described as living, her name is not written there), before the witnesses Alfio lo Scito and Vincenzo la Voja among others; the margin reads «Blasius la Motta et Vennera Mazza, sponsi». The groom's parents are not read: his line is crowded and a Lo Coco is named beside them. He is the husband of Venera Mazza, daughter of the late Innocentius Mazza and of Antonia Sapienza (see her page). Part of the Viagrande and Zafferana Mazza group.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -63888,7 +63931,7 @@
   "born": null,
   "died": null,
   "bornText": "before 1752",
-  "diedText": "before 23 January 1793",
+  "diedText": "before 7 April 1790",
   "events": [
    {
     "what": "born",
@@ -63904,7 +63947,7 @@
     "date": "",
     "year": null,
     "place": "",
-    "text": "before 23 January 1793"
+    "text": "before 7 April 1790"
    }
   ],
   "birthPlace": "",
@@ -63916,7 +63959,7 @@
    "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
    "no waypoint established)"
   ],
-  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): the margin reads «Innocentius Maza» and «Antonia Sapienza»; the Latin act, before a chaplain the text names Don Ignatius Sapienza, marries Innocentius Maza, lawful son of Oratius and Catharina, and Antonia Sapienza, lawful daughter of Paschalis and Catharina Sapienza, the witnesses being the priests Don Carlo Pulvirenti and Don Cirino Grasso. The year 1752 reads at the image; the day, 21 November, is the FamilySearch index's. The groom's mother's surname is not settled (the machine text offers «Ferro»); no ages are given. His son Alfio Mazza's marriage act of 23 January 1793 (Zafferana Etnea, read at the image) calls him and Antonia Sapienza the parents, with «qu.» before his name, which I read as quondam, the late; whether it also covers her is not clear. NOT JOINED TO ORAZIO MAZZA'S PARENTS (the Innocenzio Mazza and Antonia Sapienza of his 1828 death act): the names are the same, and Orazio bears the name of this groom's father, which points to one family; but the 1828 act gives Orazio's age as eighty (born about 1748) and his birth in the territory of Piedimonte, this marriage is four years after that, and no child Horatius has been found for it. Whether they are the same couple is open. HE AND ANTONIA WERE LIVING AT ZAFERANA FROM 1761: two of their children were baptised there, a daughter on 23 October 1761 and a son, Alfio, on 10 May 1765 (see their pages); no baptism of a Horatius to them was met in the machine text of the Zafferana baptism books, images 296 to 440 (from 1753 into the second book), where the covers and the blank image 390 were read by eye; that is not a nil for the books.",
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): the margin reads «Innocentius Maza» and «Antonia Sapienza»; the Latin act, before a chaplain the text names Don Ignatius Sapienza, marries Innocentius Maza, lawful son of Oratius and Catharina, and Antonia Sapienza, lawful daughter of Paschalis and Catharina Sapienza, the witnesses being the priests Don Carlo Pulvirenti and Don Cirino Grasso. The year 1752 reads at the image; the day, 21 November, is the FamilySearch index's. The groom's mother's surname is not settled (the machine text offers «Ferro»); no ages are given. His son Alfio Mazza's marriage act of 23 January 1793 (Zafferana Etnea, read at the image) calls him and Antonia Sapienza the parents, with «qu.» before his name, which I read as quondam, the late; whether it also covers her is not clear. NOT JOINED TO ORAZIO MAZZA'S PARENTS (the Innocenzio Mazza and Antonia Sapienza of his 1828 death act): the names are the same, and Orazio bears the name of this groom's father, which points to one family; but the 1828 act gives Orazio's age as eighty (born about 1748) and his birth in the territory of Piedimonte, this marriage is four years after that, and no child Horatius has been found for it. Whether they are the same couple is open. HE AND ANTONIA WERE LIVING AT ZAFERANA FROM 1761: two of their children were baptised there, a daughter on 23 October 1761 and a son, Alfio, on 10 May 1765 (see their pages); no baptism of a Horatius to them was met in the machine text of the Zafferana baptism books, images 296 to 440 (from 1753 into the second book), where the covers and the blank image 390 were read by eye; that is not a nil for the books. HE WAS DEAD BY 7 APRIL 1790: the marriage act of his daughter Venera calls her «filiam quondam Innocentii» (the late Innocentius). A third child, Venera Antonina Francesca, was baptised on 22 April 1768.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -63947,6 +63990,13 @@
     "id": "@Rnatola-venera-domenica-mazza@",
     "name": "Natola Venera Domenica Mazza",
     "slug": "natola-venera-domenica-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-7@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1768",
     "living": false,
     "via": "read"
    }
@@ -83956,6 +84006,66 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rvenera-mazza-7@",
+  "slug": "venera-mazza-1768",
+  "name": "Venera Mazza",
+  "key": "Venera Mazza (baptised 1768 at Zafferana, m. 1790)",
+  "given": "Venera",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 22 April 1768",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 22 April 1768"
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea parish baptism book, second book (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 395 of 2,941)",
+   "Zafferana Etnea marriage of 7 April 1790 (images 2206, 2207)"
+  ],
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged): «hodie Venerdì», the chaplain Don Antonino Motta baptised at Zafferana «infantem natam» of Antonia Sapienza and Innocentio Mazza, spouses, and gave her the name «Venera Antonina Francesca»; the godfather was Antonino Cavallaro of the place. The act is dated the 22nd of the month, read as April, 1768 (22 April 1768 was a Friday, as the act says). Her birth date is not stated. In the margin a later hand has written 1793 and 1768 with a sum that reads 25; I do not know what it records (an age at a death or another event in 1793). THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, two pages): after banns on 14 and 19 March 1790, on 7 April 1790 the chaplain-curate Don Antonino la Rosa married at Zafferana Blasium la Motta, groom, and Veneram Mazza, «filiam quondam Innocentii et viventis» (the mother is described as living, her name is not written there), before the witnesses Alfio lo Scito and Vincenzo la Voja among others; the margin reads «Blasius la Motta et Vennera Mazza, sponsi». The groom's parents are not read: his line is crowded and a Lo Coco is named beside them. The marriage act names her father as the late Innocentius; I take it that the bride of 1790 and the girl baptised in 1768 are one woman, on the same given name, the same father's name at Zafferana and the same parish, but the 1790 act gives no age and does not name her mother, so that is a reading and not a statement of the register. She married Blasio la Motta (his own page). Part of the Viagrande and Zafferana Mazza group: not joined to the Piedimonte line of this archive.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rinnocenzio-mazza-3@",
+    "name": "Innocenzio Mazza",
+    "slug": "innocenzio-mazza-1752",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rantonia-sapienza-2@",
+    "name": "Antonia Sapienza",
+    "slug": "antonia-sapienza-1",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
