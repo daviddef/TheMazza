@@ -14255,6 +14255,13 @@
     "slug": "giuseppa-pulvirenti",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-pulvirenti@",
+    "name": "Sebastiano Pulvirenti",
+    "slug": "sebastiano-pulvirenti",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "Piedimonte Etneo",
@@ -14857,6 +14864,23 @@
    }
   ],
   "place": "Scilla",
+  "born": null
+ },
+ {
+  "name": "Antonio Lo Coco",
+  "head": "antonio-lo-coco",
+  "headId": "@Rantonio-lo-coco@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-lo-coco@",
+    "name": "Agata Lo Coco",
+    "slug": "agata-lo-coco",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
   "born": null
  },
  {
@@ -16146,6 +16170,23 @@
   "born": null
  },
  {
+  "name": "Maria Catanzaro",
+  "head": "maria-catanzaro",
+  "headId": "@Rmaria-catanzaro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-lo-coco@",
+    "name": "Agata Lo Coco",
+    "slug": "agata-lo-coco",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
   "name": "Maria Cotroneo",
   "head": "maria-cotroneo",
   "headId": "@Rmaria-cotroneo@",
@@ -16367,6 +16408,13 @@
     "id": "@Rgiuseppa-pulvirenti@",
     "name": "Giuseppa Pulvirenti",
     "slug": "giuseppa-pulvirenti",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-pulvirenti@",
+    "name": "Sebastiano Pulvirenti",
+    "slug": "sebastiano-pulvirenti",
     "living": false,
     "via": "read"
    }

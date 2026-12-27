@@ -39125,6 +39125,13 @@
     "slug": "giuseppa-pulvirenti",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-pulvirenti@",
+    "name": "Sebastiano Pulvirenti",
+    "slug": "sebastiano-pulvirenti",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -39179,6 +39186,66 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Ragata-lo-coco@",
+  "slug": "agata-lo-coco",
+  "name": "Agata Lo Coco",
+  "key": "Agata Lo Coco (m. 1804)",
+  "given": "Agata",
+  "surname": "Lo Coco",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 1804 (a bride that year)",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "before 1804 (a bride that year)"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo parish marriage book of 1777 onward (FamilySearch image group M98V-C5G, image 244, right page",
+   "no waypoint established)"
+  ],
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, image 244, enlarged): a proclamation-and-marriage entry of 1804, in Latin, among acts of 6, 10 and 15 August 1804. «pro matrimonio contrahendo inter Sebastianum Pulvirenti Civem Maschalarum, sed hic degentem, fil. leg. et nat. Mariani, et Agathae Barbagallo, sponsum ex una parte, et Agatham lo Coco etiam Civem Maschalarum, sed etiam hic degentem, fil. leg. et nat. Antonii et Mariae Catanzaro, sponsam ex alia»; married by the deputy of the archpriest, the 19th of the month (the month is not settled: the head of the act sits at the foot of the left page), before Mro. Vincentius Vasta and Dr. Josephus Cassisi. Wife of Sebastiano Pulvirenti. Her father's surname is not repeated in the act, so Lo Coco is taken from hers.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rantonio-lo-coco@",
+    "name": "Antonio Lo Coco",
+    "slug": "antonio-lo-coco",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-catanzaro@",
+    "name": "Maria Catanzaro",
+    "slug": "maria-catanzaro",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -45758,6 +45825,59 @@
     "id": "@Rsalvatore-fichera-2@",
     "name": "Salvatore Fichera",
     "slug": "salvatore-fichera-1859",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rantonio-lo-coco@",
+  "slug": "antonio-lo-coco",
+  "name": "Antonio Lo Coco",
+  "key": "Antonio Lo Coco (father of Agata Lo Coco)",
+  "given": "Antonio",
+  "surname": "Lo Coco",
+  "sex": "M",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": ""
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo parish marriage book of 1777 onward (FamilySearch image group M98V-C5G, image 244, right page",
+   "no waypoint established)"
+  ],
+  "registerNote": "Named only as the father of the bride in the act of 1804; his surname is not repeated there, so Lo Coco is taken from his daughter's. His dates, trade and death are not sought.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Ragata-lo-coco@",
+    "name": "Agata Lo Coco",
+    "slug": "agata-lo-coco",
     "living": false,
     "via": "read"
    }
@@ -65876,6 +65996,59 @@
   "ancGen": 6
  },
  {
+  "id": "@Rmaria-catanzaro@",
+  "slug": "maria-catanzaro",
+  "name": "Maria Catanzaro",
+  "key": "Maria Catanzaro (mother of Agata Lo Coco)",
+  "given": "Maria",
+  "surname": "Catanzaro",
+  "sex": "F",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": ""
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo parish marriage book of 1777 onward (FamilySearch image group M98V-C5G, image 244, right page",
+   "no waypoint established)"
+  ],
+  "registerNote": "Named only as the mother of the bride in the act of 1804. Her dates and death are not sought.",
+  "registerGen": "8",
+  "photos": [],
+  "parents": [],
+  "children": [
+   {
+    "id": "@Ragata-lo-coco@",
+    "name": "Agata Lo Coco",
+    "slug": "agata-lo-coco",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rmaria-catena-mazza@",
   "slug": "maria-catena-mazza",
   "name": "Maria Catena Mazza",
@@ -69792,6 +69965,13 @@
     "id": "@Rgiuseppa-pulvirenti@",
     "name": "Giuseppa Pulvirenti",
     "slug": "giuseppa-pulvirenti",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsebastiano-pulvirenti@",
+    "name": "Sebastiano Pulvirenti",
+    "slug": "sebastiano-pulvirenti",
     "living": false,
     "via": "read"
    }
@@ -81203,6 +81383,66 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsebastiano-pulvirenti@",
+  "slug": "sebastiano-pulvirenti",
+  "name": "Sebastiano Pulvirenti",
+  "key": "Sebastiano Pulvirenti (m. 1804)",
+  "given": "Sebastiano",
+  "surname": "Pulvirenti",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 1804 (a groom that year)",
+  "diedText": "",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "Piedimonte Etneo",
+    "text": "before 1804 (a groom that year)"
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo parish marriage book of 1777 onward (FamilySearch image group M98V-C5G, image 244, right page",
+   "no waypoint established)"
+  ],
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, image 244, enlarged): a proclamation-and-marriage entry of 1804, in Latin, among acts of 6, 10 and 15 August 1804. «pro matrimonio contrahendo inter Sebastianum Pulvirenti Civem Maschalarum, sed hic degentem, fil. leg. et nat. Mariani, et Agathae Barbagallo, sponsum ex una parte, et Agatham lo Coco etiam Civem Maschalarum, sed etiam hic degentem, fil. leg. et nat. Antonii et Mariae Catanzaro, sponsam ex alia»; married by the deputy of the archpriest, the 19th of the month (the month is not settled: the head of the act sits at the foot of the left page), before Mro. Vincentius Vasta and Dr. Josephus Cassisi. HIS PARENTS' NAMES ARE THOSE OF GIUSEPPA PULVIRENTI'S (daughter of the late Mariano and the late Agata Barbagallo, Morti 1843 atto 60), so he is very probably her brother; the act does not name her, and he is joined to the same parents on that evidence alone. The family is entered as of Mascali, though Giuseppa's death act says she was born at Piedimonte.",
+  "registerGen": "7",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rmariano-pulvirenti@",
+    "name": "Mariano Pulvirenti",
+    "slug": "mariano-pulvirenti",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ragata-barbagallo@",
+    "name": "Agata Barbagallo",
+    "slug": "agata-barbagallo",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],

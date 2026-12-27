@@ -3120,7 +3120,7 @@
   "outcome": "done",
   "url": "https://antenati.cultura.gov.it/",
   "tags": [
-   "Coco",
+   "Lo Coco",
    "Nicotra"
   ]
  },
@@ -8675,7 +8675,7 @@
   "tags": [
    "Mazza",
    "Patane",
-   "Coco",
+   "Lo Coco",
    "Domenica",
    "Pulvirenti"
   ]
@@ -8734,7 +8734,7 @@
   "tags": [
    "Mazza",
    "Patane",
-   "Coco",
+   "Lo Coco",
    "Pulvirenti",
    "Nicotra"
   ]
@@ -12111,7 +12111,7 @@
    "Toscano",
    "Arlotta",
    "Cavallaro",
-   "Coco"
+   "Lo Coco"
   ]
  },
  {
@@ -28000,7 +28000,7 @@
    "Catalano",
    "Raiti",
    "Grasso",
-   "Coco"
+   "Lo Coco"
   ]
  },
  {
@@ -38900,6 +38900,43 @@
   "tags": [
    "Mazza",
    "Pulvirenti"
+  ]
+ },
+ {
+  "key": "src/src-piedimonte-etneo-parish-marriage-book-1804-sebastiano-pulvirenti-son-of-mariano-and-agata-barbagallo-and-the-acts-scanned-for-orazio-mazza-beb85c",
+  "status": "done",
+  "when": "2026-12-27",
+  "source": "FamilySearch, Piedimonte Etneo parish registers, marriage book of 1777 onward (item 2 of the viewer image group M98V-C55, images 145 to 814); no waypoint established",
+  "scope": "Images 168 to 330, the first run of acts and a second groom index, taken in the machine transcript (the first pass missed 59 of them, which were taken again until every image had text; a Latin hand of the 1790s reads badly in it), searched for Mazza, Marza, Pulvirenti and its garbles, and Orazio, Horatius and Oratius. Every hit was looked at; the one act that mattered, image 244, was read at the picture and enlarged. Images 331 to 460 were passed through once only; many returned no text and were not taken again, so they are not read.",
+  "result": "FOUND, image 244, right page, an act of 1804 among those of 6, 10 and 15 August 1804: Sebastiano Pulvirenti, a citizen of Mascali living at Piedimonte, son of Mariano and Agata Barbagallo, marries Agata lo Coco, also of Mascali and living there, daughter of Antonio and Maria Catanzaro; the 19th of a month not settled; witnesses Vincenzo Vasta and Giuseppe Cassisi. His parents carry the names of Giuseppa Pulvirenti's parents, so he is very probably her brother; the act does not name her. Not found in these images: any marriage of an Orazio Mazza, or of a Giuseppa Pulvirenti to any man. Other Pulvirenti met in later acts are not joined to anyone. This does not show the marriage is not in the book: the machine's text is poor, the index years end near 1811, and the Pulvirenti were of Mascali, whose parish books are the next place to look.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Pulvirenti",
+   "Barbagallo",
+   "Coco"
+  ],
+  "for": [
+   [
+    "/people/sebastiano-pulvirenti-1804/",
+    "Sebastiano Pulvirenti (m. 1804)"
+   ],
+   [
+    "/people/agata-lo-coco-1804/",
+    "Agata Lo Coco (m. 1804)"
+   ],
+   [
+    "/people/antonio-lo-coco/",
+    "Antonio Lo Coco (father of Agata Lo Coco)"
+   ],
+   [
+    "/people/maria-catanzaro/",
+    "Maria Catanzaro (mother of Agata Lo Coco)"
+   ]
+  ],
+  "ev": [
+   "/people/giuseppa-pulvirenti/"
   ]
  }
 ]
