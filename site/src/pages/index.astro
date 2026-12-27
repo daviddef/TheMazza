@@ -18,6 +18,12 @@ import atlas from "../../public/atlas-data.json";
 import focus from "../data/focus.json";
 import { FURTHEST_KM } from "../lib/distance.js";
 import { people } from "../lib/people.js";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import questionsData from "../data/questions.json";
+/* The people file the Tree Canvas and the person pages' roots panel are built from (tools/build-tree-page.py). HomeViews draws one star for each
+   person in it who is dead and drawn, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
+import rootsAtlas from "../../../data/tree-page/atlas-data.json";
 
 const p = (n) => places.find((x) => x.name.startsWith(n)) || { n: 0 };
 /* COUNTED THE WAY THE PAGE IT LINKS TO COUNTS. This row used to read
@@ -66,6 +72,26 @@ const more = [
 /* ONE TREE ON THE FRONT PAGE: the Mazza name line (src/lib/descent.js). The longer lines through
    the women are on their family pages. */
 const spineRows = mazzaRows;
+
+/* The four pictures under the doors (Kit HomeViews, 27 December 2026). The moves are the crossings the tree file holds as routes
+   (tree.people[].route, built from the crossings the archive has read): each grandparent's town to Fremantle in the year the ship arrived,
+   and on to Brisbane, which no record dates, so that leg carries no year. Coordinates are the places the tree file's own atlas slice holds. */
+const stopAt = new Map(rootsAtlas.places.map((q) => [q.n, { name: q.n, lat: q.lat, lon: q.lon }]));
+const moveLegs = (() => {
+  const seenLeg = new Map();
+  for (const x of treeFile.people) {
+    const r = x.route || [];
+    for (let i = 0; i + 1 < r.length; i++) {
+      const [a, b] = [r[i], r[i + 1]];
+      if (!stopAt.has(a[0]) || !stopAt.has(b[0])) continue;
+      const key = a[0] + ">" + b[0];
+      if (!seenLeg.has(key)) seenLeg.set(key, { from: stopAt.get(a[0]), to: stopAt.get(b[0]), when: b[1] ? String(b[1]) : "", grade: "doc" });
+    }
+  }
+  return [...seenLeg.values()].sort((m, n) => (Number(m.when) || 9999) - (Number(n.when) || 9999));
+})();
+/* questions.json says state, HomeViews reads status */
+const planQuestions = questionsData.map((x) => ({ q: x.q, status: x.state }));
 ---
 <Base title="The Mazza Archive" bare={true}>
   <figure class="fhero">
@@ -126,6 +152,8 @@ const spineRows = mazzaRows;
     { href: u("/briatico-tested/"), name: "A claim, tested", blurb: "The Prostamo were said to reach 1697. The audit shows what is documented, what is asserted, and by a tree already wrong by six years elsewhere.", cta: "The audit →" },
     { href: u("/nudgee/"), name: "Four plots in a row", blurb: "All four of Michael Rocco Mazza's grandparents lie in consecutive plots V-1026 to V-1029, having arrived on four different sailings.", cta: "The register →" },
   ]} />
+  <HomeViews archive="mazza" legs={moveLegs} tree={treeFile} rows={spineRows} questions={planQuestions}
+             planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
   <section class="feat">
     <h2 style="margin-top:6px">Where this family can actually be put</h2>
     <p class="dek" style="margin-top:10px">Calabrian towns on one side of the strait, <strong>four Sicilian comuni within ten kilometres</strong> on the other, and a Brisbane parish where the quarters met. <strong>Every dot is a place this archive can put a named person in, and its size is how many stand there.</strong> The biggest are labelled; the colours are this archive's own regions. The coast and the borders under them are real — Natural Earth, clipped to this frame — so a dot can be read as somewhere rather than as a position in an empty box.</p>
