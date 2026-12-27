@@ -1,8 +1,8 @@
 [
  {
   "surname": "Mazza",
-  "n": 222,
-  "dead": 209,
+  "n": 225,
+  "dead": 212,
   "living": 13,
   "first": 1748,
   "last": 2012,
@@ -567,6 +567,17 @@
   ]
  },
  {
+  "surname": "Sapienza",
+  "n": 4,
+  "dead": 4,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Riposto"
+  ]
+ },
+ {
   "surname": "Crupi",
   "n": 4,
   "dead": 4,
@@ -962,17 +973,6 @@
   ]
  },
  {
-  "surname": "Sapienza",
-  "n": 2,
-  "dead": 2,
-  "living": 0,
-  "first": null,
-  "last": null,
-  "places": [
-   "Riposto"
-  ]
- },
- {
   "surname": "Mannella",
   "n": 2,
   "dead": 2,
@@ -1015,6 +1015,15 @@
   "places": [
    "Mascali"
   ]
+ },
+ {
+  "surname": "Caterina",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
  },
  {
   "surname": "Cichello",
@@ -1844,6 +1853,15 @@
   "places": [
    "Piedimonte Etneo"
   ]
+ },
+ {
+  "surname": "Privitera",
+  "n": 1,
+  "dead": 1,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
  },
  {
   "surname": "Cannavò",

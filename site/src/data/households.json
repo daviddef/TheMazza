@@ -14800,6 +14800,23 @@
  },
  {
   "name": "Antonia Sapienza",
+  "head": "antonia-sapienza-1",
+  "headId": "@Rantonia-sapienza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ralfio-mazza-5@",
+    "name": "Alfio Mazza",
+    "slug": "alfio-mazza-1793",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Antonia Sapienza",
   "head": "antonia-sapienza",
   "headId": "@Rantonia-sapienza@",
   "spouse": null,
@@ -15059,6 +15076,40 @@
    }
   ],
   "place": "Zambrone",
+  "born": null
+ },
+ {
+  "name": "Caterina",
+  "head": "caterina",
+  "headId": "@Rcaterina@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rantonia-sapienza-2@",
+    "name": "Antonia Sapienza",
+    "slug": "antonia-sapienza-1",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Caterina",
+  "head": "caterina-2",
+  "headId": "@Rcaterina-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rinnocenzio-mazza-3@",
+    "name": "Innocenzio Mazza",
+    "slug": "innocenzio-mazza-1752",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {
@@ -15896,6 +15947,23 @@
   "born": null
  },
  {
+  "name": "Innocenzio Mazza",
+  "head": "innocenzio-mazza-1752",
+  "headId": "@Rinnocenzio-mazza-3@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ralfio-mazza-5@",
+    "name": "Alfio Mazza",
+    "slug": "alfio-mazza-1793",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Leonarda Mangano",
   "head": "leonarda-mangano",
   "headId": "@Rleonarda-mangano@",
@@ -16512,6 +16580,23 @@
   "born": null
  },
  {
+  "name": "Orazio Mazza",
+  "head": "orazio-mazza-1",
+  "headId": "@Rorazio-mazza-2@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rinnocenzio-mazza-3@",
+    "name": "Innocenzio Mazza",
+    "slug": "innocenzio-mazza-1752",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Paolo Ventrice",
   "head": "paolo-ventrice",
   "headId": "@Rpaolo-ventrice@",
@@ -16543,6 +16628,23 @@
    }
   ],
   "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
+  "name": "Pasquale Sapienza",
+  "head": "pasquale-sapienza",
+  "headId": "@Rpasquale-sapienza@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rantonia-sapienza-2@",
+    "name": "Antonia Sapienza",
+    "slug": "antonia-sapienza-1",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {

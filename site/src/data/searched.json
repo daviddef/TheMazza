@@ -3106,6 +3106,7 @@
    "Trovato",
    "Cavallaro",
    "Pennisi",
+   "Sapienza",
    "Russo",
    "Nicotra"
   ]
@@ -3662,7 +3663,8 @@
   "outcome": "done",
   "url": "https://antenati.cultura.gov.it/",
   "tags": [
-   "Nicotra"
+   "Nicotra",
+   "Sapienza"
   ]
  },
  {
@@ -15359,7 +15361,8 @@
    "Mazza",
    "Patane",
    "Catalano",
-   "Suderi"
+   "Suderi",
+   "Sapienza"
   ]
  },
  {
@@ -18028,6 +18031,7 @@
    "Patane",
    "Suderi",
    "Catalano",
+   "Sapienza",
    "Sorbello"
   ]
  },
@@ -20049,7 +20053,8 @@
    "Catalano",
    "Patane",
    "Suderi",
-   "Pulvirenti"
+   "Pulvirenti",
+   "Sapienza"
   ]
  },
  {
@@ -23139,6 +23144,7 @@
    "https://antenati.cultura.gov.it/ark:/12657/an_ua19994266/"
   ],
   "tags": [
+   "Sapienza",
    "Torrisi",
    "Patane",
    "Suderi",
@@ -34057,7 +34063,8 @@
   "outcome": "done",
   "url": "https://www.familysearch.org/",
   "tags": [
-   "Mazza"
+   "Mazza",
+   "Sapienza"
   ],
   "for": [
    [
@@ -36537,7 +36544,8 @@
    "https://antenati.cultura.gov.it/ark:/12657/an_ua19992622/"
   ],
   "tags": [
-   "Mazza"
+   "Mazza",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -36745,7 +36753,8 @@
    "Fichera",
    "Greco",
    "Patane",
-   "Torrisi"
+   "Torrisi",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -36785,7 +36794,8 @@
    "https://antenati.cultura.gov.it/ark:/12657/an_ua19992613/"
   ],
   "tags": [
-   "Mazza"
+   "Mazza",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -36929,7 +36939,8 @@
   "url": "https://antenati.cultura.gov.it/",
   "tags": [
    "Torrisi",
-   "Mazza"
+   "Mazza",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -36949,6 +36960,7 @@
    "Fichera",
    "Greco",
    "Patane",
+   "Sapienza",
    "Toscano"
   ],
   "nobody": true,
@@ -37066,7 +37078,8 @@
   "url": "https://antenati.cultura.gov.it/",
   "tags": [
    "Mazza",
-   "Torrisi"
+   "Torrisi",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -37083,6 +37096,7 @@
   "tags": [
    "Mazza",
    "Torrisi",
+   "Sapienza",
    "Murabito"
   ],
   "nobody": true,
@@ -37099,7 +37113,8 @@
   "url": "https://antenati.cultura.gov.it/",
   "tags": [
    "Mazza",
-   "Fichera"
+   "Fichera",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -37165,7 +37180,8 @@
   "tags": [
    "Mazza",
    "Fichera",
-   "Torrisi"
+   "Torrisi",
+   "Sapienza"
   ],
   "nobody": true,
   "logOnly": true
@@ -38950,6 +38966,7 @@
   "url": "",
   "tags": [
    "Mazza",
+   "Sapienza",
    "Pulvirenti"
   ]
  },
@@ -38963,7 +38980,76 @@
   "outcome": "part",
   "url": "",
   "tags": [
-   "Mazza"
+   "Mazza",
+   "Sapienza"
+  ]
+ },
+ {
+  "key": "src/src-viagrande-1752-and-zafferana-etnea-1793-parish-marriages-innocenzio-mazza-and-antonia-sapienza-80e431",
+  "status": "done",
+  "when": "2026-12-27",
+  "source": "FamilySearch, Italy, Catania, Arcidiocesi di Catania, Catholic Church Records, 1515-1941 (name index), and the two register images it points to: the Viagrande parish marriage register (image 1557 of 2,826 in the viewer group of the Viagrande books) and the Zafferana Etnea parish marriage register (image 2216 of 2,941 in the group of the Nicolosi and Zafferana Etnea books); no waypoint established",
+  "scope": "The name index searched for Antonia Sapienza with a husband Innocentius Mazza, and for Horatius Mazza with a father Innocentius, born 1745 to 1770 (first page of each). Two hits were opened and read at the image, enlarged, with the machine text beside them: the marriage of Innocentius Maza and Antonia Sapienza at Viagrande (indexed 21 November 1752; the year 1752 reads at the image) and the marriage of Alphius Mazza, son of Innocentius and Antonia Sapienza, to Agatha Privitera at Zafferana Etnea (indexed 23 January 1793).",
+  "result": "Found, and not joined to the Piedimonte line. 1752: Innocentius Maza, lawful son of Oratius and Catharina, married Antonia Sapienza, lawful daughter of Paschalis and Catharina Sapienza, the witnesses being the priests Don Carlo Pulvirenti and Don Cirino Grasso. 1793: their son Alphius Mazza married Agatha Privitera at Zafferana Etnea, the act naming his parents Innocentius, marked qu. (read as the late), and Antonia Sapienza. These are the same two names as Orazio Mazza's parents in his death act of 1828, and Orazio bears the groom's father's name, but Orazio was given as eighty at his death and born in the territory of Piedimonte, four years before this marriage, and no baptism of a Horatius to this couple was found in the index; so the two couples may be one or two. The day and the month of each act come from the index; the groom's mother's surname (the machine text offers Ferro) and Agatha's parents were not settled. A second Horatio Mazza, with a wife Angela Gregorio, was listed in the same index and not opened.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Sapienza",
+   "Mazza",
+   "Pulvirenti",
+   "Grasso"
+  ],
+  "for": [
+   [
+    "/people/innocenzio-mazza-1752/",
+    "Innocenzio Mazza"
+   ],
+   [
+    "/people/antonia-sapienza-1/",
+    "Antonia Sapienza"
+   ],
+   [
+    "/people/orazio-mazza-1/",
+    "Orazio Mazza"
+   ],
+   [
+    "/people/caterina-2/",
+    "Caterina"
+   ],
+   [
+    "/people/pasquale-sapienza/",
+    "Pasquale Sapienza"
+   ],
+   [
+    "/people/caterina/",
+    "Caterina"
+   ],
+   [
+    "/people/alfio-mazza-1793/",
+    "Alfio Mazza"
+   ],
+   [
+    "/people/agata-privitera/",
+    "Agata Privitera"
+   ]
+  ],
+  "ev": [
+   "/people/antonia-sapienza/",
+   "/people/innocenzio-mazza-1828/"
+  ]
+ },
+ {
+  "key": "src/src-piedimonte-etneo-parish-death-book-fs-images-1900-to-1950-scanned-for-mazza-and-sapienza-5c69e0",
+  "status": "part",
+  "when": "2026-12-27",
+  "source": "FamilySearch, Piedimonte Etneo parish registers, the death book that runs from 1689 (viewer image group M98V-C55, group images 1264 to 2976); no waypoint established",
+  "scope": "The machine transcript of group images 1900 to 1949 (50 images, about 1762 to 1767 by sampling: 1757 at image 1820, 1764 at 1910, 1774 at 2000, 1786 at 2090, 1802 at 2270, 1819 at 2450), looked for Mazza, Sapienza in its written forms, Innocentius and Horatius. The viewer must be switched to the image group to number images this way; opened by its ark it shows item 3 alone.",
+  "result": "No hit for any of the four names in these 50 images in the machine text. The scan was stopped there because the tab slowed when it was not in front, so images 1950 to 2300, where a death of Antonia Sapienza before 1828 would most likely stand, are not read. Partial, and not a nil for the book.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Sapienza"
   ]
  }
 ]
