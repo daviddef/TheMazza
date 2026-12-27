@@ -14824,6 +14824,13 @@
     "slug": "venera-mazza-1768",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rjosepha-mazza@",
+    "name": "Josepha Mazza",
+    "slug": "josepha-mazza",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -15061,6 +15068,23 @@
     "id": "@Rmaria-assunta-melluso@",
     "name": "Maria Assunta Melluso",
     "slug": "maria-assunta-melluso",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Carmelo Pulviventi",
+  "head": "carmelo-pulviventi",
+  "headId": "@Rcarmelo-pulviventi@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgaetano-pulviventi@",
+    "name": "Gaetano Pulviventi",
+    "slug": "gaetano-pulviventi",
     "living": false,
     "via": "read"
    }
@@ -15984,6 +16008,13 @@
     "id": "@Rvenera-mazza-7@",
     "name": "Venera Mazza",
     "slug": "venera-mazza-1768",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rjosepha-mazza@",
+    "name": "Josepha Mazza",
+    "slug": "josepha-mazza",
     "living": false,
     "via": "read"
    }
@@ -17362,6 +17393,23 @@
     "id": "@Rignazio-mazza-3@",
     "name": "Ignazio Mazza",
     "slug": "ignazio-mazza-1770",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Vincenza Faro",
+  "head": "vincenza-faro",
+  "headId": "@Rvincenza-faro@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgaetano-pulviventi@",
+    "name": "Gaetano Pulviventi",
+    "slug": "gaetano-pulviventi",
     "living": false,
     "via": "read"
    }

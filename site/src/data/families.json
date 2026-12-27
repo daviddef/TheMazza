@@ -1,8 +1,8 @@
 [
  {
   "surname": "Mazza",
-  "n": 228,
-  "dead": 215,
+  "n": 229,
+  "dead": 216,
   "living": 13,
   "first": 1748,
   "last": 2012,
@@ -484,6 +484,18 @@
   ]
  },
  {
+  "surname": "Faro",
+  "n": 5,
+  "dead": 5,
+  "living": 0,
+  "first": 1830,
+  "last": 1887,
+  "places": [
+   "Linguaglossa",
+   "Giarre"
+  ]
+ },
+ {
   "surname": "Armanno",
   "n": 4,
   "dead": 1,
@@ -585,18 +597,6 @@
   "first": 1898,
   "last": 1989,
   "places": []
- },
- {
-  "surname": "Faro",
-  "n": 4,
-  "dead": 4,
-  "living": 0,
-  "first": 1830,
-  "last": 1887,
-  "places": [
-   "Linguaglossa",
-   "Giarre"
-  ]
  },
  {
   "surname": "Morabito",
@@ -1004,6 +1004,15 @@
   "places": [
    "Scilla"
   ]
+ },
+ {
+  "surname": "Pulviventi",
+  "n": 2,
+  "dead": 2,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": []
  },
  {
   "surname": "Tomarchio",
