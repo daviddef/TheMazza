@@ -152,10 +152,8 @@ const planQuestions = questionsData.map((x) => ({ q: x.q, status: x.state }));
     { href: u("/briatico-tested/"), name: "A claim, tested", blurb: "The Prostamo were said to reach 1697. The audit shows what is documented, what is asserted, and by a tree already wrong by six years elsewhere.", cta: "The audit →" },
     { href: u("/nudgee/"), name: "Four plots in a row", blurb: "All four of Michael Rocco Mazza's grandparents lie in consecutive plots V-1026 to V-1029, having arrived on four different sailings.", cta: "The register →" },
   ]} />
-  <div class="hv-wrap">
   <HomeViews archive="mazza" legs={moveLegs} tree={treeFile} rows={spineRows} questions={planQuestions}
              planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
-  </div>
   <section class="feat">
     <h2 style="margin-top:6px">Where this family can actually be put</h2>
     <p class="dek" style="margin-top:10px">Calabrian towns on one side of the strait, <strong>four Sicilian comuni within ten kilometres</strong> on the other, and a Brisbane parish where the quarters met. <strong>Every dot is a place this archive can put a named person in, and its size is how many stand there.</strong> The biggest are labelled; the colours are this archive's own regions. The coast and the borders under them are real — Natural Earth, clipped to this frame — so a dot can be read as somewhere rather than as a position in an empty box.</p>
@@ -332,10 +330,3 @@ const planQuestions = questionsData.map((x) => ({ q: x.q, status: x.state }));
     See <a href={u("/method/")}>Method</a>.</p>
   </section>
 </Base>
-
-<style>
-  /* HomeViews paints its cards with var(--paper, #fff), and this archive's tokens have no --paper, so in the dark theme the Canvas cards and the
-     Plan rows were white with pale text (unreadable). --panel is this archive's card colour. Delete this block when the Kit's fallback is
-     var(--paper, var(--panel, #fff)). */
-  .hv-wrap { --paper: var(--panel); }
-</style>
