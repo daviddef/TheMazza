@@ -1,5 +1,5 @@
-@font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:86.6%}
-@font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%}
+@font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:86.6%;ascent-override:116.3%;descent-override:34.4%;line-gap-override:0%}
+@font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%;ascent-override:93.9%;descent-override:23.9%;line-gap-override:0%}
 :root{
   --ground:#F2EEE5; --panel:#FAF7F1; --panel-2:#E8E2D5;
   --ink:#221D18; --ink-2:#584F44; --ink-3:#6C645A;
