@@ -1,3 +1,5 @@
+@font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:86.6%}
+@font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%}
 :root{
   --ground:#F2EEE5; --panel:#FAF7F1; --panel-2:#E8E2D5;
   --ink:#221D18; --ink-2:#584F44; --ink-3:#6C645A;
@@ -9,8 +11,8 @@
   --r-feudal:#8A8073; --r-venice:#A8802C; --r-habsburg:#4A5A63; --r-napo:#7C6E96;
   --r-italy:#4E7A55; --r-german:#4A4340; --r-yugo:#8A2B16; --r-croatia:#2F5D50;
   --band-label:#F5F1E8;
-  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --serif:"EB Garamond","EB Garamond Fallback",Georgia,"Times New Roman",serif;
+  --sans:"Libre Franklin","Libre Franklin Fallback","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
   --maxw:1080px;
 }
