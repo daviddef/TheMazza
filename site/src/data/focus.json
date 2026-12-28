@@ -1,10 +1,10 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 229,
+  "total": 231,
   "groups": [
    {
-    "n": 165,
+    "n": 167,
     "earliest": 1748,
     "latest": 1952,
     "towns": [
@@ -106,6 +106,24 @@
       "comp": 0
      },
      {
+      "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
+      "slug": "salvatore-giuseppe-ignazio-mazza",
+      "name": "Salvatore Giuseppe Ignazio Mazza",
+      "surname": "Mazza",
+      "born": 1810,
+      "died": null,
+      "bornText": "20 October 1810",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Baptisms 1810 act 9 (FamilySearch film 007490024, item 2, image 155",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
       "id": "@Rgiuseppe-mazza-2@",
       "slug": "giuseppe-mazza-2",
       "name": "Giuseppe Mazza",
@@ -136,6 +154,24 @@
       "registerSources": [
        "Piedimonte Etneo, Matrimoni 1844 atto 30 (table, image 90) and the notification of 11 Aug 1844 (memorandum 1844, no. 27 of the short notices)",
        "Matrimoni 1844 atto 30 (file, an_ua72220 images 189-195)"
+      ],
+      "living": false,
+      "birthPlace": "Piedimonte Etneo",
+      "comp": 0
+     },
+     {
+      "id": "@Rpasquale-giuseppe-mazza@",
+      "slug": "pasquale-giuseppe-mazza",
+      "name": "Pasquale Giuseppe Mazza",
+      "surname": "Mazza",
+      "born": 1814,
+      "died": null,
+      "bornText": "17 March 1814",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Piedimonte Etneo, Baptisms 1814 act 6 (FamilySearch film 007490024, item 2, image 196",
+       "no waypoint established)"
       ],
       "living": false,
       "birthPlace": "Piedimonte Etneo",

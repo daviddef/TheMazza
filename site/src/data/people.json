@@ -60085,6 +60085,20 @@
     "slug": "maria-catena-mazza",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
+    "name": "Salvatore Giuseppe Ignazio Mazza",
+    "slug": "salvatore-giuseppe-ignazio-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-giuseppe-mazza@",
+    "name": "Pasquale Giuseppe Mazza",
+    "slug": "pasquale-giuseppe-mazza",
+    "living": false,
+    "via": "read"
    }
   ],
   "spouses": [],
@@ -61758,7 +61772,7 @@
    "Piedimonte Etneo, Morti 1855 atto 122 (act, image 64) and row 122 (table, image 77)",
    "Nati 1836 row 108 and Nati 1837 row 107 (tables)"
   ],
-  "registerNote": "MARIANO MAZZA'S BROTHER, PROVED BY HIS DEATH ACT. Morti 1855 atto 122 (an_ua72323, image 64, left page; the act's own text, re-zoomed by the session): on 8 December 1855 at nine in the morning died at Piedimonte «Giuseppe Mazza, di anni quarantaquattro, marito di Venera Catalano», born at Piedimonte, bracciale, «figlio di fu Orazio [the first letter is a flourished O, read Grazio by the delegate] e di fu Giuseppa Pulvirenti». The declarants were Salvatore Barbagallo (44, bracciale) and Giuseppe Pagano (34, bracciale), both of Piedimonte. WHAT THIS SETTLES: (1) the father's name is ORAZIO, as the 1836 table and the 1887 death act of Mariano say, and not Ignazio (the word in the 1836 promise act); (2) Giuseppa Pulvirenti, Mariano's mother, is also the mother of this Giuseppe, so the two households (Mariano and Maria Catalano; Giuseppe and Venera Catalano) are those of two brothers; (3) the 'third household' recorded from the 1836-37 birth tables is NOT unconnected: it is Mariano's brother's. His own marriage is Matrimoni 1836 atto 3 (promise 30 January, wedding 31 January 1836; he was 25; Venera Catalano was born at Macchia and lived at San Basilio; her parents Giovanni and Giuseppa are not those of Mariano's wife, Carlo Catalano and Maria Cardillo, so the two Catalano wives are not sisters). Children known: Santo (b. 1 November 1836, died 6 November 1836), Giuseppa (b. 11 October 1837) and a Giuseppe who died as a child on 27 August 1839 (Morti 1839 row 66); no birth for him is found.",
+  "registerNote": "MARIANO MAZZA'S BROTHER, PROVED BY HIS DEATH ACT. Morti 1855 atto 122 (an_ua72323, image 64, left page; the act's own text, re-zoomed by the session): on 8 December 1855 at nine in the morning died at Piedimonte «Giuseppe Mazza, di anni quarantaquattro, marito di Venera Catalano», born at Piedimonte, bracciale, «figlio di fu Orazio [the first letter is a flourished O, read Grazio by the delegate] e di fu Giuseppa Pulvirenti». The declarants were Salvatore Barbagallo (44, bracciale) and Giuseppe Pagano (34, bracciale), both of Piedimonte. WHAT THIS SETTLES: (1) the father's name is ORAZIO, as the 1836 table and the 1887 death act of Mariano say, and not Ignazio (the word in the 1836 promise act); (2) Giuseppa Pulvirenti, Mariano's mother, is also the mother of this Giuseppe, so the two households (Mariano and Maria Catalano; Giuseppe and Venera Catalano) are those of two brothers; (3) the 'third household' recorded from the 1836-37 birth tables is NOT unconnected: it is Mariano's brother's. His own marriage is Matrimoni 1836 atto 3 (promise 30 January, wedding 31 January 1836; he was 25; Venera Catalano was born at Macchia and lived at San Basilio; her parents Giovanni and Giuseppa are not those of Mariano's wife, Carlo Catalano and Maria Cardillo, so the two Catalano wives are not sisters). Children known: Santo (b. 1 November 1836, died 6 November 1836), Giuseppa (b. 11 October 1837) and a Giuseppe who died as a child on 27 August 1839 (Morti 1839 row 66); no birth for him is found.  28 DEC 2026: TWO BAPTISMS OF ORAZIO'S SONS CARRY HIS NAME JOSEPHUS and either may be his: Salvatore Giuseppe Ignazio, 20 October 1810, and Pasquale Giuseppe, 17 March 1814 (both read at the image, Piedimonte baptism book, film 007490024 item 2, images 155 and 196). The civil death act's forty-four points to 1811; the indexed parish records (marriage 30 January 1836, death 9 December 1855 'born 1815') are unopened. Not joined to either.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -63844,6 +63858,20 @@
     "id": "@Rmaria-catena-mazza@",
     "name": "Maria Catena Mazza",
     "slug": "maria-catena-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
+    "name": "Salvatore Giuseppe Ignazio Mazza",
+    "slug": "salvatore-giuseppe-ignazio-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-giuseppe-mazza@",
+    "name": "Pasquale Giuseppe Mazza",
+    "slug": "pasquale-giuseppe-mazza",
     "living": false,
     "via": "read"
    }
@@ -72748,6 +72776,74 @@
   "ancGen": null
  },
  {
+  "id": "@Rpasquale-giuseppe-mazza@",
+  "slug": "pasquale-giuseppe-mazza",
+  "name": "Pasquale Giuseppe Mazza",
+  "key": "Pasquale Giuseppe Mazza (b. 1814, of Orazio and Giuseppa Pulvirenti)",
+  "given": "Pasquale",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1814,
+  "died": null,
+  "bornText": "17 March 1814",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "17 March 1814",
+    "year": 1814,
+    "place": "Piedimonte Etneo",
+    "text": "17 March 1814"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Baptisms 1814 act 6 (FamilySearch film 007490024, item 2, image 196",
+   "no waypoint established)"
+  ],
+  "registerNote": "A SEVENTH CHILD OF ORAZIO AND GIUSEPPA, found through the FamilySearch name index and read at the register image: film 007490024 item 2, image 196 of 638 (left page, act 6). HE MAY BE THE GIUSEPPE MAZZA WHO DIED IN 1855 (husband of Venera Catalano): that man's marriage record of 30 January 1836 is indexed with parents Oratio Mazza and Josepha, and his parish death record of 9 December 1855 is indexed as born 1815, which fits 1814 better than 1810; both index records are unopened and the identification is not made. The baptism of Salvatore Giuseppe Ignazio (20 October 1810) is the other candidate. NOT JOINED to the Giuseppe row.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rignazio-mazza@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1887",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-pulvirenti@",
+    "name": "Giuseppa Pulvirenti",
+    "slug": "giuseppa-pulvirenti",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rpasquale-mazza-2@",
   "slug": "pasquale-mazza-1889",
   "name": "Pasquale Mazza",
@@ -74421,7 +74517,7 @@
   "registerSources": [
    "Piedimonte Etneo, Morti 1889 atto 7"
   ],
-  "registerNote": "A FIFTH CHILD OF ORAZIO, found by name in her death act: 'Massa' is the clerk's slip for Mazza, and the parents are the Orazio and Giuseppa Pulvirenti of the other acts. Her husband (read 'Mangano? Mariano') has no row because his surname is a doubtful reading. Her baptism, c. 1819, is parish and is not sought. Sister of Mariano (b. c. 1809), Giuseppe, Domenica and Alfia, and of Innocenzio if he is Giuseppa's son (see the row for Angela Pulvirenti).",
+  "registerNote": "A FIFTH CHILD OF ORAZIO, found by name in her death act: 'Massa' is the clerk's slip for Mazza, and the parents are the Orazio and Giuseppa Pulvirenti of the other acts. Her husband (read 'Mangano? Mariano') has no row because his surname is a doubtful reading. Her baptism, c. 1819, is parish and is not sought. Sister of Mariano (b. c. 1809), Giuseppe, Domenica and Alfia, and of Innocenzio if he is Giuseppa's son (see the row for Angela Pulvirenti). 28 DEC 2026: HER PARISH DEATH RECORD is indexed (Acireale diocese, 21 January 1889, Piedimonte) as «Rosa Mazza», aged EIGHTY (an estimated birth of 1809), daughter of Oratius Mazza and Josepha Fulvirenti; the civil act says about seventy. The record is unopened and the age is the index's; the baptism is still not looked for.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -78586,6 +78682,74 @@
     "id": "@Rfortunata-maria-pontillo@",
     "name": "Fortunata Maria Pontillo",
     "slug": "fortunata-maria-pontillo",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
+  "slug": "salvatore-giuseppe-ignazio-mazza",
+  "name": "Salvatore Giuseppe Ignazio Mazza",
+  "key": "Salvatore Giuseppe Ignazio Mazza (b. 1810, of Orazio and Giuseppa Pulvirenti)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": 1810,
+  "died": null,
+  "bornText": "20 October 1810",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "20 October 1810",
+    "year": 1810,
+    "place": "Piedimonte Etneo",
+    "text": "20 October 1810"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "Piedimonte Etneo",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Piedimonte Etneo, Baptisms 1810 act 9 (FamilySearch film 007490024, item 2, image 155",
+   "no waypoint established)"
+  ],
+  "registerNote": "A SIXTH CHILD OF ORAZIO AND GIUSEPPA, found through the FamilySearch name index (Acireale diocese parish records, the record of Oratius Mazza in the entry for his son) and read at the register image: film 007490024 item 2, image 155 of 638 (left page, act 9). His three names are Salvatore, Giuseppe and Ignazio. HE MAY BE THE GIUSEPPE MAZZA WHO DIED IN 1855 (husband of Venera Catalano), whose civil death act gives forty-four (so born about 1811): the baptism of Pasquale Giuseppe (17 March 1814) is the other candidate, and neither is proved; if he was another child he may have died young, and no death for him has been looked for. NOT JOINED to the Giuseppe row.",
+  "registerGen": "6",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rignazio-mazza@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1887",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-pulvirenti@",
+    "name": "Giuseppa Pulvirenti",
+    "slug": "giuseppa-pulvirenti",
     "living": false,
     "via": "read"
    }
