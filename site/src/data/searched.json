@@ -39232,5 +39232,47 @@
    "Sapienza",
    "Mazza"
   ]
+ },
+ {
+  "key": "src/src-piedimonte-death-book-1950-2305-mazza-and-sapienza-in-the-machine-text-half-the-leaves-unread-52e817",
+  "status": "part",
+  "when": "2026-12-28",
+  "source": "FamilySearch, the Piedimonte Etneo parish death register 1689-1883 in the 2,976-image viewer group of the Piedimonte books (group images 1950 to 2305, deaths of about 1770 to 1810 by the dates seen: 1774 at image 2000), read in the machine transcript; no waypoint established",
+  "scope": "Images 1950 to 2305 scanned for Mazza, Maza and Sapienza. Only 179 of the 356 images returned any transcript in this pass; 177 returned none (1954-1956, 1960, 1972, 1983-1998, 2002, 2004, 2006-2022, 2024-2046, 2048-2071, 2090, 2129-2131, 2133, 2135-2138, 2150, 2152, 2154-2156, 2158-2160, 2163-2165, 2167-2168, 2170-2171, 2177-2196, 2207-2210, 2213, 2216, 2218, 2224, 2232, 2235, 2237-2247, 2251, 2255-2267, 2270, 2272, 2274-2280, 2286, 2300) and are unread. A first start on the wrong view (item numbering, not the group's) was stopped and discarded.",
+  "result": "Part, nothing found in the half that was read. The only hits are other names: Mazzoglia in the name index pages (images 2116 and 2120), Mazzara in a death entry (2212) and a garble (1979); no Mazza and no Sapienza. So no death of Orazio Mazza's parents turns up in the readable leaves of about 1770 to 1810, which proves little because half the leaves had no machine text and the machine reads this hand badly. The earlier row for images 1900 to 1949 has the same limit and was not rechecked.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Sapienza"
+  ]
+ },
+ {
+  "key": "src/src-zafferana-baptism-books-rescan-corrects-the-no-blank-claim-and-names-the-folio-68-index-line-f1ce1c",
+  "status": "part",
+  "when": "2026-12-28",
+  "source": "FamilySearch, the Zafferana Etnea parish baptism books in the viewer group of the Nicolosi and Zafferana Etnea books (2,941 images), read in the machine transcript and in the first book's letter index (images 371 and 372); no waypoint established",
+  "scope": "Rescan of images 296 to 503 for the mother's name Sapienza with the empty-leaf test corrected, then images 340 to 372 again with a longer wait. This corrects the row of 28 Dec 2026 for images 296 to 372 and 396 to 503, which said no image came back without text: that test counted the page's own text as a transcript. In the corrected pass 79 of the 208 images gave no text at first (305-308, 340-348, 353-384, 393-394, 396-397, 399, 404-407, 410-411, 448, 455-461, 463, 465, 491-503); images 340 to 372 were redone with a longer wait and all gave text.",
+  "result": "Part, no new person. Still no baptism of a Josepha Mazza in the first book to image 372 (the redone images included), and the only baptism with Antonia Sapienza as mother is still Natola (image 338) together with Alfio (image 356). The first book's index line «Joannes Mazza Innocentij», folio 68, is the baptism of 10 May 1765 of Joannes Alfius Venerandus, Alfio, who is already here from the marriage of 1793, so it names no new child. Left unread for this search: 305-308, 393-411 in part, 448, 455-465 and 491-503, and nothing past image 503.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Sapienza",
+   "Mazza"
+  ]
+ },
+ {
+  "key": "src/src-zafferana-marriage-acts-1784-1790-1801-reread-olim-jugalium-does-not-say-the-mother-was-dead-57aa7f",
+  "status": "part",
+  "when": "2026-12-28",
+  "source": "FamilySearch, the Zafferana Etnea parish marriage register in the viewer group of the Nicolosi and Zafferana Etnea books (images 2190, 2207 and 2249); no waypoint established",
+  "scope": "The three marriage acts that name Innocentius Mazza and Antonia Sapienza as parents of the bride (Josepha, 29 July 1784; Venera, 7 April 1790; Venera again, 28 November 1801) were read again at the image, enlarged, with the parents' lines zoomed. Also tried and failing on FamilySearch's side, twice each: the full-text search and the catalogue search pages (a server error). The Viagrande viewer group holds baptisms only from 1869, so no Viagrande baptism of 1753 to 1760 is reachable there, and the name index gave none.",
+  "result": "Correction of my reading in the rows of 27 and 28 Dec 2026. The phrase «olim jugalium» in the acts of 1784 and 1801 has no «quondam» before Innocentius in 1784 (his is «quondam» in 1790, 1793 and 1801), and in 1784 the groom's own parents are plain «jugalium»: it marks a marriage that has ended, which is not the same as both parents dead. The act of 1790 reads «filiam quondam Innocentii, et viventis» and so calls the mother living on 7 April 1790. So the three acts agree: Innocenzio was dead by April 1790 (probably by July 1784) and Antonia was living on 7 April 1790; her death is not found and she may have been living in 1801. The earlier rows that said the 1784 wording meant both dead, and that it conflicted with 1790, were wrong on that point.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Sapienza"
+  ]
  }
 ]
