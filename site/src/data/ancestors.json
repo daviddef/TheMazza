@@ -1257,9 +1257,9 @@
      "slug": "ignazio-mazza-1887",
      "name": "Ignazio Mazza",
      "surname": "Mazza",
-     "born": 1748,
+     "born": null,
      "died": 1828,
-     "bornText": "c. 1748",
+     "bornText": "before 1752, if the age of eighty at his death in 1828 is right (so about 1748); his baptism is not found",
      "diedText": "8 September 1828 (at 2 in the afternoon, 'due pomeridiane', in the countryside of Piedimonte; Morti 1828 act 66, an_ua72293 image 36, the act itself read 12 Nov 2026)",
      "fromRegister": true,
      "registerSources": [
@@ -1796,17 +1796,18 @@
      "comp": 1
     },
     {
-     "id": "@Rinnocenzio-mazza-2@",
-     "slug": "innocenzio-mazza-1828",
+     "id": "@Rinnocenzio-mazza-3@",
+     "slug": "innocenzio-mazza-1752",
      "name": "Innocenzio Mazza",
      "surname": "Mazza",
      "born": null,
      "died": null,
-     "bornText": "",
-     "diedText": "before 8 September 1828",
+     "bornText": "before 1752",
+     "diedText": "before 7 April 1790",
      "fromRegister": true,
      "registerSources": [
-      "Piedimonte Etneo, Morti 1828 act 66 (extract in the Matrimoni 1842 atto 5 and 1844 atto 30 files)"
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
      ],
      "living": false,
      "birthPlace": "",
@@ -1899,17 +1900,18 @@
      "comp": 0
     },
     {
-     "id": "@Rantonia-sapienza@",
-     "slug": "antonia-sapienza",
+     "id": "@Rantonia-sapienza-2@",
+     "slug": "antonia-sapienza-1",
      "name": "Antonia Sapienza",
      "surname": "Sapienza",
      "born": null,
      "died": null,
      "bornText": "",
-     "diedText": "before 8 September 1828",
+     "diedText": "after 7 April 1790, before 8 September 1828 (living on 7 April 1790; «defunta» in her son's death extract of 8 September 1828)",
      "fromRegister": true,
      "registerSources": [
-      "Piedimonte Etneo, Morti 1828 act 66 (extract in the Matrimoni 1842 atto 5 and 1844 atto 30 files)"
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
      ],
      "living": false,
      "birthPlace": "",
@@ -2002,7 +2004,7 @@
   {
    "gen": 9,
    "possible": 512,
-   "found": 12,
+   "found": 16,
    "people": [
     {
      "id": "@Rarlotta-antonio@",
@@ -2053,6 +2055,42 @@
      ],
      "living": false,
      "birthPlace": "Briatico",
+     "comp": 0
+    },
+    {
+     "id": "@Rcaterina-2@",
+     "slug": "caterina-2",
+     "name": "Caterina",
+     "surname": "Caterina",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": true,
+     "registerSources": [
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
+     ],
+     "living": false,
+     "birthPlace": "",
+     "comp": 0
+    },
+    {
+     "id": "@Rcaterina@",
+     "slug": "caterina",
+     "name": "Caterina",
+     "surname": "Caterina",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": true,
+     "registerSources": [
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
+     ],
+     "living": false,
+     "birthPlace": "",
      "comp": 0
     },
     {
@@ -2107,6 +2145,24 @@
      "comp": 0
     },
     {
+     "id": "@Rorazio-mazza-2@",
+     "slug": "orazio-mazza-1",
+     "name": "Orazio Mazza",
+     "surname": "Mazza",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": true,
+     "registerSources": [
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
+     ],
+     "living": false,
+     "birthPlace": "",
+     "comp": 0
+    },
+    {
      "id": "@Rgiuseppe-morabito@",
      "slug": "giuseppe-morabito",
      "name": "Giuseppe Morabito",
@@ -2137,6 +2193,24 @@
      "living": false,
      "birthPlace": "Briatico, Vibo Valentia, Calabria",
      "comp": 1
+    },
+    {
+     "id": "@Rpasquale-sapienza@",
+     "slug": "pasquale-sapienza",
+     "name": "Pasquale Sapienza",
+     "surname": "Sapienza",
+     "born": null,
+     "died": null,
+     "bornText": "",
+     "diedText": "",
+     "fromRegister": true,
+     "registerSources": [
+      "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+      "no waypoint established)"
+     ],
+     "living": false,
+     "birthPlace": "",
+     "comp": 0
     },
     {
      "id": "@I224@",
@@ -2264,6 +2338,6 @@
    ]
   }
  ],
- "total": 124,
+ "total": 128,
  "deepest": 10
 }

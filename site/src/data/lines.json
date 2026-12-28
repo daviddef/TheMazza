@@ -11,7 +11,7 @@
    "status": "documented",
    "statusNote": "to Simone Nicotra, named in his son's death act",
    "span": [
-    1748,
+    1809,
     null
    ],
    "statusWhy": "the oldest person on the chain is itself on a document and no wall names them: documented. Source: to Simone Nicotra, named in his son's death act (documented-line.json, Mascali Morti 1890 atto 35)",
@@ -26,8 +26,10 @@
     "maria-nicotra",
     "agata-barbagallo",
     "alfio-murabito-1825",
-    "antonia-sapienza",
+    "antonia-sapienza-1",
     "carlo-catalano",
+    "caterina",
+    "caterina-2",
     "gaetano-cassaniti",
     "gaetano-la-spina",
     "leonarda",
@@ -36,22 +38,30 @@
     "maria-currenti",
     "marianna-musumeci",
     "mariano-pulvirenti",
+    "pasquale-sapienza",
     "simone-nicotra",
     "venera-cassaneti",
     "venera-murabito"
    ],
    "nodes": [
     {
+     "place": "Orazio",
+     "year": "",
+     "why": "Orazio Mazza: no date and no place in the archive",
+     "person": "orazio-mazza-1",
+     "evidence": "read"
+    },
+    {
      "place": "Innocenzio",
      "year": "",
-     "why": "Innocenzio Mazza: died before 8 September 1828",
-     "person": "innocenzio-mazza-1828",
+     "why": "Innocenzio Mazza: born before 1752; died before 7 April 1790",
+     "person": "innocenzio-mazza-1752",
      "evidence": "read"
     },
     {
      "place": "Ignazio",
-     "year": "c. 1748",
-     "why": "Ignazio Mazza: born Piedimonte Etneo c. 1748; died 8 September 1828 (at 2 in the afternoon, 'due pomeridiane', in the countryside of Piedimonte; Morti 1828 act 66, an_ua72293 image 36, the act itself read 12 Nov 2026)",
+     "year": "",
+     "why": "Ignazio Mazza: born Piedimonte Etneo before 1752, if the age of eighty at his death in 1828 is right (so about 1748); his baptism is not found; died 8 September 1828 (at 2 in the afternoon, 'due pomeridiane', in the countryside of Piedimonte; Morti 1828 act 66, an_ua72293 image 36, the act itself read 12 Nov 2026)",
      "person": "ignazio-mazza-1887",
      "evidence": "read"
     },
@@ -364,7 +374,7 @@
    "id": "register-alone",
    "kind": "not-yet-placed",
    "head": "Proved by a register, in groups joined to nothing",
-   "note": "A register act this archive has read names each of them, and none is joined by a parent, child or marriage link to anyone in the export. They sit in 115 small groups, 68 of them one person. They are real people the archive has not yet placed, and none is drawn on a line until an act joins them to one.",
+   "note": "A register act this archive has read names each of them, and none is joined by a parent, child or marriage link to anyone in the export. They sit in 114 small groups, 68 of them one person. They are real people the archive has not yet placed, and none is drawn on a line until an act joins them to one.",
    "members": [
     "agata-lo-coco",
     "agata-privitera",
@@ -374,7 +384,6 @@
     "alfia-cavallaro",
     "alfia-mazza-1812",
     "alfio-coco",
-    "alfio-mazza-1793",
     "alfio-mazza-1854",
     "alfio-nicotra",
     "alfio-nicotra-1783",
@@ -418,7 +427,6 @@
     "annunziata-sofi-1801",
     "antonia-arena",
     "antonia-musolino",
-    "antonia-sapienza-1",
     "antonia-votano",
     "antonina-mazza-1818",
     "antonina-nicotra-1860",
@@ -455,8 +463,6 @@
     "carmine-donato-1863",
     "catarina-capucetti",
     "catarina-tomarchio",
-    "caterina",
-    "caterina-2",
     "caterina-cichello",
     "caterina-comerci",
     "caterina-majo",
@@ -595,10 +601,8 @@
     "gregorio-melluso",
     "ignazio-conti",
     "ignazio-mazza-1770",
-    "innocenzio-mazza-1752",
     "joannes-castorino",
     "joseph-gambino",
-    "josepha-mazza",
     "laurentius-valastro",
     "leonarda-mangano",
     "leonarda-nicotra",
@@ -663,7 +667,6 @@
     "mattia-delia",
     "mauro-nicotra",
     "natale-fasone",
-    "natola-venera-domenica-mazza",
     "nicola-comerci",
     "nicolina-caratozzolo",
     "nunzia-coco",
@@ -671,12 +674,10 @@
     "orazio-arena-1878",
     "orazio-arlotta",
     "orazio-arlotta-1863",
-    "orazio-mazza-1",
     "palma-nicotra",
     "paola-previtera",
     "paolo-nicotra",
     "paolo-ventrice",
-    "pasquale-sapienza",
     "pietro-crupi",
     "pietro-nicotra",
     "pietro-sorbello",
@@ -772,7 +773,6 @@
     "teresa-nicotra-1836",
     "venera-finocchiaro",
     "venera-lizzio",
-    "venera-mazza-1768",
     "venera-mazza-1796",
     "venera-mazza-1800",
     "venera-mazza-1804",
@@ -789,7 +789,7 @@
     "vittoria-donato-1838",
     "vittoria-mollo"
    ],
-   "count": 422
+   "count": 412
   },
   {
    "id": "tree-only",

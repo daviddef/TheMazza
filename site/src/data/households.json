@@ -236,79 +236,6 @@
   "born": 1746
  },
  {
-  "name": "Ignazio Mazza",
-  "head": "ignazio-mazza-1887",
-  "headId": "@Rignazio-mazza@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rmariano-mazza-2@",
-    "name": "Mariano Mazza",
-    "slug": "mariano-mazza-1809",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rinnocenzio-mazza@",
-    "name": "Innocenzio Mazza",
-    "slug": "innocenzio-mazza",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rgiuseppe-mazza-2@",
-    "name": "Giuseppe Mazza",
-    "slug": "giuseppe-mazza-2",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rdomenica@",
-    "name": "Domenica",
-    "slug": "domenica",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Ralfia-mazza@",
-    "name": "Alfia Mazza",
-    "slug": "alfia-mazza",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rrosa@",
-    "name": "Rosa",
-    "slug": "rosa-1819",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rmaria-catena-mazza@",
-    "name": "Maria Catena Mazza",
-    "slug": "maria-catena-mazza",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
-    "name": "Salvatore Giuseppe Ignazio Mazza",
-    "slug": "salvatore-giuseppe-ignazio-mazza",
-    "living": false,
-    "via": "read"
-   },
-   {
-    "id": "@Rpasquale-giuseppe-mazza@",
-    "name": "Pasquale Giuseppe Mazza",
-    "slug": "pasquale-giuseppe-mazza",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "Piedimonte Etneo",
-  "born": 1748
- },
- {
   "name": "Giovanni Costa",
   "head": "giovanni-costa",
   "headId": "@Rgiovanni-costa@",
@@ -14850,6 +14777,13 @@
   "spouse": null,
   "children": [
    {
+    "id": "@Rignazio-mazza@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1887",
+    "living": false,
+    "via": "read"
+   },
+   {
     "id": "@Ralfio-mazza-5@",
     "name": "Alfio Mazza",
     "slug": "alfio-mazza-1793",
@@ -14874,23 +14808,6 @@
     "id": "@Rjosepha-mazza@",
     "name": "Josepha Mazza",
     "slug": "josepha-mazza",
-    "living": false,
-    "via": "read"
-   }
-  ],
-  "place": "",
-  "born": null
- },
- {
-  "name": "Antonia Sapienza",
-  "head": "antonia-sapienza",
-  "headId": "@Rantonia-sapienza@",
-  "spouse": null,
-  "children": [
-   {
-    "id": "@Rignazio-mazza@",
-    "name": "Ignazio Mazza",
-    "slug": "ignazio-mazza-1887",
     "living": false,
     "via": "read"
    }
@@ -16013,20 +15930,76 @@
   "born": null
  },
  {
-  "name": "Innocenzio Mazza",
-  "head": "innocenzio-mazza-1828",
-  "headId": "@Rinnocenzio-mazza-2@",
+  "name": "Ignazio Mazza",
+  "head": "ignazio-mazza-1887",
+  "headId": "@Rignazio-mazza@",
   "spouse": null,
   "children": [
    {
-    "id": "@Rignazio-mazza@",
-    "name": "Ignazio Mazza",
-    "slug": "ignazio-mazza-1887",
+    "id": "@Rmariano-mazza-2@",
+    "name": "Mariano Mazza",
+    "slug": "mariano-mazza-1809",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rinnocenzio-mazza@",
+    "name": "Innocenzio Mazza",
+    "slug": "innocenzio-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-mazza-2@",
+    "name": "Giuseppe Mazza",
+    "slug": "giuseppe-mazza-2",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rdomenica@",
+    "name": "Domenica",
+    "slug": "domenica",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ralfia-mazza@",
+    "name": "Alfia Mazza",
+    "slug": "alfia-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rrosa@",
+    "name": "Rosa",
+    "slug": "rosa-1819",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rmaria-catena-mazza@",
+    "name": "Maria Catena Mazza",
+    "slug": "maria-catena-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
+    "name": "Salvatore Giuseppe Ignazio Mazza",
+    "slug": "salvatore-giuseppe-ignazio-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rpasquale-giuseppe-mazza@",
+    "name": "Pasquale Giuseppe Mazza",
+    "slug": "pasquale-giuseppe-mazza",
     "living": false,
     "via": "read"
    }
   ],
-  "place": "",
+  "place": "Piedimonte Etneo",
   "born": null
  },
  {
@@ -16035,6 +16008,13 @@
   "headId": "@Rinnocenzio-mazza-3@",
   "spouse": null,
   "children": [
+   {
+    "id": "@Rignazio-mazza@",
+    "name": "Ignazio Mazza",
+    "slug": "ignazio-mazza-1887",
+    "living": false,
+    "via": "read"
+   },
    {
     "id": "@Ralfio-mazza-5@",
     "name": "Alfio Mazza",

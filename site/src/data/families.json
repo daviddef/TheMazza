@@ -1,10 +1,10 @@
 [
  {
   "surname": "Mazza",
-  "n": 231,
-  "dead": 218,
+  "n": 230,
+  "dead": 217,
   "living": 13,
-  "first": 1748,
+  "first": 1766,
   "last": 2012,
   "places": [
    "Piedimonte Etneo",
@@ -591,17 +591,6 @@
   ]
  },
  {
-  "surname": "Sapienza",
-  "n": 4,
-  "dead": 4,
-  "living": 0,
-  "first": null,
-  "last": null,
-  "places": [
-   "Riposto"
-  ]
- },
- {
   "surname": "Crupi",
   "n": 4,
   "dead": 4,
@@ -752,6 +741,17 @@
   "places": [
    "Giarre",
    "Mascali"
+  ]
+ },
+ {
+  "surname": "Sapienza",
+  "n": 3,
+  "dead": 3,
+  "living": 0,
+  "first": null,
+  "last": null,
+  "places": [
+   "Riposto"
   ]
  },
  {
