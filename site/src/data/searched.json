@@ -39685,5 +39685,39 @@
    "/people/rosario-mazza-1809/",
    "/people/giovanna-pellegrino/"
   ]
+ },
+ {
+  "key": "src/antenati-aci-castello-morti-1870-images-5-to-7-acts-from-late-january-to-march-no-mazza-in-the-margin-f6ef36",
+  "status": "part",
+  "when": "2026-12-30",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Aci Castello, Morti 1870 (an_ua76774, 18 images, container 57POa2O); https://antenati.cultura.gov.it/ark:/12657/an_ua76774/",
+  "scope": "Images 5, 6 and 7 of the volume, fetched at a width of 1500 (under the native width) and read by eye: the margin name of every act on the three openings (about fourteen acts, dated from late January to about the 20th of March 1870). Images 3 and 4 (acts 1 to 5, to 15 January) and 17 and 18 (December) were read in earlier rows; images 8 to 16 are not read, so the volume is not walked.",
+  "result": "No margin name is a Mazza (the names read Brancaggio, Pappalardo, Catarami, Guarnera, Barbagallo, Bernano, Nicolosi, Torrisi, Marletta, Spada, Valastro and Guglielmino, as the hand allows); no act was opened, and a parent named Mazza in the body of an act would not show in the margin. This closes the question of the early weeks of 1870 only as far as the margins go.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Mazza",
+   "Barbagallo",
+   "Torrisi"
+  ]
+ },
+ {
+  "key": "src/antenati-piedimonte-morti-1820-to-1829-tail-tables-reread-for-sapienza-1820-to-1824-whole-the-rest-in-part-ce4ff5",
+  "status": "part",
+  "when": "2026-12-30",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile della restaurazione, Piedimonte Etneo, Morti 1820 to 1829 (an_ua72285 to an_ua72294); https://antenati.cultura.gov.it/ark:/12657/an_ua72285/",
+  "scope": "The chronological table at the tail of each year's death register (name, place, parents, day), re-read this time for the surname Sapienza and for a deceased woman named Antonia, the earlier reading having looked only for Mazza, Nicotra and Cassaniti. Read whole: 1820 (images 43 to 45, 79 deaths), 1821 (27 to 29, 48), 1822 (39 and 40, 69), 1823 (52 to 54, 96) and 1824 (73 to 77, 138). Read in part: 1825 acts 1 to 16 (image 39); 1826 acts 21 to 124 (images 66 to 68); 1828 acts 20 to 63 (image 52); 1829 acts 51 to 78 (image 47). Not read: 1825 acts 17 to the end, 1826 acts 1 to 20, all of 1827, 1828 acts 1 to 19 and 64 to the end, 1829 acts 1 to 50. The images were fetched at a width of 1600, under the native 2185; the host answered about half the requests with an empty body, so the rest were fetched in slow windows and the last ten images were left. Terms tried: Sapienza, Sapiencia, Sapientia, and Antonia as the name of the deceased; the parents column was read as well as the deceased's name.",
+  "result": "No Sapienza, in any spelling, as a deceased or as a parent or spouse, and no Antonia who could be Antonia Sapienza, in the tables read. Antonia is not shown absent from 1825 to 1829. It is a weak test either way: the civil act of her son's death of 8 September 1828 already names his mother as «fu» (late), and the Zafferana burial book of 1792 holds a widow of the right age, so a death in the 1820s was never likely. Near-names are not counted. The earlier Mazza readings of these tables are unchanged.",
+  "outcome": "part",
+  "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua72285/",
+  "urls": [
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua72285/",
+   "https://antenati.cultura.gov.it/ark:/12657/an_ua72294/"
+  ],
+  "tags": [
+   "Sapienza",
+   "Mazza",
+   "Nicotra"
+  ]
  }
 ]
