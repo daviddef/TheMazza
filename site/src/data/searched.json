@@ -39558,5 +39558,52 @@
    "Mazza",
    "Pulvirenti"
   ]
+ },
+ {
+  "key": "src/familysearch-piedimonte-parish-death-register-1828-horatius-mazza-son-of-innocentius-and-antonia-sapientia-8645c9",
+  "status": "done",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Piedimonte Etneo parish death register 1689 to 1883 (film 007490025, item 6, image 230 of 671; indexed in the Acireale diocese collection); no waypoint established",
+  "scope": "Found through the FamilySearch index (a search for Antonia Sapienza, death 1790 to 1828, by exact surname), which returns the entry as «Antonia Sapienza, mother» of Horatius Mazza; the image opened and act 67 and its neighbours 64 to 68 read at the image, zoomed.",
+  "result": "Found. Act 67, under the eighth of September 1828: «Horatius Mazza filius qd Innocentii, et Antoniae Sapientiae, aetatis ann. 80», the sacraments received, buried in the church of S. Ignazio. It names Orazio Mazza's parents as Innocentius and Antonia Sapientia and gives his age as eighty, as the civil extract does; the two come from one death and probably one informant, so they are one statement, not two. It does not give his birthplace. The FamilySearch index reads his birth as 1748, estimated from the age. It does not settle the misfit between that age and his parents' marriage of 1752 at Viagrande.",
+  "outcome": "done",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Sapienza",
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/ignazio-mazza-1887/",
+    "Ignazio Mazza"
+   ],
+   [
+    "/people/innocenzio-mazza-1752/",
+    "Innocenzio Mazza"
+   ],
+   [
+    "/people/antonia-sapienza-1/",
+    "Antonia Sapienza"
+   ]
+  ],
+  "ev": [
+   "/people/ignazio-mazza-1887/",
+   "/people/innocenzio-mazza-1752/",
+   "/people/antonia-sapienza-1/"
+  ]
+ },
+ {
+  "key": "src/familysearch-piedimonte-death-register-images-60-229-and-index-searches-antonia-sapienza-and-innocentius-mazza-burials-part-53bd37",
+  "status": "part",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Piedimonte Etneo parish death register 1689 to 1883 (film 007490025, item 6; images 60 to 229) and the FamilySearch record index; no waypoint established",
+  "scope": "A machine-text scan of images 60 to 229 (170 images; 76 gave no machine text and are unread: 69 to 71, 79 to 85, 88, 96, 110 to 122, 130 to 136, 142 to 159, 169, 186 to 188, 192, 195 to 200, 204, 207 to 211, 220, 222 to 229), terms typed Mazza, Mazzo, Marza, Maza, Sapienza, Sapientia; the register's years do not run evenly with the images and were not mapped. Also the FamilySearch index, exact surname Sapienza with the given name Antonia, death 1790 to 1828, and exact surname Mazza, death 1765 to 1798, each with Zafferana Etnea as the place (the place filter is loose; only the first page of results was read). The early images of the Piedimonte baptism book (images 1 to 54) were also scanned in the machine text for Mazza, Orazio and Innocenzio: they hold name indexes, and image 21 is an index page whose top three lines the machine reads as «Oratius, Mazza» for 1804, 1806 and 1808 (folios 20, 31 and 76); the 1804 act it points to (image 48, folio 20, act 13 of 22 January 1804) names other parents (read at the image as Josepho and Venera, surname not Mazza), so I do not know what the page indexes, and the other two lines were not opened.",
+  "result": "Part, nothing found. The 94 images with text name no Antonia Sapienza and no Mazza burial; the only Mazza lines are an index line for a Sebastiana Mazza at image 65 and the month «marzo» read as a name. The index searches return no burial of Antonia Sapienza or of Innocenzio Mazza at Zafferana Etnea on the first page, and the one entry that names her is the 1828 burial of her son. So the burials of Innocenzio (dead by 1790) and of Antonia (living on 7 April 1790, dead by 8 September 1828) are not found, and not shown to be absent: 76 images in the Piedimonte register are unread, and the Zafferana burial books, if filmed, were not located. Open lead, not counted: the three lines on image 21 of the Piedimonte baptism book; if they index children of an Orazio Mazza of 1806 and 1808 they would be Mariano's years, and they are the first thing to open.",
+  "outcome": "part",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza",
+   "Sapienza"
+  ]
  }
 ]
