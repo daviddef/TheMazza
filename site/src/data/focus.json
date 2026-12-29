@@ -1,10 +1,10 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 231,
+  "total": 234,
   "groups": [
    {
-    "n": 173,
+    "n": 176,
     "earliest": 1781,
     "latest": 1952,
     "towns": [
@@ -1802,6 +1802,24 @@
       "comp": 1
      },
      {
+      "id": "@Rgiuseppa-maria-carmela-mazza@",
+      "slug": "giuseppa-maria-carmela-mazza",
+      "name": "Giuseppa Maria Carmela Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 21 March 1795 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea baptism book of 1790 to 1799 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 568 of 2,941, second act of the right-hand page",
+       "found by a machine-text scan of images 556 to 617 for Mazza"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
       "id": "@I498@",
       "slug": "giuseppa-mazza",
       "name": "Giuseppa Mazza",
@@ -1906,6 +1924,24 @@
       "fromRegister": true,
       "registerSources": [
        "Viagrande parish marriage register, 21 November 1752 (FamilySearch image group of the Viagrande books, image 1557 of 2,826",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     },
+     {
+      "id": "@Rinnocenzo-giuseppe-mariano-mazza@",
+      "slug": "innocenzo-giuseppe-mariano-mazza",
+      "name": "Innocenzo Giuseppe Mariano Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 11 December 1792 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea baptism book of 1790 to 1799 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 554 of 2,941",
        "no waypoint established)"
       ],
       "living": false,
@@ -2262,6 +2298,24 @@
       "living": false,
       "birthPlace": "",
       "comp": 1
+     },
+     {
+      "id": "@Rorazia-maria-giuseppa-mazza@",
+      "slug": "orazia-maria-giuseppa-mazza",
+      "name": "Orazia Maria Giuseppa Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 17 February 1809 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 709 of 2,941, folio 90, second act of the left-hand page",
+       "found through the volume's own index at image 618 («Mazza Orazia di Alfio f. 90»)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
      },
      {
       "id": "@Rorazio-mazza-2@",

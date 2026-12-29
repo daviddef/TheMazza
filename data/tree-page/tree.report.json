@@ -1,12 +1,12 @@
 {
- "individuals": 1155,
- "kept": 817,
- "living": 233,
+ "individuals": 1160,
+ "kept": 823,
+ "living": 232,
  "living_policy": "omit",
- "undated_dropped": 66,
- "birth_year_estimated": 352,
- "death_year_estimated": 618,
- "placed_from_relative": 71,
+ "undated_dropped": 65,
+ "birth_year_estimated": 358,
+ "death_year_estimated": 624,
+ "placed_from_relative": 77,
  "dropped_unplaced": 92,
  "unresolved_places": {
   "Italy": 7,
@@ -46,20 +46,20 @@
   }
  },
  "people_json": {
-  "in_file": 1287,
+  "in_file": 1292,
   "living_not_read": 132,
-  "not_living_read": 1155
+  "not_living_read": 1160
  },
  "canvas_extras": {
   "undrawn_detailed": 99,
   "undrawn_without_dates_conflict": 12,
-  "name_only_cards": 372,
+  "name_only_cards": 371,
   "living": 132,
-  "no_death_recent_or_undated": 240,
+  "no_death_recent_or_undated": 239,
   "placeholders": 31
  },
  "catalogue": {
-  "people_coloured_by_a_catalogued_family": 531,
+  "people_coloured_by_a_catalogued_family": 534,
   "catalogue_families_present": [
    "arena",
    "barbuto",
@@ -106,7 +106,7 @@
    {
     "name": "Mazza",
     "from_catalogue": true,
-    "people": 87
+    "people": 90
    },
    {
     "name": "Donato",

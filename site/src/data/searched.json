@@ -39476,5 +39476,87 @@
    "Pulvirenti",
    "Domenica"
   ]
+ },
+ {
+  "key": "src/src-zafferana-baptism-books-1792-1809-children-of-alfio-mazza-and-of-venera-mazza-and-blasio-la-motta-cc5fea",
+  "status": "done",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Zafferana Etnea parish baptism books of 1790 to 1799 and 1800 to 1809 (the Nicolosi and Zafferana Etnea image group of 2,941 images; images 554, 567, 568, 579 and 709); no waypoint established",
+  "scope": "A machine-text scan of images 556 to 617 (62 images; 10 gave no machine text and are unread: 598 to 604, 608, 615 and 616), terms typed Mazza, Mazzo, Marza, Maza, Pulvirenti, Fulvirenti, Orazio, Horatio; the hits that named a Mazza were opened and read at the image with the act and its margin zoomed (images 567, 568 and 579). Image 709 was reached from the volume's own M index at image 618 («Mazza Orazia di Alfio f. 90»; folio 90 runs from image 708 into the left-hand page of 709) and image 554 from the FamilySearch Catholic Church Records index entry for Innocenzo Giuseppe Mariano Mazza, and both read at the image.",
+  "result": "Found, five children baptised at Zafferana Etnea. Of Alfio Mazza and Agata Privitera: Innocenzo Giuseppe Mariano on 11 December 1792 (image 554; the act calls the parents «sponsi futuri», six weeks before their marriage of 23 January 1793; the FamilySearch index gives the place as Catania, which is the archdiocese, and the act reads «loci Zafarane»), Giuseppa Maria Carmela on 21 March 1795 (image 568) and Orazia Maria Giuseppa on 17 February 1809 (image 709, folio 90; margin «Horatia Maria et Josepha ex Alphio et Agatha Mazza jugl.»). Of Venera Mazza and Blasio Motta (the pair married at Zafferana on 7 April 1790, Venera being a daughter of Innocenzio Mazza and Antonia Sapienza): Giuseppe Salvatore (with a third name read Vincentium in the act and Innocentius in the margin, doubtful) on 11 March 1795 (image 567; the godfather, Joseph Torrisi son of a late Horatius, is not Orazio Mazza and is not counted) and Ludovico Salvatore Giuseppe on 7 October 1796 (image 579). So Antonia Sapienza now has seven grandchildren found by her son Alfio (four, counting Salvatore of 1804 from an earlier row) and her daughter Venera (three, counting her Gambino daughter of 1802 from an earlier row). The link of the Motta boys to the Venera married in 1790 rests on the husband's name and the year, since the acts do not name her father. No Mariano, Giuseppe, Rosa or Maria Catena under Orazio Mazza appears in the 1790 to 1799 leaves scanned; the ten images with no machine text are not read.",
+  "outcome": "done",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Pulvirenti",
+   "Sapienza",
+   "Torrisi",
+   "Gambino"
+  ],
+  "for": [
+   [
+    "/people/innocenzo-giuseppe-mariano-mazza/",
+    "Innocenzo Giuseppe Mariano Mazza"
+   ],
+   [
+    "/people/giuseppa-maria-carmela-mazza/",
+    "Giuseppa Maria Carmela Mazza"
+   ],
+   [
+    "/people/orazia-maria-giuseppa-mazza/",
+    "Orazia Maria Giuseppa Mazza"
+   ],
+   [
+    "/people/giuseppe-salvatore-motta/",
+    "Giuseppe Salvatore Motta"
+   ],
+   [
+    "/people/ludovico-salvatore-giuseppe-motta/",
+    "Ludovico Salvatore Giuseppe Motta"
+   ],
+   [
+    "/people/alfio-mazza-1793/",
+    "Alfio Mazza"
+   ],
+   [
+    "/people/agata-privitera/",
+    "Agata Privitera"
+   ],
+   [
+    "/people/venera-mazza-1768/",
+    "Venera Mazza"
+   ],
+   [
+    "/people/blasio-la-motta/",
+    "Blasio la Motta"
+   ]
+  ],
+  "ev": [
+   "/people/innocenzo-giuseppe-mariano-mazza/",
+   "/people/giuseppa-maria-carmela-mazza/",
+   "/people/orazia-maria-giuseppa-mazza/",
+   "/people/giuseppe-salvatore-motta/",
+   "/people/ludovico-salvatore-giuseppe-motta/",
+   "/people/alfio-mazza-1793/",
+   "/people/agata-privitera/",
+   "/people/venera-mazza-1768/",
+   "/people/blasio-la-motta/",
+   "/people/antonia-sapienza-1/",
+   "/people/innocenzio-mazza-1752/"
+  ]
+ },
+ {
+  "key": "src/src-piedimonte-baptism-book-images-55-99-machine-text-orazio-mazza-children-part-17a14d",
+  "status": "part",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Piedimonte Etneo parish baptism book 1754-1908 (film 007490024, item 2; images 55 to 99, the years 1806 to early 1809); no waypoint established",
+  "scope": "A machine-text scan of images 55 to 99 (45 images; nine gave no machine text and are unread: 55 to 59, 61, 85, 91 and 92), terms typed Mazza, Mazzo, Marza, Maza, Pulvirenti, Orazio, Horatio. The hits (images 60, 62, 64, 66, 70, 80, 83) were read as machine text only, none opened at the image.",
+  "result": "Part. No line in the machine text of those images names a Mazza. The machine's «Marza», «Marzaria» and «Marzona» at images 62, 64, 66 and 70 stand in the given-name position of acts of other families and were not opened at the image, so they are not counted and not excluded; the «Pulvirenti» hits are godmothers and a child of other parents. Mariano Mazza (married 8 September 1836; born about 1806 to 1809 if his age is right) is therefore not found in them, and the nine images with no text and the volume's own name index for these years (not located) are unread.",
+  "outcome": "part",
+  "url": "",
+  "tags": [
+   "Mazza",
+   "Pulvirenti"
+  ]
  }
 ]

@@ -14234,6 +14234,27 @@
     "slug": "salvatore-giuliano-giuseppe-mazza",
     "living": false,
     "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-maria-carmela-mazza@",
+    "name": "Giuseppa Maria Carmela Mazza",
+    "slug": "giuseppa-maria-carmela-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazia-maria-giuseppa-mazza@",
+    "name": "Orazia Maria Giuseppa Mazza",
+    "slug": "orazia-maria-giuseppa-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rinnocenzo-giuseppe-mariano-mazza@",
+    "name": "Innocenzo Giuseppe Mariano Mazza",
+    "slug": "innocenzo-giuseppe-mariano-mazza",
+    "living": false,
+    "via": "read"
    }
   ],
   "place": "",
@@ -14341,6 +14362,27 @@
     "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
     "name": "Salvatore Giuliano Giuseppe Mazza",
     "slug": "salvatore-giuliano-giuseppe-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppa-maria-carmela-mazza@",
+    "name": "Giuseppa Maria Carmela Mazza",
+    "slug": "giuseppa-maria-carmela-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rorazia-maria-giuseppa-mazza@",
+    "name": "Orazia Maria Giuseppa Mazza",
+    "slug": "orazia-maria-giuseppa-mazza",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rinnocenzo-giuseppe-mariano-mazza@",
+    "name": "Innocenzo Giuseppe Mariano Mazza",
+    "slug": "innocenzo-giuseppe-mariano-mazza",
     "living": false,
     "via": "read"
    }
@@ -14985,6 +15027,30 @@
     "id": "@Rdomenico-mazza-2@",
     "name": "Domenico Mazza",
     "slug": "domenico-mazza-1812",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
+  "name": "Blasio la Motta",
+  "head": "blasio-la-motta",
+  "headId": "@Rblasio-la-motta@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rgiuseppe-salvatore-motta@",
+    "name": "Giuseppe Salvatore Motta",
+    "slug": "giuseppe-salvatore-motta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rludovico-salvatore-giuseppe-motta@",
+    "name": "Ludovico Salvatore Giuseppe Motta",
+    "slug": "ludovico-salvatore-giuseppe-motta",
     "living": false,
     "via": "read"
    }
@@ -17417,6 +17483,20 @@
     "id": "@Ragata-gambino@",
     "name": "Agata Gambino",
     "slug": "agata-gambino",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rgiuseppe-salvatore-motta@",
+    "name": "Giuseppe Salvatore Motta",
+    "slug": "giuseppe-salvatore-motta",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rludovico-salvatore-giuseppe-motta@",
+    "name": "Ludovico Salvatore Giuseppe Motta",
+    "slug": "ludovico-salvatore-giuseppe-motta",
     "living": false,
     "via": "read"
    }
