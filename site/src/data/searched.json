@@ -39605,5 +39605,58 @@
    "Mazza",
    "Sapienza"
   ]
+ },
+ {
+  "key": "src/familysearch-zafferana-burial-book-1753-1872-ascenzio-mazza-1784-and-antonia-mazza-1792-d82deb",
+  "status": "done",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Zafferana Etnea burial book «Religious Death Records 1753-1872» (film 005232007, item 2, 411 images, image group M9L2-HSG; the Atlas lists the volume as Zafferana Etnea Morti 1753-1910, waypoint MDX2-VZ9)",
+  "scope": "Found through the Atlas's waypoint for the volume (MDX2-VZ9), which gave the image list; opened the volume in the viewer and scanned the machine text of images 5 to 130 (1753 to about 1801) for Mazza, Maza, Sapienza and Sapienti: a first pass left 44 images with no text, a second pass with longer waits gave text for every one, so none of the 126 images is unread by the machine. Every hit was opened at the image and the act and margin zoomed. The machine garbles names, so this is not a leaf-by-leaf walk.",
+  "result": "Two burials of Mazza found and read at the image. Image 50, left-hand page, second act: 10 June 1784, Ascenzio (Ascentius) Mazza, son of Oratius, died suddenly aged about seventy, buried at S. Maria della Provvidenza: an older Mazza of Zafferana Etnea, perhaps a brother of Innocenzio Mazza (whose father is also Oratius), not joined. Image 80, right-hand page: 5 October 1792, Antonia Mazza, wife of the late Innocentius, aged about sixty-five: a possible burial of Antonia Sapienza, NOT joined, because this register names a wife by her own surname (Jacoba Grasso uxor Magistri Michaelis and others in the same acts), which would make her a Mazza by birth. Her age and date fit the 1752 marriage and the 1790 and 1793 acts. NOT found: the burial of Innocenzio Mazza, or of Oratius, or of a Sapienza who is Antonia's father (a Pascale Sapienza of 4 March 1764 reads d'anni quindici, a boy, and is not counted). Pages added for Ascenzio, Oratius and Antonia Mazza.",
+  "outcome": "done",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza",
+   "Sapienza",
+   "Grasso"
+  ],
+  "for": [
+   [
+    "/people/ascenzio-mazza/",
+    "Ascenzio Mazza"
+   ],
+   [
+    "/people/oratius-mazza/",
+    "Oratius Mazza"
+   ],
+   [
+    "/people/antonia-mazza/",
+    "Antonia Mazza"
+   ]
+  ],
+  "ev": [
+   "/people/ascenzio-mazza/",
+   "/people/oratius-mazza/",
+   "/people/antonia-mazza/",
+   "/people/antonia-sapienza-1/",
+   "/people/innocenzio-mazza-1752/"
+  ]
+ },
+ {
+  "key": "src/familysearch-piedimonte-baptism-book-given-name-index-image-20-marianus-1805-to-1809-part-51378b",
+  "status": "part",
+  "when": "2026-12-30",
+  "source": "FamilySearch, the Piedimonte Etneo baptism book «Baptism Records 1754-1908, Marriage Records 1689-1777» (film 007490024, item 2, 638 images, image group M98V-CHS)",
+  "scope": "Image 20 is a page of the book's own index by given name, with the father's surname in the middle column and the folio and act number at the right. Read the left-hand page at the image in two zoomed halves: the lines for Marianus, Marianna and Mariano under 1805, 1806, 1807, 1808 and 1809 (about forty lines).",
+  "result": "No line has the surname Mazza (the surnames read Cavallaro, Leonardi, Guarnera, Nicodemo, Raciti, Murabito, Bonaccorso, Pagano, Passalacqua, Vecchio, Riufora, Lo Coco, Vaciti, Massina, Ponaro, Spurito, Di Mauro and a few more). This does not show that no Mariano Mazza was baptised in those years: the index was read for one name form on one page, the volume's other index pages (images 21 to 29, and the 1810 volume's index at images 118 to 125) were not all read for him, and he may have been baptised at Zafferana Etnea, where the older Mazza children were. The right-hand page of image 20 is the Natalis lines. Image 21's three «Oratius Mazza» lines (1804, 1806, 1808) are still not understood: the act on image 48 that the first one seems to point to is another family's.",
+  "outcome": "part",
+  "url": "https://www.familysearch.org/",
+  "tags": [
+   "Mazza",
+   "Cavallaro",
+   "Murabito",
+   "Pagano",
+   "Lo Coco"
+  ]
  }
 ]

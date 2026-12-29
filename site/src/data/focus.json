@@ -1,7 +1,7 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 234,
+  "total": 237,
   "groups": [
    {
     "n": 176,
@@ -3844,6 +3844,64 @@
    },
    {
     "n": 1,
+    "earliest": 1727,
+    "latest": 1727,
+    "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Rantonia-mazza@",
+      "slug": "antonia-mazza",
+      "name": "Antonia Mazza",
+      "surname": "Mazza",
+      "born": 1727,
+      "died": 1792,
+      "bornText": "c. 1727",
+      "diedText": "5 October 1792, Zafferana Etnea",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea burial book, «Religious Death Records 1753-1872» (FamilySearch, film 005232007, item 2, 411 images, image group M9L2-HSG",
+       "the Atlas lists it as the Zafferana Etnea «Morti 1753-1910» volume, waypoint MDX2-VZ9), image 80 of 411"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     }
+    ]
+   },
+   {
+    "n": 1,
+    "earliest": 1714,
+    "latest": 1714,
+    "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Rascenzio-mazza@",
+      "slug": "ascenzio-mazza",
+      "name": "Ascenzio Mazza",
+      "surname": "Mazza",
+      "born": 1714,
+      "died": 1784,
+      "bornText": "c. 1714",
+      "diedText": "10 June 1784, Zafferana Etnea (a sudden death, «repentino morte»)",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea burial book, «Religious Death Records 1753-1872» (FamilySearch, film 005232007, item 2, 411 images, image group M9L2-HSG",
+       "the Atlas lists it as the Zafferana Etnea «Morti 1753-1910» volume, waypoint MDX2-VZ9), image 50 of 411, left-hand page, second act"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
+     }
+    ]
+   },
+   {
+    "n": 1,
     "earliest": null,
     "latest": null,
     "towns": [],
@@ -3919,6 +3977,35 @@
       "living": false,
       "birthPlace": "",
       "comp": 6
+     }
+    ]
+   },
+   {
+    "n": 1,
+    "earliest": null,
+    "latest": null,
+    "towns": [],
+    "component": 0,
+    "onSpine": [],
+    "ancestorSlugs": [],
+    "people": [
+     {
+      "id": "@Roratius-mazza@",
+      "slug": "oratius-mazza",
+      "name": "Oratius Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea burial book, «Religious Death Records 1753-1872» (FamilySearch, film 005232007, item 2, 411 images, image group M9L2-HSG",
+       "the Atlas lists it as the Zafferana Etnea «Morti 1753-1910» volume, waypoint MDX2-VZ9), image 50 of 411"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
      }
     ]
    }
