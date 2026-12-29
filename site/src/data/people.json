@@ -39114,9 +39114,11 @@
   "registerSources": [
    "Piedimonte Etneo, Morti 1843 atto 60",
    "Zafferana Etnea, Matrimoni 1798 (group images 2236 and 2237 of the Nicolosi and Zafferana Etnea books on FamilySearch",
+   "no waypoint established)",
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 634 of 2,941, folio 9, first act of the right-hand page",
    "no waypoint established)"
   ],
-  "registerNote": "WIFE OF MARIANO PULVIRENTI and mother of Giuseppa Pulvirenti, both dead by December 1843, from her daughter's death act. Not otherwise sought. 28 DEC 2026: NAMED IN HER DAUGHTER'S MARRIAGE ACT, Zafferana Etnea, September 1798, as «Agathae Barbagallo», wife of Marianus, with no «quondam», so not written as dead then; read at the image.",
+  "registerNote": "WIFE OF MARIANO PULVIRENTI and mother of Giuseppa Pulvirenti, both dead by December 1843, from her daughter's death act. Not otherwise sought. 28 DEC 2026: NAMED IN HER DAUGHTER'S MARRIAGE ACT, Zafferana Etnea, September 1798, as «Agathae Barbagallo», wife of Marianus, with no «quondam», so not written as dead then; read at the image. 29 DEC 2026: NAMED AGAIN IN 1801, as «Agatha Pulvirenti uxor Mariani» (her husband's surname, the clerk's way), GODMOTHER at the baptism of her grandson Innocenzio Mazza at Zafferana Etnea on 16 May 1801; the last word of the phrase reads «ejusdem avi» (the child's grandfather). Living on that day.",
   "registerGen": "8",
   "photos": [],
   "parents": [],
@@ -39142,6 +39144,74 @@
   "corrections": [],
   "onSpine": true,
   "ancGen": 8
+ },
+ {
+  "id": "@Ragata-gambino@",
+  "slug": "agata-gambino",
+  "name": "Agata Gambino",
+  "key": "Agata Gambino (baptised 1802, of Joseph Gambino and Venera Mazza)",
+  "given": "Agata",
+  "surname": "Gambino",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 21 April 1802 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 21 April 1802 (baptised that day at Zafferana Etnea; the act gives no birth day)"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 646 of 2,941, folio 20, first act of the right-hand page",
+   "no waypoint established)"
+  ],
+  "registerNote": "FIRST CHILD FOUND OF JOSEPH GAMBINO AND VENERA MAZZA, who married at Zafferana on 28 November 1801; a granddaughter of Innocenzio Mazza and Antonia Sapienza (Venera's parents). Named Agatha Maria Paschala; the first name is her godmother's. Her later life is not sought.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Rjoseph-gambino@",
+    "name": "Joseph Gambino",
+    "slug": "joseph-gambino",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Rvenera-mazza-7@",
+    "name": "Venera Mazza",
+    "slug": "venera-mazza-1768",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
  },
  {
   "id": "@Ragata-leonardi@",
@@ -39449,7 +39519,7 @@
   "key": "Agata Privitera (m. 1793 at Zafferana)",
   "given": "Agata",
   "surname": "Privitera",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": null,
@@ -39466,11 +39536,19 @@
    "Zafferana Etnea parish marriage register, 23 January 1793 (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 2216 of 2,941",
    "no waypoint established)"
   ],
-  "registerNote": "Alfio Mazza's bride in the Zafferana act of 1793, written Agatham Privitera. Her parents were not read.",
+  "registerNote": "Alfio Mazza's bride in the Zafferana act of 1793, written Agatham Privitera. Her parents were not read. 29 DEC 2026: NAMED AS THE MOTHER, «Agatha Privitera», in the Zafferana Etnea baptism of her son Salvatore Giuliano Giuseppe on 28 January 1804, wife of Alfio Mazza; read at the image.",
   "registerGen": "—",
   "photos": [],
   "parents": [],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+    "name": "Salvatore Giuliano Giuseppe Mazza",
+    "slug": "salvatore-giuliano-giuseppe-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -39674,6 +39752,51 @@
     "via": "read"
    }
   ],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
+  "id": "@Ragata-lo-sciuto@",
+  "slug": "agata-lo-sciuto",
+  "name": "Agata lo Sciuto",
+  "key": "Agata lo Sciuto (wife of Gaetano; godmother in 1802)",
+  "given": "Agata",
+  "surname": "lo Sciuto",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 646 of 2,941, folio 20, first act of the right-hand page",
+   "no waypoint established)"
+  ],
+  "registerNote": "«Agatha lo Sciuto uxor Cajetani», the godmother of Agata Gambino at Zafferana Etnea on 21 April 1802, written in the act with her own surname (lo Sciuto) and her husband's forename only. Her husband's surname is not given in the act. Nothing more is known; not shown to be kin of any other lo Sciuto of this archive (Salvatore, Giuseppe, Pietro and Settimo lo Sciuto witnessed marriages at Zafferana in 1784 to 1801).",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -40430,7 +40553,7 @@
   "key": "Alfio Mazza (m. 1793 at Zafferana)",
   "given": "Alfio",
   "surname": "Mazza",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": null,
@@ -40457,7 +40580,7 @@
    "no waypoint established)",
    "Zafferana Etnea baptism of 10 May 1765 (image 356)"
   ],
-  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged): «Alphium Mazza filium qu. Innocentij et Antoniae Sapienzae» marrying Agatham Privitera, after banns on 31 December 1792 and 1 and 6 January 1793 in the mother church of Zafferana, before the chaplain-curate Don Antonino la Vosa. The day, 23 January, is the FamilySearch index's. The register is Zafferana's, so the family lived within Zafferana's parish in 1793. A brother of Orazio Mazza of Piedimonte (d. 1828) by the join of 28 Dec 2026 (see the rows of their parents and of Orazio); the Viagrande and Zafferana group joins the Piedimonte line through him, and the join is not settled (see the parents' rows). THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): «Die decimo Mensis Maij XIII Indictione … 1765 … hodie Venerdì» (a Friday: 10 May 1765), the chaplain Don Antonino Motta baptised at Zafferana «infantem natum» of Innocentius Mazza and Antonia (the surname is written Sapara and read as Sapienza), spouses, and gave him the name «Joannes Alfius Venerus» (in the margin «Joannes Alfius Venerandus Mazza»); the godfather was Joannes Mazza of Viagrande (written «Terre Viae Magnae»). His birth date is not stated. THIS IS THE SAME MAN: the 1793 act names his parents as Innocentius, marked qu., and Antonia Sapienza; the 1765 act names them as Innocentius Mazza and Antonia, spouses.",
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged): «Alphium Mazza filium qu. Innocentij et Antoniae Sapienzae» marrying Agatham Privitera, after banns on 31 December 1792 and 1 and 6 January 1793 in the mother church of Zafferana, before the chaplain-curate Don Antonino la Vosa. The day, 23 January, is the FamilySearch index's. The register is Zafferana's, so the family lived within Zafferana's parish in 1793. A brother of Orazio Mazza of Piedimonte (d. 1828) by the join of 28 Dec 2026 (see the rows of their parents and of Orazio); the Viagrande and Zafferana group joins the Piedimonte line through him, and the join is not settled (see the parents' rows). THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, with the machine text beside it): «Die decimo Mensis Maij XIII Indictione … 1765 … hodie Venerdì» (a Friday: 10 May 1765), the chaplain Don Antonino Motta baptised at Zafferana «infantem natum» of Innocentius Mazza and Antonia (the surname is written Sapara and read as Sapienza), spouses, and gave him the name «Joannes Alfius Venerus» (in the margin «Joannes Alfius Venerandus Mazza»); the godfather was Joannes Mazza of Viagrande (written «Terre Viae Magnae»). His birth date is not stated. THIS IS THE SAME MAN: the 1793 act names his parents as Innocentius, marked qu., and Antonia Sapienza; the 1765 act names them as Innocentius Mazza and Antonia, spouses. 29 DEC 2026, A CHILD OF THIS MARRIAGE IS FOUND: Salvatore Giuliano Giuseppe, baptised at Zafferana Etnea on 28 January 1804 («natum ex Agatha Privitera, et procreatum ex Alphio Mazza jugalibus»; image 660, folio 34). The volume's index also lists «Mazza Orazia di Alfio f. 90», a later child, not read.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -40476,7 +40599,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+    "name": "Salvatore Giuliano Giuseppe Mazza",
+    "slug": "salvatore-giuliano-giuseppe-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -55823,6 +55954,51 @@
   "ancGen": null
  },
  {
+  "id": "@Rgaetano@",
+  "slug": "gaetano-1",
+  "name": "Gaetano",
+  "key": "Gaetano (husband of Agata lo Sciuto, in 1802)",
+  "given": "Gaetano",
+  "surname": "Gaetano",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 646 of 2,941, folio 20, first act of the right-hand page",
+   "no waypoint established)"
+  ],
+  "registerNote": "Named only by his forename, «Cajetani», as the husband of Agatha lo Sciuto in the Zafferana baptism of 21 April 1802; his surname and trade are not given. NOT the Gaetano Pulviventi who married Josepha Mazza in 1784: nothing ties the two.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rgaetano-anile@",
   "slug": "gaetano-anile",
   "name": "Gaetano Anile",
@@ -59982,9 +60158,11 @@
    "Matrimoni memorandum 1841 no. 31 and 1844 no. 27",
    "Morti 1887 atto 10 ('fu Polvirenti Giuseppa')",
    "Zafferana Etnea, Matrimoni 1798 (group images 2236 and 2237 of the Nicolosi and Zafferana Etnea books on FamilySearch",
+   "no waypoint established)",
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 634 of 2,941, folio 9, first act of the right-hand page",
    "no waypoint established)"
   ],
-  "registerNote": "MARIANO, GIUSEPPE, DOMENICA AND ALFIA MAZZA'S MOTHER, AND HER DEATH IS FOUND. Morti 1843 atto 60 (an_ua72308, image 33, left page; the act's text was re-zoomed by the session): on 25 December 1843 at eight in the morning died at Piedimonte «Giuseppa Pulvirenti, di anni se[ssan]ta, moglie di fu Orazio Mazza, nata in Piedimonte, filandiera, figlia di fu Mariano e di fu Agata Barbagallo»; declarants Mastro Orazio Cardile (muratore) and Francesco Morabito (bracciale). The age is cut by the line break; the husband's surname reads Mazza (Marza in the delegate's reading). WHAT IT SETTLES: (1) she is the mother of the four known children (Mariano, Giuseppe, Domenica, Alfia), who name her in their notices and acts; (2) her father was MARIANO PULVIRENTI and her mother AGATA BARBAGALLO, both dead by 1843, so Mariano Mazza (b. c. 1809) carries his maternal grandfather's name, as the naming custom says (and his own son Rosario's first son, Mariano, b. 1872, carries it again); (3) her husband ORAZIO MAZZA was dead before December 1841 and, if the 1836 acts say 'fu' for him, before January 1836: his own death has not been looked for (Morti tables before 1836 were read for Mazza and Marza only from 1834). Her age at death makes Mariano's birth year (c. 1809) arithmetic possible for her at any of the ages quoted. 28 DEC 2026: HER MARRIAGE ACT IS FOUND: at Zafferana Etnea in September 1798 (head read as the ninth; the index says the fifteenth) she married Orazio Mazza, and the act calls her daughter of Mariano and Agatha Barbagallo, neither marked «quondam», so not written as dead then; she signs her own name. See the row of Orazio Mazza for the act. THE 1843 DEATH ACT'S «nata in Piedimonte» IS NOT SETTLED BY THIS: it only shows the marriage was at Zafferana.",
+  "registerNote": "MARIANO, GIUSEPPE, DOMENICA AND ALFIA MAZZA'S MOTHER, AND HER DEATH IS FOUND. Morti 1843 atto 60 (an_ua72308, image 33, left page; the act's text was re-zoomed by the session): on 25 December 1843 at eight in the morning died at Piedimonte «Giuseppa Pulvirenti, di anni se[ssan]ta, moglie di fu Orazio Mazza, nata in Piedimonte, filandiera, figlia di fu Mariano e di fu Agata Barbagallo»; declarants Mastro Orazio Cardile (muratore) and Francesco Morabito (bracciale). The age is cut by the line break; the husband's surname reads Mazza (Marza in the delegate's reading). WHAT IT SETTLES: (1) she is the mother of the four known children (Mariano, Giuseppe, Domenica, Alfia), who name her in their notices and acts; (2) her father was MARIANO PULVIRENTI and her mother AGATA BARBAGALLO, both dead by 1843, so Mariano Mazza (b. c. 1809) carries his maternal grandfather's name, as the naming custom says (and his own son Rosario's first son, Mariano, b. 1872, carries it again); (3) her husband ORAZIO MAZZA was dead before December 1841 and, if the 1836 acts say 'fu' for him, before January 1836: his own death has not been looked for (Morti tables before 1836 were read for Mazza and Marza only from 1834). Her age at death makes Mariano's birth year (c. 1809) arithmetic possible for her at any of the ages quoted. 28 DEC 2026: HER MARRIAGE ACT IS FOUND: at Zafferana Etnea in September 1798 (head read as the ninth; the index says the fifteenth) she married Orazio Mazza, and the act calls her daughter of Mariano and Agatha Barbagallo, neither marked «quondam», so not written as dead then; she signs her own name. See the row of Orazio Mazza for the act. THE 1843 DEATH ACT'S «nata in Piedimonte» IS NOT SETTLED BY THIS: it only shows the marriage was at Zafferana. 29 DEC 2026: NAMED AS THE MOTHER in the Zafferana Etnea baptism of her son Innocenzio Mazza, 16 May 1801 («natum ex Josepha Pulvirenti, et procreatum ex Horatio Mazza jugalibus»); read at the image.",
   "registerGen": "7",
   "photos": [],
   "parents": [
@@ -63757,9 +63935,11 @@
    "Morti 1887 atto 10 (Orazio)",
    "Matrimoni 1842 atto 5 and 1844 atto 30 (files: the death extract, Morti 1828 act 66)",
    "Zafferana Etnea, Matrimoni 1798 (group images 2236 and 2237 of the Nicolosi and Zafferana Etnea books on FamilySearch",
+   "no waypoint established)",
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 634 of 2,941, folio 9, first act of the right-hand page",
    "no waypoint established)"
   ],
-  "registerNote": "HIS DEATH IS FOUND, AS AN EXTRACT, AND HIS NAME IS ORAZIO. The marriage files of his daughters Domenica (1842) and Alfia (1844) both contain the certified extract of Piedimonte Morti 1828 act 66, listed as 'atto di morte di Orazio Mazza padre della sposa': Orazio Mazza, eighty, bracciale, born at Mascali, died 8 September 1828 at 2 a.m. in the countryside of Piedimonte, son of the late Innocenzio and the late Antonia Sapienza; the extract names no wife. Both daughters' baptisms (19 December 1815 and 15 December 1812) name «Horatius Mazza» and Josepha Pulvirenti, so Orazio, not Ignazio, is the father's name in the church books; the 1836 promise's 'Ignazio' is therefore the misreading or the slip. CAUTION: at eighty he is some thirty to forty years older than Giuseppa Pulvirenti and fathered Alfia at about sixty-four; the age may be exaggerated, or a first marriage may lie behind them. THE ACT IS NOW OPENED (12 Nov 2026, an_ua72293 image 36 left page, re-zoomed at 1600 px): act 66, 8 September 1828, 'Orazio Mazza di anni ottanta' (the surname's double z is cursive; it reads Mazza), 'nato in questo territorio' (born in THIS TERRITORY, which means Piedimonte's, NOT written Mascali: the 'Mascali' of the closing table and of the extract's earlier reading is the readers' gloss on 'Idem' and is not borne out by the act), son of the late (fu) Innocenzio and of the late Antonia Sapienza; died at 2 in the afternoon (not 2 in the morning) in the countryside of this territory; the declarants are Alessandro Buccio (50, bracciale, strada Difesa) and Gaetano Cassaniti (40, vettaniere), who cannot write; the sindaco Domenico Vacy? signs; no wife is named. His birth has not been opened: if Mascali, the Bourbon registers there begin in 1820 and he is earlier, so the baptism is a parish record. THE 1828 REGISTER'S CLOSING TABLE (Morti 1828 row 66, an_ua72293 image 53, re-zoomed) lists «Mazza [?]razio, Idem (Mascali), Mazza Innocenzio, 8 September» with the first letter under an ink blot; an earlier reading of the blot as Ignazio is not borne out by the zoom, which shows the letters -razio, and the extract spells it Orazio. HIS CHILDREN, AS NOW READ: Mariano (b. c. 1809), Giuseppe (c. 1811), Alfia (1812), Domenica (1815), Innocenzio (d. 1876, aged 'eighty') and Rosa (c. 1819), by Giuseppa Pulvirenti; Innocenzio's mother is written ANGELA Pulvirenti. 28 DEC 2026: HIS MARRIAGE IS FOUND, AND IT IS AT ZAFFERANA ETNEA, NOT AT PIEDIMONTE: found through the FamilySearch name index (an index record that reads «Horatius Mazzo», 15 September 1798) and read at the plate. THE 1798 MARRIAGE ACT, AT ZAFFERANA ETNEA, READ AT THE IMAGE (enlarged, the key words zoomed): the head, on image 2236, reads «Die Nono Mensis Septembris» 1798 (the FamilySearch index says 15 September; the head reads nine), with three banns on feast days of August 1798 in the parish church of S. Maria della Provvidenza in the quarter of Zafferana and the licence of Don Vincenzo Privitera, archpriest of Tre Castagni; the marriage, on image 2237, is by the curate Don Antonino la Voja of «Horatium Mazzo filium qd Innocentij, Sapientiae olim jugalium, sponsum» and «Josepham Pulvirenti filiam Mariani et Agathae Barbagallo, sponsam», before Don Joseph Sciuto and others. THE FIRST WORD AFTER «qd» IS READ INNOCENTIJ at about 8x (a tall initial stroke, no P with a bowl); the FamilySearch index reads it «Patritius» and I think the index is wrong, but it is a reading. Both bride and groom sign, he «Horatius Mazza» (the priest writes Mazzo) and she as Josepha Pulvirenti. WHAT IT SETTLES: (1) Orazio and Giuseppa Pulvirenti married in 1798 and she is the daughter of Mariano and Agata Barbagallo, as her death act of 1843 says; (2) it names Orazio's father as dead and his mother as Sapienza, the same parents as the 1828 death extract, from a second and independent act; (3) Zafferana is the parish where the Innocenzio Mazza and Antonia Sapienza who married at Viagrande in 1752 lived and baptised from 1761, and whose daughters' marriage acts of 1784, 1790 and 1801 use the same «olim jugalium». THE TWO COUPLES ARE TREATED AS ONE (David's word, 28 Dec 2026; names, parish and formula all agree): his parents are the Innocenzio Mazza and Antonia Sapienza who married at Viagrande on 21 November 1752, and their rows now hold what the 1828 extract says of them. NOT SETTLED: his baptism is not found, and his age at death (eighty, so before 1752) and his birth «in questo territorio» of Piedimonte do not fit a marriage in 1752 without a loose age; his brother Alfio and his sisters Natola (1761), Venera (1768) and Josepha (married 1784) are the other children found.",
+  "registerNote": "HIS DEATH IS FOUND, AS AN EXTRACT, AND HIS NAME IS ORAZIO. The marriage files of his daughters Domenica (1842) and Alfia (1844) both contain the certified extract of Piedimonte Morti 1828 act 66, listed as 'atto di morte di Orazio Mazza padre della sposa': Orazio Mazza, eighty, bracciale, born at Mascali, died 8 September 1828 at 2 a.m. in the countryside of Piedimonte, son of the late Innocenzio and the late Antonia Sapienza; the extract names no wife. Both daughters' baptisms (19 December 1815 and 15 December 1812) name «Horatius Mazza» and Josepha Pulvirenti, so Orazio, not Ignazio, is the father's name in the church books; the 1836 promise's 'Ignazio' is therefore the misreading or the slip. CAUTION: at eighty he is some thirty to forty years older than Giuseppa Pulvirenti and fathered Alfia at about sixty-four; the age may be exaggerated, or a first marriage may lie behind them. THE ACT IS NOW OPENED (12 Nov 2026, an_ua72293 image 36 left page, re-zoomed at 1600 px): act 66, 8 September 1828, 'Orazio Mazza di anni ottanta' (the surname's double z is cursive; it reads Mazza), 'nato in questo territorio' (born in THIS TERRITORY, which means Piedimonte's, NOT written Mascali: the 'Mascali' of the closing table and of the extract's earlier reading is the readers' gloss on 'Idem' and is not borne out by the act), son of the late (fu) Innocenzio and of the late Antonia Sapienza; died at 2 in the afternoon (not 2 in the morning) in the countryside of this territory; the declarants are Alessandro Buccio (50, bracciale, strada Difesa) and Gaetano Cassaniti (40, vettaniere), who cannot write; the sindaco Domenico Vacy? signs; no wife is named. His birth has not been opened: if Mascali, the Bourbon registers there begin in 1820 and he is earlier, so the baptism is a parish record. THE 1828 REGISTER'S CLOSING TABLE (Morti 1828 row 66, an_ua72293 image 53, re-zoomed) lists «Mazza [?]razio, Idem (Mascali), Mazza Innocenzio, 8 September» with the first letter under an ink blot; an earlier reading of the blot as Ignazio is not borne out by the zoom, which shows the letters -razio, and the extract spells it Orazio. HIS CHILDREN, AS NOW READ: Mariano (b. c. 1809), Giuseppe (c. 1811), Alfia (1812), Domenica (1815), Innocenzio (d. 1876, aged 'eighty') and Rosa (c. 1819), by Giuseppa Pulvirenti; Innocenzio's mother is written ANGELA Pulvirenti. 28 DEC 2026: HIS MARRIAGE IS FOUND, AND IT IS AT ZAFFERANA ETNEA, NOT AT PIEDIMONTE: found through the FamilySearch name index (an index record that reads «Horatius Mazzo», 15 September 1798) and read at the plate. THE 1798 MARRIAGE ACT, AT ZAFFERANA ETNEA, READ AT THE IMAGE (enlarged, the key words zoomed): the head, on image 2236, reads «Die Nono Mensis Septembris» 1798 (the FamilySearch index says 15 September; the head reads nine), with three banns on feast days of August 1798 in the parish church of S. Maria della Provvidenza in the quarter of Zafferana and the licence of Don Vincenzo Privitera, archpriest of Tre Castagni; the marriage, on image 2237, is by the curate Don Antonino la Voja of «Horatium Mazzo filium qd Innocentij, Sapientiae olim jugalium, sponsum» and «Josepham Pulvirenti filiam Mariani et Agathae Barbagallo, sponsam», before Don Joseph Sciuto and others. THE FIRST WORD AFTER «qd» IS READ INNOCENTIJ at about 8x (a tall initial stroke, no P with a bowl); the FamilySearch index reads it «Patritius» and I think the index is wrong, but it is a reading. Both bride and groom sign, he «Horatius Mazza» (the priest writes Mazzo) and she as Josepha Pulvirenti. WHAT IT SETTLES: (1) Orazio and Giuseppa Pulvirenti married in 1798 and she is the daughter of Mariano and Agata Barbagallo, as her death act of 1843 says; (2) it names Orazio's father as dead and his mother as Sapienza, the same parents as the 1828 death extract, from a second and independent act; (3) Zafferana is the parish where the Innocenzio Mazza and Antonia Sapienza who married at Viagrande in 1752 lived and baptised from 1761, and whose daughters' marriage acts of 1784, 1790 and 1801 use the same «olim jugalium». THE TWO COUPLES ARE TREATED AS ONE (David's word, 28 Dec 2026; names, parish and formula all agree): his parents are the Innocenzio Mazza and Antonia Sapienza who married at Viagrande on 21 November 1752, and their rows now hold what the 1828 extract says of them. NOT SETTLED: his baptism is not found, and his age at death (eighty, so before 1752) and his birth «in questo territorio» of Piedimonte do not fit a marriage in 1752 without a loose age; his brother Alfio and his sisters Natola (1761), Venera (1768) and Josepha (married 1784) are the other children found. 29 DEC 2026: NAMED AS THE FATHER in the Zafferana Etnea baptism of his son Innocenzio Mazza, 16 May 1801 («Horatio Mazza», married to Josepha Pulvirenti); read at the image. He was therefore at Zafferana in May 1801, between the marriage there in 1798 and the Piedimonte baptisms from 1810.",
   "registerGen": "7",
   "photos": [],
   "parents": [
@@ -63862,16 +64042,16 @@
   "fromRegister": true,
   "born": 1801,
   "died": 1876,
-  "bornText": "c. 1801",
+  "bornText": "c. 1801 (baptised 16 May 1801 at Zafferana Etnea; the act gives no birth day)",
   "diedText": "19 June 1876 (Piedimonte Morti 1876 atto 43, via Terremorte n. 18)",
   "events": [
    {
     "what": "born",
     "tag": "BIRT",
-    "date": "c. 1801",
+    "date": "c. 1801 (baptised 16 May 1801 at Zafferana Etnea; the act gives no birth day)",
     "year": 1801,
     "place": "Piedimonte Etneo",
-    "text": "c. 1801"
+    "text": "c. 1801 (baptised 16 May 1801 at Zafferana Etnea; the act gives no birth day)"
    },
    {
     "what": "died",
@@ -63892,9 +64072,11 @@
    "Matrimoni 1874 atto 26",
    "Matrimoni 1876 atto 5 («Senzio», the contracted form)",
    "Morti 1876 atto 43",
-   "Nati 1827 atto 124, 1830 atto 109, 1832 atto 97, 1834 atto 50"
+   "Nati 1827 atto 124, 1830 atto 109, 1832 atto 97, 1834 atto 50",
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 634 of 2,941, folio 9, first act of the right-hand page",
+   "no waypoint established)"
   ],
-  "registerNote": "22 NOV 2026, HIS OWN MARRIAGE ACT IS FOUND AND SETTLES HIS MOTHER: Matrimoni 1826 atto 23 (an_ua72246, images 47-49; promise of 25 September 1826 before Santo Lo Turco, second elect acting as sindaco; celebrated 26 September; read at the image): «Innocenzio Mazza, anni venticinque, nato in Trecastagni, bracciale, domiciliato in questo territorio, figlio di Orazio, di anni settanta, bracciale, e di GIUSEPPA PULVIRENTI, di anni sessanta» marries «Domenica Cavallaro, anni ventitre, nata in Aci Sant'Antonio, figlia di Antonino (castaldo) e di Agata Leonardi, di anni sessantadue». So his mother is GIUSEPPA, as for his brothers, and the 'Angela' of his death act is the clerk's slip; Orazio was seventy in 1826, which fits the eighty of his 1828 death extract only loosely. Four more children of this couple are found in the births of 1827-1834 (see their rows). MARIANO MAZZA'S BROTHER, FOUND IN HIS OWN DEATH ACT. Morti 1876 atto 43, 19 June 1876 (re-zoomed): «Senzio Mazza» (short for Innocenzio), eighty, died in via Terremorte n. 18, 'fu Orazio' and 'fu Angela Pulvirenti', husband of Domenica Cavallaro. The 1841 and 1843 birth tables write the father of Salvatore and Antonino 'Mazza Senzio', wife Domenica Cavallaro: the same man. He is therefore a son of the Orazio Mazza who died in 1828 (and the grandson of the Innocenzio of that act), and the brother of Mariano (b. c. 1809), Giuseppe, Domenica, Alfia and Rosa. THE MOTHER'S FORENAME IS A PROBLEM: the act writes ANGELA Pulvirenti, where Mariano's, Domenica's and Alfia's acts write GIUSEPPA. See the row for Angela Pulvirenti; this archive does not decide between a slip and an earlier wife. THE AGE: 80 in 1876 against 30-40 in 1841-43. The 1874 and 1876 marriage files (father of Salvatore, 34 in 1876, and Antonino, 31 in 1874) agree with the sons' births; the 1876 act writes his name «Senzio», which this archive once misread as Venerio.",
+  "registerNote": "22 NOV 2026, HIS OWN MARRIAGE ACT IS FOUND AND SETTLES HIS MOTHER: Matrimoni 1826 atto 23 (an_ua72246, images 47-49; promise of 25 September 1826 before Santo Lo Turco, second elect acting as sindaco; celebrated 26 September; read at the image): «Innocenzio Mazza, anni venticinque, nato in Trecastagni, bracciale, domiciliato in questo territorio, figlio di Orazio, di anni settanta, bracciale, e di GIUSEPPA PULVIRENTI, di anni sessanta» marries «Domenica Cavallaro, anni ventitre, nata in Aci Sant'Antonio, figlia di Antonino (castaldo) e di Agata Leonardi, di anni sessantadue». So his mother is GIUSEPPA, as for his brothers, and the 'Angela' of his death act is the clerk's slip; Orazio was seventy in 1826, which fits the eighty of his 1828 death extract only loosely. Four more children of this couple are found in the births of 1827-1834 (see their rows). MARIANO MAZZA'S BROTHER, FOUND IN HIS OWN DEATH ACT. Morti 1876 atto 43, 19 June 1876 (re-zoomed): «Senzio Mazza» (short for Innocenzio), eighty, died in via Terremorte n. 18, 'fu Orazio' and 'fu Angela Pulvirenti', husband of Domenica Cavallaro. The 1841 and 1843 birth tables write the father of Salvatore and Antonino 'Mazza Senzio', wife Domenica Cavallaro: the same man. He is therefore a son of the Orazio Mazza who died in 1828 (and the grandson of the Innocenzio of that act), and the brother of Mariano (b. c. 1809), Giuseppe, Domenica, Alfia and Rosa. THE MOTHER'S FORENAME IS A PROBLEM: the act writes ANGELA Pulvirenti, where Mariano's, Domenica's and Alfia's acts write GIUSEPPA. See the row for Angela Pulvirenti; this archive does not decide between a slip and an earlier wife. THE AGE: 80 in 1876 against 30-40 in 1841-43. The 1874 and 1876 marriage files (father of Salvatore, 34 in 1876, and Antonino, 31 in 1874) agree with the sons' births; the 1876 act writes his name «Senzio», which this archive once misread as Venerio. 29 DEC 2026, HIS BAPTISM IS FOUND: 16 May 1801 at Zafferana Etnea, son of Horatio Mazza and Josepha Pulvirenti, godmother Agatha Pulvirenti, wife of Marianus, the child's grandfather. This is the third act that ties Orazio to a wife called Josepha/Giuseppa Pulvirenti (1798 marriage, 1801 baptism, 1810 and 1814 baptisms), so the «Angela» of his 1876 death act is the clerk's slip.",
   "registerGen": "6",
   "photos": [],
   "parents": [
@@ -64162,7 +64344,7 @@
   "key": "Joseph Gambino (m. 1801 at Zafferana)",
   "given": "Joseph",
   "surname": "Gambino",
-  "sex": "",
+  "sex": "M",
   "living": false,
   "fromRegister": true,
   "born": null,
@@ -64179,7 +64361,7 @@
    "Zafferana Etnea parish marriage register, 28 November 1801 (FamilySearch image group of the Nicolosi and Zafferana Etnea books, image 2249 of 2,941",
    "no waypoint established)"
   ],
-  "registerNote": "THE ACT, READ AT THE IMAGE (28 Dec 2026, enlarged; found through the FamilySearch name index, which gives 28 November 1801 and the act itself is headed the 28th of November 1801): after banns on 8, 15 and 22 November, the chaplain-curate Don Antonino la Voja married at Zafferana Josephum Gambino, son of Venerandus and Agatha Toscano of Viagrande («Terrae Viae Magnae»), and Veneram Mazza, daughter of the late Innocentius and of Antonia Sapienza «olim jugalium» (the pair whose marriage had ended; only Innocentius has «quondam») of this parish; the act then names Blasio la Motta beside her, which I read as her earlier husband, the wording not being clear to me; the witnesses were Salvatore lo Sciuto, son of the late Alfio, and Giuseppe lo Sciuto; the margin reads «Joseph Gambino et Venera Mazza, sponsi». He is the husband of Venera Mazza in her second marriage (see her page); he is of Viagrande, where Innocentius Mazza and Antonia Sapienza married in 1752 and where the godfather Joannes Mazza of 1765 lived. Part of the Viagrande and Zafferana Mazza group.",
+  "registerNote": "THE ACT, READ AT THE IMAGE (28 Dec 2026, enlarged; found through the FamilySearch name index, which gives 28 November 1801 and the act itself is headed the 28th of November 1801): after banns on 8, 15 and 22 November, the chaplain-curate Don Antonino la Voja married at Zafferana Josephum Gambino, son of Venerandus and Agatha Toscano of Viagrande («Terrae Viae Magnae»), and Veneram Mazza, daughter of the late Innocentius and of Antonia Sapienza «olim jugalium» (the pair whose marriage had ended; only Innocentius has «quondam») of this parish; the act then names Blasio la Motta beside her, which I read as her earlier husband, the wording not being clear to me; the witnesses were Salvatore lo Sciuto, son of the late Alfio, and Giuseppe lo Sciuto; the margin reads «Joseph Gambino et Venera Mazza, sponsi». He is the husband of Venera Mazza in her second marriage (see her page); he is of Viagrande, where Innocentius Mazza and Antonia Sapienza married in 1752 and where the godfather Joannes Mazza of 1765 lived. Part of the Viagrande and Zafferana Mazza group. 29 DEC 2026, A DAUGHTER IS FOUND: Agata Maria Pasquala, baptised at Zafferana Etnea on 21 April 1802 («procreatam ex Joseph Gambino jugalibus»; image 646, folio 20), godmother Agatha lo Sciuto, wife of Gaetano; read at the image.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -64198,7 +64380,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Ragata-gambino@",
+    "name": "Agata Gambino",
+    "slug": "agata-gambino",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],
@@ -70582,9 +70772,11 @@
   "registerSources": [
    "Piedimonte Etneo, Morti 1843 atto 60",
    "Zafferana Etnea, Matrimoni 1798 (group images 2236 and 2237 of the Nicolosi and Zafferana Etnea books on FamilySearch",
+   "no waypoint established)",
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 634 of 2,941, folio 9, first act of the right-hand page",
    "no waypoint established)"
   ],
-  "registerNote": "THE MATERNAL GRANDFATHER OF MARIANO MAZZA, from his daughter's death act: «figlia di fu Mariano e di fu Agata Barbagallo». His own birth, marriage and death are not sought; Mariano Mazza (b. c. 1809) and, through him, Mariano Mazza (b. 1872) carry the name. 28 DEC 2026: NAMED IN HIS DAUGHTER'S MARRIAGE ACT, Zafferana Etnea, September 1798, as «Mariani», with no «quondam» before his name, so not written as dead then; his wife is «Agathae Barbagallo»; read at the image. His son Sebastiano's marriage of 1804 names the same couple.",
+  "registerNote": "THE MATERNAL GRANDFATHER OF MARIANO MAZZA, from his daughter's death act: «figlia di fu Mariano e di fu Agata Barbagallo». His own birth, marriage and death are not sought; Mariano Mazza (b. c. 1809) and, through him, Mariano Mazza (b. 1872) carry the name. 28 DEC 2026: NAMED IN HIS DAUGHTER'S MARRIAGE ACT, Zafferana Etnea, September 1798, as «Mariani», with no «quondam» before his name, so not written as dead then; his wife is «Agathae Barbagallo»; read at the image. His son Sebastiano's marriage of 1804 names the same couple. 29 DEC 2026: NAMED AS THE GRANDFATHER in the Zafferana baptism of 16 May 1801 of his grandson Innocenzio Mazza («Agatha Pulvirenti uxor Mariani ejusdem avi»); his wife was the godmother. Not written as dead then.",
   "registerGen": "8",
   "photos": [],
   "parents": [],
@@ -78620,6 +78812,74 @@
   "ancGen": null
  },
  {
+  "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+  "slug": "salvatore-giuliano-giuseppe-mazza",
+  "name": "Salvatore Giuliano Giuseppe Mazza",
+  "key": "Salvatore Giuliano Giuseppe Mazza (baptised 1804, of Alfio Mazza and Agata Privitera)",
+  "given": "Salvatore",
+  "surname": "Mazza",
+  "sex": "",
+  "living": false,
+  "fromRegister": true,
+  "born": null,
+  "died": null,
+  "bornText": "before 28 January 1804 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+  "diedText": "Not sought.",
+  "events": [
+   {
+    "what": "born",
+    "tag": "BIRT",
+    "date": "",
+    "year": null,
+    "place": "",
+    "text": "before 28 January 1804 (baptised that day at Zafferana Etnea; the act gives no birth day)"
+   },
+   {
+    "what": "died",
+    "tag": "DEAT",
+    "date": "Not sought.",
+    "year": null,
+    "place": "",
+    "text": "Not sought."
+   }
+  ],
+  "birthPlace": "",
+  "deathPlace": "",
+  "burialPlace": "",
+  "trade": "",
+  "sources": [],
+  "registerSources": [
+   "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 660 of 2,941, folio 34, last act of the right-hand page, found through the volume's own index at image 618",
+   "no waypoint established)"
+  ],
+  "registerNote": "A SON OF ALFIO MAZZA (baptised 1765, a son of Innocenzio Mazza and Antonia Sapienza) AND AGATA PRIVITERA, married at Zafferana in January 1793, and so a nephew of Orazio Mazza if the join of 28 December 2026 holds. Named Salvator Julianus Joseph. His later life is not sought.",
+  "registerGen": "—",
+  "photos": [],
+  "parents": [
+   {
+    "id": "@Ralfio-mazza-5@",
+    "name": "Alfio Mazza",
+    "slug": "alfio-mazza-1793",
+    "living": false,
+    "via": "read"
+   },
+   {
+    "id": "@Ragata-privitera@",
+    "name": "Agata Privitera",
+    "slug": "agata-privitera",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "children": [],
+  "spouses": [],
+  "siblings": [],
+  "records": [],
+  "corrections": [],
+  "onSpine": false,
+  "ancGen": null
+ },
+ {
   "id": "@Rsalvatore-giuseppe-ignazio-mazza@",
   "slug": "salvatore-giuseppe-ignazio-mazza",
   "name": "Salvatore Giuseppe Ignazio Mazza",
@@ -84381,7 +84641,7 @@
   "key": "Venera Mazza (baptised 1768 at Zafferana, m. 1790)",
   "given": "Venera",
   "surname": "Mazza",
-  "sex": "",
+  "sex": "F",
   "living": false,
   "fromRegister": true,
   "born": null,
@@ -84408,7 +84668,7 @@
    "Zafferana Etnea marriage of 7 April 1790 (images 2206, 2207)",
    "Zafferana Etnea marriage of 28 November 1801 (image 2249)"
   ],
-  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged): «hodie Venerdì», the chaplain Don Antonino Motta baptised at Zafferana «infantem natam» of Antonia Sapienza and Innocentio Mazza, spouses, and gave her the name «Venera Antonina Francesca»; the godfather was Antonino Cavallaro of the place. The act is dated the 22nd of the month, read as April, 1768 (22 April 1768 was a Friday, as the act says). Her birth date is not stated. In the margin a later hand has written 1793 and 1768 with a sum that reads 25; I do not know what it records (an age at a death or another event in 1793). THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, two pages): after banns on 14 and 19 March 1790, on 7 April 1790 the chaplain-curate Don Antonino la Rosa married at Zafferana Blasium la Motta, groom, and Veneram Mazza, «filiam quondam Innocentii et viventis» (the next word reads «viventis», living, and no name follows; which fits the «olim jugalium» of her sister Josepha's act of 1784 once that is read as an ended marriage and not as both parents dead; re-read at the image on 28 Dec 2026 and relied on), before the witnesses Alfio lo Scito and Vincenzo la Voja among others; the margin reads «Blasius la Motta et Vennera Mazza, sponsi». The groom's parents are not read: his line is crowded and a Lo Coco is named beside them. The marriage act names her father as the late Innocentius; I take it that the bride of 1790 and the girl baptised in 1768 are one woman, on the same given name, the same father's name at Zafferana and the same parish, but the 1790 act gives no age and does not name her mother, so that is a reading and not a statement of the register. She married Blasio la Motta (his own page). A sister of Orazio Mazza of Piedimonte (d. 1828) by the join of 28 Dec 2026 (see the rows of their parents and of Orazio); the Viagrande and Zafferana group joins the Piedimonte line through him, and the join is not settled (see the parents' rows). SHE MARRIED AGAIN, as it reads: on 28 November 1801 she married Joseph Gambino of Viagrande at Zafferana, and the act names Blasio la Motta beside her, so he was probably dead by then; his death is not found. THE ACT, READ AT THE IMAGE (28 Dec 2026, enlarged; found through the FamilySearch name index, which gives 28 November 1801 and the act itself is headed the 28th of November 1801): after banns on 8, 15 and 22 November, the chaplain-curate Don Antonino la Voja married at Zafferana Josephum Gambino, son of Venerandus and Agatha Toscano of Viagrande («Terrae Viae Magnae»), and Veneram Mazza, daughter of the late Innocentius and of Antonia Sapienza «olim jugalium» (the pair whose marriage had ended; only Innocentius has «quondam») of this parish; the act then names Blasio la Motta beside her, which I read as her earlier husband, the wording not being clear to me; the witnesses were Salvatore lo Sciuto, son of the late Alfio, and Giuseppe lo Sciuto; the margin reads «Joseph Gambino et Venera Mazza, sponsi».",
+  "registerNote": "THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged): «hodie Venerdì», the chaplain Don Antonino Motta baptised at Zafferana «infantem natam» of Antonia Sapienza and Innocentio Mazza, spouses, and gave her the name «Venera Antonina Francesca»; the godfather was Antonino Cavallaro of the place. The act is dated the 22nd of the month, read as April, 1768 (22 April 1768 was a Friday, as the act says). Her birth date is not stated. In the margin a later hand has written 1793 and 1768 with a sum that reads 25; I do not know what it records (an age at a death or another event in 1793). THE ACT, READ AT THE IMAGE (27 Dec 2026, enlarged, two pages): after banns on 14 and 19 March 1790, on 7 April 1790 the chaplain-curate Don Antonino la Rosa married at Zafferana Blasium la Motta, groom, and Veneram Mazza, «filiam quondam Innocentii et viventis» (the next word reads «viventis», living, and no name follows; which fits the «olim jugalium» of her sister Josepha's act of 1784 once that is read as an ended marriage and not as both parents dead; re-read at the image on 28 Dec 2026 and relied on), before the witnesses Alfio lo Scito and Vincenzo la Voja among others; the margin reads «Blasius la Motta et Vennera Mazza, sponsi». The groom's parents are not read: his line is crowded and a Lo Coco is named beside them. The marriage act names her father as the late Innocentius; I take it that the bride of 1790 and the girl baptised in 1768 are one woman, on the same given name, the same father's name at Zafferana and the same parish, but the 1790 act gives no age and does not name her mother, so that is a reading and not a statement of the register. She married Blasio la Motta (his own page). A sister of Orazio Mazza of Piedimonte (d. 1828) by the join of 28 Dec 2026 (see the rows of their parents and of Orazio); the Viagrande and Zafferana group joins the Piedimonte line through him, and the join is not settled (see the parents' rows). SHE MARRIED AGAIN, as it reads: on 28 November 1801 she married Joseph Gambino of Viagrande at Zafferana, and the act names Blasio la Motta beside her, so he was probably dead by then; his death is not found. THE ACT, READ AT THE IMAGE (28 Dec 2026, enlarged; found through the FamilySearch name index, which gives 28 November 1801 and the act itself is headed the 28th of November 1801): after banns on 8, 15 and 22 November, the chaplain-curate Don Antonino la Voja married at Zafferana Josephum Gambino, son of Venerandus and Agatha Toscano of Viagrande («Terrae Viae Magnae»), and Veneram Mazza, daughter of the late Innocentius and of Antonia Sapienza «olim jugalium» (the pair whose marriage had ended; only Innocentius has «quondam») of this parish; the act then names Blasio la Motta beside her, which I read as her earlier husband, the wording not being clear to me; the witnesses were Salvatore lo Sciuto, son of the late Alfio, and Giuseppe lo Sciuto; the margin reads «Joseph Gambino et Venera Mazza, sponsi». 29 DEC 2026, A DAUGHTER IS FOUND: Agata Maria Pasquala Gambino, baptised at Zafferana Etnea on 21 April 1802 («natam ex Venera Mazza, et procreatam ex Joseph Gambino jugalibus»; image 646, folio 20); read at the image.",
   "registerGen": "—",
   "photos": [],
   "parents": [
@@ -84427,7 +84687,15 @@
     "via": "read"
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "id": "@Ragata-gambino@",
+    "name": "Agata Gambino",
+    "slug": "agata-gambino",
+    "living": false,
+    "via": "read"
+   }
+  ],
   "spouses": [],
   "siblings": [],
   "records": [],

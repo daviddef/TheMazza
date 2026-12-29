@@ -14223,6 +14223,23 @@
   "born": null
  },
  {
+  "name": "Agata Privitera",
+  "head": "agata-privitera",
+  "headId": "@Ragata-privitera@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+    "name": "Salvatore Giuliano Giuseppe Mazza",
+    "slug": "salvatore-giuliano-giuseppe-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Agata Toscano",
   "head": "agata-toscano-1",
   "headId": "@Ragata-toscano-2@",
@@ -14312,6 +14329,23 @@
    }
   ],
   "place": "Giarre",
+  "born": null
+ },
+ {
+  "name": "Alfio Mazza",
+  "head": "alfio-mazza-1793",
+  "headId": "@Ralfio-mazza-5@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+    "name": "Salvatore Giuliano Giuseppe Mazza",
+    "slug": "salvatore-giuliano-giuseppe-mazza",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {
@@ -16048,6 +16082,23 @@
   "born": null
  },
  {
+  "name": "Joseph Gambino",
+  "head": "joseph-gambino",
+  "headId": "@Rjoseph-gambino@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-gambino@",
+    "name": "Agata Gambino",
+    "slug": "agata-gambino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
+  "born": null
+ },
+ {
   "name": "Leonarda Mangano",
   "head": "leonarda-mangano",
   "headId": "@Rleonarda-mangano@",
@@ -17354,6 +17405,23 @@
    }
   ],
   "place": "Piedimonte Etneo",
+  "born": null
+ },
+ {
+  "name": "Venera Mazza",
+  "head": "venera-mazza-1768",
+  "headId": "@Rvenera-mazza-7@",
+  "spouse": null,
+  "children": [
+   {
+    "id": "@Ragata-gambino@",
+    "name": "Agata Gambino",
+    "slug": "agata-gambino",
+    "living": false,
+    "via": "read"
+   }
+  ],
+  "place": "",
   "born": null
  },
  {

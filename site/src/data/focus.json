@@ -1,10 +1,10 @@
 {
  "Mazza": {
   "surname": "Mazza",
-  "total": 230,
+  "total": 231,
   "groups": [
    {
-    "n": 172,
+    "n": 173,
     "earliest": 1781,
     "latest": 1952,
     "towns": [
@@ -60,7 +60,7 @@
       "surname": "Mazza",
       "born": 1801,
       "died": 1876,
-      "bornText": "c. 1801",
+      "bornText": "c. 1801 (baptised 16 May 1801 at Zafferana Etnea; the act gives no birth day)",
       "diedText": "19 June 1876 (Piedimonte Morti 1876 atto 43, via Terremorte n. 18)",
       "fromRegister": true,
       "registerSources": [
@@ -2505,6 +2505,24 @@
       "living": false,
       "birthPlace": "",
       "comp": 1
+     },
+     {
+      "id": "@Rsalvatore-giuliano-giuseppe-mazza@",
+      "slug": "salvatore-giuliano-giuseppe-mazza",
+      "name": "Salvatore Giuliano Giuseppe Mazza",
+      "surname": "Mazza",
+      "born": null,
+      "died": null,
+      "bornText": "before 28 January 1804 (baptised that day at Zafferana Etnea; the act gives no birth day)",
+      "diedText": "Not sought.",
+      "fromRegister": true,
+      "registerSources": [
+       "Zafferana Etnea baptism book of 1800 to 1809 (the Nicolosi and Zafferana Etnea image group on FamilySearch, image 660 of 2,941, folio 34, last act of the right-hand page, found through the volume's own index at image 618",
+       "no waypoint established)"
+      ],
+      "living": false,
+      "birthPlace": "",
+      "comp": 0
      },
      {
       "id": "@I32@",
