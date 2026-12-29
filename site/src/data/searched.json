@@ -39658,5 +39658,32 @@
    "Pagano",
    "Lo Coco"
   ]
+ },
+ {
+  "key": "src/antenati-aci-castello-morti-1870-atto-5-rosario-mazza-husband-of-giovanna-pellegrino-died-15-january-1870-08eafd",
+  "status": "done",
+  "when": "2026-12-29",
+  "source": "Antenati, Archivio di Stato di Catania, Stato civile italiano, Aci Castello, Morti 1870 (an_ua76774, 18 images, container 57POa2O); https://antenati.cultura.gov.it/ark:/12657/an_ua76774/",
+  "scope": "Opened after the Cloudflare block of 24 December had not returned: images 3 and 4 (the first acts of the year) read at width 1500, then image 4 again at its native width of 1998 and cropped; images 17 and 18 (the December acts) read earlier the same day; images 5, 6 and 7 fetched and not read. One request at a time, stopping at the first non-JPEG; a later native-size request in the same session had been refused with the Cloudflare block page (see the memory note), and no further such request was made.",
+  "result": "Act 5 on image 4, margin «Mazza Rosario»: Rosario Mazza, aged sixty, died at Aci Trezza on the 15th of January 1870 (the day reads quindici), born and domiciled there, «sposo di Giovanna Pellegrino», a mariner, «figlio delli fu Bernardo e Carmela». The wife, the age, the mother's name, the trade and the place match the Rosario Mazza of 1809 who married Giovanna Pellegrino in 1831, so the death is taken as his; the father's name is the one mismatch (Bernardo here and in the parish burial book, Leonardo in his baptism and marriage). The earlier «not merged» is withdrawn on his row.",
+  "outcome": "done",
+  "url": "https://antenati.cultura.gov.it/",
+  "tags": [
+   "Mazza"
+  ],
+  "for": [
+   [
+    "/people/rosario-mazza-1809/",
+    "Rosario Mazza"
+   ],
+   [
+    "/people/giovanna-pellegrino/",
+    "Giovanna Pellegrino"
+   ]
+  ],
+  "ev": [
+   "/people/rosario-mazza-1809/",
+   "/people/giovanna-pellegrino/"
+  ]
  }
 ]
