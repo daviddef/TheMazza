@@ -13,6 +13,8 @@ import { loadReceipts } from "@daviddef/archive-kit/lib/receipts.js";
 import searched from "../data/searched.json";
 import worklist from "../data/worklist.json";
 import people from "../data/people.json";
+import snapshots from "../data/snapshots.json";
+import { livingGuardFor } from "./living-guard.js";
 
 const NEGATIVE = /^(none found|negative|nil\b|not found|both negative)/i;
 /* The nil reading is carried in a field that is NOT enumerable, and the kit is told to read the outcome from it first (`fields.outcome`).
@@ -31,6 +33,10 @@ export const pulse = buildPulse({
   searched: rows, worklist,
   fields: { outcome: ["outcomeShown", "outcome", "status"] },
   counts: { people: people.length },
+  /* What's new v3: the people strip, the chips and the feed never show a living person. The list is this archive's own (people.json `living`, set by living_v2.py), see lib/living-guard.js. */
+  living: livingGuardFor(people),
+  /* the archive's own published crops (data/snapshots.json): a row with `snap: "<id>"` shows the crop as a thumbnail. None of the rows says which today, so none shows one. */
+  snapshots: snapshots.rows,
   /* the Record Atlas's receipts for this archive (id "mazza"): null on any failure, so a build never fails on the Atlas being down */
   receipts: await loadReceipts("mazza"),
 });
